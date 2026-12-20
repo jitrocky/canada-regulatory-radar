@@ -17,3 +17,8 @@ test("91 verified policies, all categories, official links, trilingual", () => {
   for (const c of CATS) assert.ok(data.policies.some((p) => p.category === c), c);
   assert.ok(JSON.stringify(data).includes("7,500") && JSON.stringify(data).includes("30,225") && JSON.stringify(data).includes("2027-01-08"));
 });
+test("scene tags: five scenarios with expected counts", () => {
+  const want = { "newcomer-cross-border": 11, "education-first-home": 11, "quebec-benefits": 15, "business-estate": 17, "charity": 4 };
+  for (const [id, n] of Object.entries(want)) assert.equal(data.policies.filter((p) => p.scenes?.includes(id)).length, n, id);
+  for (const p of data.policies) { assert.ok(Array.isArray(p.scenes), p.id); for (const s of p.scenes) assert.ok(s in want, `${p.id} ${s}`); }
+});
