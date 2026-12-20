@@ -3,8 +3,8 @@ import assert from "node:assert";
 import { readFileSync } from "node:fs";
 const data = JSON.parse(readFileSync(new URL("../data/policies.json", import.meta.url)));
 const CATS = ["insurance-regulation","fund-regulation","registered-accounts","personal-tax","business-tax","government-benefits","retirement","financial-calendar"];
-test("81 verified policies, all categories, official links, trilingual", () => {
-  assert.equal(data.policies.length, 81);
+test("91 verified policies, all categories, official links, trilingual", () => {
+  assert.equal(data.policies.length, 91);
   const ids = new Set();
   for (const p of data.policies) {
     assert.ok(!ids.has(p.id), p.id); ids.add(p.id);

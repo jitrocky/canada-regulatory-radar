@@ -12165,6 +12165,1546 @@
      }
     }
    ]
+  },
+  {
+   "id": "private-foundation-disbursement-quota-35-5pct",
+   "category": "personal-tax",
+   "accounts": [
+    "Non-registered"
+   ],
+   "effective": "2023-01-01",
+   "published": "2026-10-02",
+   "status": "in_force",
+   "source": {
+    "name": "CRA — Disbursement quota calculation",
+    "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/operating-a-registered-charity/annual-spending-requirement-disbursement-quota/disbursement-quota-calculation.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "私人慈善基金会年度支出配额：3.5%与超$100万部分5%",
+     "change": "注册慈善机构每年须把最低金额（disbursement quota，DQ）用于自身慈善活动，或合资格支出——赠予合资格受赠人、或向非合资格受赠人（grantee）拨款。私人及公共基金会：若财政期开始前24个月、未直接用于慈善活动或行政的财产平均值超过$25,000，DQ为首$100万按3.5%、超过$100万部分按5%（慈善组织门槛为$100,000，税率相同）。例：平均投资资产$300万，DQ=$35,000+$100,000=$135,000。阶梯税率适用于2023-01-01或之后开始的财政期，此前统一3.5%；预算2022同时取消新的财产累积许可、CRA可酌情批准某年减免DQ（表格T2094）。超额支出可结转其后5年或回溯1年抵短缺；持续短缺可致注册被撤销。T3010须在财政期结束6个月内申报，Schedule 8计算DQ；私人基金会另可能须交T2081超额公司持股表。注意DQ按24个月平均值算，捐入大额证券当年不立即全额推高DQ，但会抬高其后两年。",
+     "licence": "不改变执照；设立私人基金会、捐赠协议与拨款合规须转介律师/会计师及慈善法专业人士。代表可提示DQ现金流与投资政策匹配，不得承诺注册获批或抵免金额。",
+     "business": "老钱客户用私人基金会做家族慈善传承时，5%档意味着$100万以上资产每年须真金白银花出去：投资组合要预留流动性、收益目标须覆盖DQ加费用，否则本金被逐年侵蚀。捐赠人建议基金（DAF）是低行政替代方案，可作对比话题。",
+     "action": "盘点客户基金会：财政年结日、24个月平均资产、今年DQ金额、超额结转余额、T3010到期日；DQ到期前确认拨款对象合资格状态与流动性安排。"
+    },
+    "en": {
+     "title": "Private charitable foundations: disbursement quota of 3.5%, and 5% above $1 million",
+     "change": "A registered charity must each year spend a minimum amount — the disbursement quota (DQ) — on its own charitable activities or on qualifying disbursements: gifts to qualified donees or grants to non-qualified donees (grantees). For private and public foundations, if the average value of property not used directly in charitable activities or administration over the 24 months before the fiscal period exceeds $25,000, the DQ is 3.5% of the first $1 million plus 5% of the excess (charitable organizations use a $100,000 threshold, same rates). Example: $3 million of average investment assets gives a DQ of $35,000 + $100,000 = $135,000. The graduated rate applies to fiscal periods beginning on or after 2023-01-01 (previously a flat 3.5%); Budget 2022 also ended new accumulation permissions and lets the CRA grant a DQ reduction for a year (Form T2094). Excess spending carries forward five years or back one; persistent shortfalls can lead to revocation. Form T3010 is due within six months of fiscal year-end, with Schedule 8 computing the DQ; private foundations may also file Form T2081 (excess corporate holdings). Because the DQ uses a 24-month average, a large securities gift does not raise it fully at once but lifts the following two years.",
+     "licence": "No licence change; creating a private foundation, gift agreements and grant compliance belong with a lawyer/accountant and charity-law specialist. Representatives may flag DQ cash-flow and investment-policy fit, but must not promise registration or a credit amount.",
+     "business": "For old-money families using a private foundation for legacy giving, the 5% tier means assets above $1 million must actually be spent each year: the portfolio needs liquidity and a return target covering the DQ plus costs, or capital erodes. A donor-advised fund is the low-administration alternative and a natural comparison topic.",
+     "action": "Inventory client foundations: fiscal year-end, 24-month average assets, this year's DQ, excess carry-forward balance and T3010 due date; before the DQ deadline, confirm donee status and liquidity for grants."
+    },
+    "fr": {
+     "title": "Fondations privées de bienfaisance : contingent des versements de 3,5 %, et 5 % au-delà de 1 M$",
+     "change": "Un organisme de bienfaisance enregistré doit dépenser chaque année un montant minimal — le contingent des versements — pour ses propres activités de bienfaisance ou en versements admissibles : dons à des donataires reconnus ou subventions à des donataires non reconnus. Pour les fondations privées et publiques, si la valeur moyenne des biens non utilisés directement pour les activités de bienfaisance ou l'administration, sur les 24 mois précédant l'exercice, dépasse 25 000 $, le contingent est de 3,5 % du premier million plus 5 % de l'excédent (seuil de 100 000 $ pour les organismes de bienfaisance, mêmes taux). Exemple : 3 M$ d'actifs de placement moyens donnent 35 000 $ + 100 000 $ = 135 000 $. Le taux progressif vise les exercices commençant le 2023-01-01 ou après (avant : 3,5 % uniforme); le budget 2022 a aussi mis fin aux nouvelles permissions d'accumulation et permet à l'ARC d'accorder une réduction pour une année (formulaire T2094). L'excédent se reporte cinq ans en avant ou un an en arrière; les manquements persistants peuvent mener à la révocation. Le T3010 est dû dans les six mois suivant la fin d'exercice, l'annexe 8 calculant le contingent; les fondations privées peuvent aussi produire le T2081 (participations excédentaires). Le calcul sur 24 mois fait qu'un don important de titres ne relève pas tout de suite le contingent, mais bien celui des deux années suivantes.",
+     "licence": "Aucun changement de permis; création d'une fondation privée, ententes de don et conformité des subventions relèvent d'un avocat/comptable et d'un spécialiste du droit des organismes de bienfaisance. Le représentant peut signaler l'adéquation entre contingent, liquidités et politique de placement, sans promettre l'enregistrement ni un montant de crédit.",
+     "business": "Pour les familles fortunées qui utilisent une fondation privée comme legs philanthropique, le palier de 5 % exige de dépenser réellement chaque année : liquidités à prévoir et rendement cible couvrant contingent et frais, sinon le capital s'érode. Le fonds orienté par le donateur est l'alternative peu administrative, sujet de comparaison naturel.",
+     "action": "Inventorier les fondations des clients : fin d'exercice, actifs moyens sur 24 mois, contingent de l'année, excédent reporté et échéance du T3010; avant l'échéance, confirmer le statut des donataires et les liquidités des subventions."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-10-02",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — About becoming a registered charity (updated 2026-10-02)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/apply-become-registered-charity/about-becoming-registered-charity.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年维持：注册慈善机构须每年报T3010（财政期结束6个月内）并达到年度支出配额DQ"
+      },
+      "en": {
+       "policy": "Maintained in 2026: registered charities file Form T3010 yearly (within six months of fiscal year-end) and must meet the disbursement quota"
+      },
+      "fr": {
+       "policy": "Maintenu en 2026 : les organismes enregistrés produisent le T3010 chaque année (dans les six mois suivant la fin d'exercice) et doivent respecter le contingent des versements"
+      }
+     }
+    },
+    {
+     "date": "2025-09-02",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Registered charity vs non-profit organization (2025-09-02)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/about-registered-charities/what-difference-between-a-registered-charity-a-non-profit-organization.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年CRA重申：只有注册慈善机构有DQ最低支出要求，非营利组织没有"
+      },
+      "en": {
+       "policy": "CRA restates in 2025: only registered charities face the DQ minimum-spending requirement; non-profit organizations do not"
+      },
+      "fr": {
+       "policy": "L'ARC réaffirme en 2025 : seuls les organismes de bienfaisance enregistrés sont assujettis au contingent; les organismes sans but lucratif ne le sont pas"
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T3010 (24), Schedule 8 Disbursement quota",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t3010/t3010-24e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024版T3010 Schedule 8按新阶梯计算：首$100万3.5%、超出部分5%（第825–840行）"
+      },
+      "en": {
+       "policy": "The 2024 T3010 Schedule 8 computes the new graduated DQ: 3.5% on the first $1 million, 5% on the excess (lines 825–840)"
+      },
+      "fr": {
+       "policy": "L'annexe 8 du T3010 de 2024 calcule le nouveau contingent progressif : 3,5 % sur le premier million, 5 % sur l'excédent (lignes 825 à 840)"
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Guide T4033, Completing the Registered Charity Information Return (Rev. 23)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4033/t4033-completing-registered-charity-information-return-23.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023-01-01起阶梯DQ生效：超$100万财产部分由3.5%升至5%，CRA可酌情减免某年DQ"
+      },
+      "en": {
+       "policy": "Graduated DQ effective 2023-01-01: the rate on property above $1 million rises from 3.5% to 5%; the CRA may grant a reduction for a year"
+      },
+      "fr": {
+       "policy": "Contingent progressif en vigueur dès le 2023-01-01 : le taux sur les biens excédant 1 M$ passe de 3,5 % à 5 %; l'ARC peut accorder une réduction pour une année"
+      }
+     }
+    },
+    {
+     "date": "2022-04-07",
+     "status": "announced",
+     "source": {
+      "name": "Budget 2022 — Tax Measures: Annual Disbursement Quota for Registered Charities",
+      "url": "https://www.budget.canada.ca/2022/report-rapport/chap8-en.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "预算2022（2022-04-07）宣布：DQ超$100万部分升至5%、取消新累积许可，适用于2023年起财政期，5年后检讨"
+      },
+      "en": {
+       "policy": "Budget 2022 (2022-04-07) announces the 5% DQ rate above $1 million and ends new accumulation permissions, for fiscal periods from 2023, with a review after five years"
+      },
+      "fr": {
+       "policy": "Le budget 2022 (2022-04-07) annonce le taux de 5 % au-delà de 1 M$ et la fin des nouvelles permissions d'accumulation, dès les exercices de 2023, révision après cinq ans"
+      }
+     }
+    },
+    {
+     "date": "2021-08-06",
+     "status": "consultation",
+     "source": {
+      "name": "Finance Canada — Consultations on boosting charitable spending (2021-08-06)",
+      "url": "https://www.canada.ca/en/department-finance/news/2021/08/government-launches-consultations-on-boosting-charitable-spending-in-our-communities.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021-08-06财政部就提高当时统一3.5%的DQ展开咨询，指出慈善支出缺口至少$10亿"
+      },
+      "en": {
+       "policy": "Finance launches consultations on 2021-08-06 on raising the then flat 3.5% DQ, citing a charitable-spending gap of at least $1 billion"
+      },
+      "fr": {
+       "policy": "Le ministère des Finances lance le 2021-08-06 des consultations sur la hausse du contingent alors uniforme de 3,5 %, citant un manque d'au moins 1 G$ de dépenses de bienfaisance"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "tosi-split-income-family-business",
+   "category": "business-tax",
+   "accounts": [
+    "Non-registered"
+   ],
+   "effective": "2018-01-01",
+   "published": "2026-10-01",
+   "status": "in_force",
+   "source": {
+    "name": "CRA — Line 40424, Federal tax on split income",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/deductions-credits-expenses/line-40424-federal-tax-on-split-income.html?utm_campaign=not-applicable&utm_medium=vanity-url&utm_source=canada-ca_line-40424"
+   },
+   "i18n": {
+    "zh": {
+     "title": "TOSI收入分割税：家人分红按最高税率，除非符合除外条件",
+     "change": "所得税法120.4条的TOSI（tax on split income）自2018年起扩展至成年人：加拿大居民从关联企业（related business）取得的split income——私人公司股息、股东福利、经信托/合伙分配的收入、某些利息与资本利得——若非excluded amount，按最高边际税率征税（联邦33%，魁省另按最高税阶25.75%用TP-766.3.4计算，合计约58.75%，且多数个人抵免不能抵）。工资不受TOSI影响。主要除外：(1) excluded business——年满18岁且当年或此前任意5年在企业经常、持续、实质参与，平均每周≥20小时自动达标；(2) excluded shares——年满25岁、直接持有≥10%投票权及市值、公司服务收入<90%、非专业公司、收入非源自其他关联企业；(3) reasonable return——25岁以上按劳动、投入财产、承担风险与已获报酬判断，18–24岁仅限arm's length capital的安全港/合理回报；(4) 配偶年满65岁时比照养老金分割的除外。18岁以下几乎无除外（合格小企业股份/农渔财产利得、死亡时利得等少数例外）。用表格T1206计算、联邦报40424行。家族信托分配股息给家人同样先过TOSI这一关。",
+     "licence": "不改变执照；股息与薪酬结构、信托分配须由会计师/税务律师定，代表只能提示TOSI风险与记录工时/持股的需要，不得设计绕开安排。",
+     "business": "企业主家庭最常见的坑：给不参与经营的配偶、成年子女发股息或经家族信托分配，以为用低税阶——TOSI直接按最高税率。反过来，真正参与经营的家人留工时记录、25岁后持股达10%且非服务业，可合法保留分割空间，是薪酬/分红规划的切入点。",
+     "action": "盘点客户：家人股东年龄、工时、持股比例与公司服务收入占比；发股息前先逐人核对除外条件并留记录，拿不准转介会计师。"
+    },
+    "en": {
+     "title": "TOSI: family dividends taxed at the top rate unless an exclusion applies",
+     "change": "The tax on split income (TOSI) in ITA section 120.4 has applied to adults since 2018: split income a Canadian resident receives from a related business — private-corporation dividends, shareholder benefits, income through a trust or partnership, certain interest and capital gains — is taxed at the highest marginal rate unless it is an excluded amount (33% federally; Quebec adds its top 25.75% rate via Form TP-766.3.4, about 58.75% combined, with most personal credits unavailable). Salary is not subject to TOSI. Main exclusions: (1) excluded business — age 18+ and actively engaged on a regular, continuous and substantial basis in the year or any five previous years, with an average of 20+ hours a week deemed to qualify; (2) excluded shares — age 25+, directly owning 10%+ of votes and value, less than 90% of business income from services, not a professional corporation, income not from another related business; (3) reasonable return — at 25+ judged on work, property contributed, risks and past payments, while ages 18–24 are limited to a safe-harbour or reasonable return on arm's length capital; (4) a spousal exclusion aligned with pension splitting once the contributing spouse is 65+. Under-18s have almost no exclusions (qualified small business / farm or fishing property gains and gains at death are among the few). TOSI is calculated on Form T1206 and reported on federal line 40424. Dividends sprinkled through a family trust must pass the same TOSI test.",
+     "licence": "No licence change; dividend/salary structuring and trust allocations belong with an accountant or tax lawyer. Representatives may flag TOSI risk and the need to document hours and shareholdings, not design avoidance arrangements.",
+     "business": "The classic owner-family trap: dividends to a non-working spouse or adult children, or sprinkling through a family trust, expecting low brackets — TOSI taxes it at the top rate. Conversely, documenting a genuinely active family member's hours, or a 25+ holder reaching 10% in a non-services corporation, preserves legitimate splitting room and opens the salary/dividend planning conversation.",
+     "action": "Inventory clients: family shareholders' ages, hours, ownership percentages and the corporation's services-income share; test each recipient against the exclusions before paying dividends and keep records; refer uncertain cases to an accountant."
+    },
+    "fr": {
+     "title": "IRF (TOSI) : dividendes familiaux au taux maximal sauf exclusion applicable",
+     "change": "L'impôt sur le revenu fractionné (IRF) de l'article 120.4 LIR vise les adultes depuis 2018 : le revenu fractionné qu'un résident canadien reçoit d'une entreprise liée — dividendes de société privée, avantages aux actionnaires, revenu via une fiducie ou une société de personnes, certains intérêts et gains en capital — est imposé au taux marginal maximal sauf s'il s'agit d'un montant exclu (33 % au fédéral; le Québec ajoute son taux maximal de 25,75 % via le formulaire TP-766.3.4, environ 58,75 % combiné, la plupart des crédits personnels étant indisponibles). Le salaire n'est pas visé. Principales exclusions : (1) entreprise exclue — 18 ans et plus et participation active, régulière, continue et importante dans l'année ou cinq années antérieures, 20 heures et plus par semaine en moyenne étant réputées suffisantes; (2) actions exclues — 25 ans et plus, détention directe de 10 % et plus des voix et de la valeur, moins de 90 % du revenu d'entreprise provenant de services, société non professionnelle, revenu ne provenant pas d'une autre entreprise liée; (3) rendement raisonnable — à 25 ans et plus selon le travail, les biens apportés, les risques et les paiements passés, tandis que de 18 à 24 ans seuls le rendement protégé ou raisonnable sur capital sans lien de dépendance comptent; (4) exclusion du conjoint alignée sur le fractionnement de pension dès 65 ans du conjoint contributeur. Les moins de 18 ans n'ont presque aucune exclusion (gains sur actions de petite entreprise admissible ou biens agricoles/de pêche et gains au décès, entre autres rares cas). Calcul au formulaire T1206, ligne fédérale 40424. Les dividendes versés via une fiducie familiale subissent le même test.",
+     "licence": "Aucun changement de permis; structuration dividendes/salaires et attributions de fiducie relèvent d'un comptable ou d'un fiscaliste. Le représentant peut signaler le risque d'IRF et le besoin de documenter heures et participations, sans concevoir d'arrangements d'évitement.",
+     "business": "Le piège classique des familles d'entrepreneurs : dividendes au conjoint non actif ou aux enfants adultes, ou fractionnement via une fiducie familiale, en espérant les faibles taux — l'IRF impose au taux maximal. À l'inverse, documenter les heures d'un proche réellement actif, ou atteindre 10 % à 25 ans et plus dans une société hors services, préserve un fractionnement légitime et ouvre la discussion salaires/dividendes.",
+     "action": "Inventorier les clients : âge des actionnaires familiaux, heures, pourcentages de détention et part des services dans le revenu; tester chaque bénéficiaire avant de verser des dividendes et conserver les preuves; référer les cas incertains à un comptable."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec — TP-766.3.4-V Income Tax on Split Income (2026-10)",
+      "url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-766.3.4-V%282026-10%29.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年魁省维持平行TOSI：split income按魁省最高税率计算（TP-766.3.4），与联邦33%叠加"
+      },
+      "en": {
+       "policy": "Quebec's parallel TOSI continues in 2026: split income is taxed at Quebec's highest rate (Form TP-766.3.4), on top of the 33% federal rate"
+      },
+      "fr": {
+       "policy": "L'IRF québécois parallèle se poursuit en 2026 : le revenu fractionné est imposé au taux maximal du Québec (TP-766.3.4), en plus du 33 % fédéral"
+      }
+     }
+    },
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T1206, Tax on Split Income (2025)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t1206/t1206-fill-25e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年T1206维持：specified individual有非excluded amount的split income须申报计算TOSI"
+      },
+      "en": {
+       "policy": "Form T1206 continues for 2025: a specified individual with split income that is not an excluded amount must calculate TOSI"
+      },
+      "fr": {
+       "policy": "Le formulaire T1206 se poursuit en 2025 : un particulier déterminé ayant un revenu fractionné non exclu doit calculer l'IRF"
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T1206, Tax on Split Income (2024)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t1206/t1206-fill-24e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年维持同一框架：关联企业股息等split income非除外金额按最高税率"
+      },
+      "en": {
+       "policy": "Same framework in 2024: split income such as related-business dividends that is not an excluded amount is taxed at the top rate"
+      },
+      "fr": {
+       "policy": "Même cadre en 2024 : le revenu fractionné, comme les dividendes d'entreprise liée, non exclu est imposé au taux maximal"
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T1206, Tax on Split Income (2023)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t1206/t1206-lp-23e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年维持：18岁以下非独立交易出售股份的利得两倍视同股息等规则继续适用"
+      },
+      "en": {
+       "policy": "Maintained in 2023, including the rule deeming twice the gain a dividend on certain under-18 non-arm's-length share sales"
+      },
+      "fr": {
+       "policy": "Maintenu en 2023, y compris la règle réputant dividende le double du gain sur certaines ventes d'actions par des moins de 18 ans avec lien de dépendance"
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T1206 information page (2022 form listed)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/forms/t1206.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年T1206继续作为TOSI计算表；excluded business/shares与reasonable return除外不变"
+      },
+      "en": {
+       "policy": "Form T1206 remains the TOSI calculation form for 2022; the excluded business, excluded shares and reasonable return exclusions are unchanged"
+      },
+      "fr": {
+       "policy": "Le T1206 demeure le formulaire de calcul de l'IRF en 2022; exclusions d'entreprise exclue, d'actions exclues et de rendement raisonnable inchangées"
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Guidance on the application of the split income rules for adults: excluded shares",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/income-sprinkling/guidance-split-income-rules-adults/excluded-shares.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年CRA指引维持：25岁以上、直接持股≥10%投票权与市值、服务收入<90%等才属excluded shares"
+      },
+      "en": {
+       "policy": "CRA guidance maintained in 2021: excluded shares require age 25+, direct ownership of 10%+ of votes and value, and under 90% services income, among other tests"
+      },
+      "fr": {
+       "policy": "Directives de l'ARC maintenues en 2021 : les actions exclues exigent 25 ans et plus, 10 % et plus des voix et de la valeur en détention directe et moins de 90 % de revenu de services, entre autres tests"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "intergenerational-business-transfer-c208-c59",
+   "category": "business-tax",
+   "accounts": [
+    "Non-registered"
+   ],
+   "effective": "2024-01-01",
+   "published": "2026-01-01",
+   "status": "in_force",
+   "source": {
+    "name": "CRA — Affidavits and valuations for the transfer of a small business, family farm or fishing corporation (Bill C-208)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/whats-new-capital-gains/affidavits-valuations-transfer-small-business-family-farm-fishing-corporation-bill-c-208.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "代际企业转让：Bill C-208开门、C-59收紧为真转让两条路",
+     "change": "所得税法84.1条是反surplus stripping规则：个人把私人公司股份卖给关联公司套现，一般视同股息而非资本利得。2021-06-29 Bill C-208为卖给子女/孙子女控制公司的合格小企业股份（QSBC）或家庭农渔公司股份开例外，可按资本利得处理并可能用LCGE，但不要求真交出控制权，被指可滥用。2024-01-01起Bill C-59（预算2023）改成只有真代际转让才行，二选一并须父母与子女共同选择（表格T2066，在转让年报税截止日前完成、留存备查）：(1) immediate（3年测试）——交出法律与事实控制、经济利益与管理在36个月内转给子女、子女保留控制并至少一人实质参与经营（平均每周≥20小时视同达标）；(2) gradual（5–10年测试）——类estate freeze，父母经济利益在5–10年内逐步降至规定水平、控制与管理按期转移。子女范围扩至侄甥及配偶、侄孙等；同一企业只能用一次例外；子女对条件不达标补税负连带责任，CRA重估期延长（immediate +3年、gradual +10年）。合资格转让资本利得储备由5年延至10年。魁省平行规则：2024年后股份处置符合immediate/gradual条件才可按资本利得而非视同股息（Schedule G）。",
+     "licence": "不改变执照；估值、股份结构、选择与连带责任须由税务律师/会计师与公证人处理。代表可提示传承时间表与父母退休现金流/保险需求，不得承诺LCGE或资本利得待遇。",
+     "business": "老钱企业主把公司传给子女：卖给第三方与传给子女的税负差距已大幅缩小，但3年/5–10年的控制与参与条件决定成败——父母想继续掌控又想拿资本利得待遇，两者不可兼得。提前数年排子女参与、估值与父母退休收入（赎回优先股节奏）是核心规划。",
+     "action": "盘点有意传承的企业主：子女是否已在企业工作、控制权何时交、选immediate还是gradual、T2066与估值文件；条件不齐先转介专业团队再签约。"
+    },
+    "en": {
+     "title": "Intergenerational business transfers: Bill C-208 opened the door, C-59 requires a genuine transfer",
+     "change": "ITA section 84.1 is the anti-surplus-stripping rule: an individual selling private-corporation shares to a related corporation to extract cash is generally deemed to receive a dividend, not a capital gain. Effective 2021-06-29, Bill C-208 created an exception for qualified small business corporation (QSBC) or family farm/fishing corporation shares sold to a corporation controlled by children or grandchildren, allowing capital-gains treatment and possible LCGE use — but without requiring a real transfer of control, inviting abuse concerns. From 2024-01-01, Bill C-59 (Budget 2023) limits relief to genuine intergenerational transfers under one of two options, jointly elected by parent and child(ren) on Form T2066, completed by the transferor's filing-due date for the disposition year and kept on file: (1) immediate (three-year test) — legal and factual control, economic interests and management pass to the child(ren) within 36 months, the child(ren) retain control and at least one is actively engaged in the business (20+ hours a week on average is deemed to qualify); (2) gradual (five-to-ten-year test) — estate-freeze style, the parent's economic interest is reduced to prescribed levels over five to ten years with control and management transferred on schedule. 'Child' now includes nieces, nephews, their spouses and grandnieces/nephews; the exception can be used only once per business; children are jointly liable for extra tax if conditions fail, and reassessment periods are extended (+3 years immediate, +10 gradual). The capital-gains reserve for qualifying transfers extends from five to ten years. Quebec parallels this: post-2023 share dispositions get capital-gains rather than deemed-dividend treatment only if the immediate/gradual conditions are met (Schedule G).",
+     "licence": "No licence change; valuation, share structure, the election and joint liability belong with a tax lawyer/accountant and notary. Representatives may flag succession timing and parents' retirement cash-flow/insurance needs, but must not promise LCGE or capital-gains treatment.",
+     "business": "For owners passing the company to children, the tax gap versus selling to a third party has narrowed sharply — but the 3-year or 5-to-10-year control and involvement conditions decide success: parents cannot keep control and still claim capital-gains treatment. Planning the child's involvement, valuation and the parents' retirement income (pace of preferred-share redemption) years ahead is the core work.",
+     "action": "Inventory owners intending succession: is the child already working in the business, when does control pass, immediate or gradual, T2066 and valuation documents; if conditions are not in place, refer to a professional team before signing."
+    },
+    "fr": {
+     "title": "Transferts intergénérationnels d'entreprise : C-208 a ouvert la porte, C-59 exige un transfert véritable",
+     "change": "L'article 84.1 LIR est la règle anti-dépouillement de surplus : le particulier qui vend des actions de société privée à une société liée pour en extraire des fonds est généralement réputé recevoir un dividende, non un gain en capital. Dès le 2021-06-29, le projet de loi C-208 a créé une exception pour les actions de petite entreprise admissible (APE) ou de société agricole/de pêche familiale vendues à une société contrôlée par les enfants ou petits-enfants, permettant le traitement en gain en capital et l'usage possible de l'ECGC — sans exiger un transfert réel du contrôle, d'où des craintes d'abus. Depuis le 2024-01-01, le projet de loi C-59 (budget 2023) limite l'allègement aux transferts véritablement intergénérationnels, au choix entre deux options, avec choix conjoint parent-enfant(s) au formulaire T2066, rempli au plus tard à la date d'échéance de production de l'année de disposition et conservé au dossier : (1) immédiat (test de trois ans) — contrôle de droit et de fait, intérêts économiques et gestion transférés aux enfants en 36 mois, les enfants conservent le contrôle et au moins un participe activement à l'entreprise (20 heures et plus par semaine en moyenne réputées suffisantes); (2) graduel (test de cinq à dix ans) — style gel successoral, l'intérêt économique du parent est réduit aux niveaux prescrits sur cinq à dix ans, contrôle et gestion transférés selon l'échéancier. « Enfant » inclut désormais nièces, neveux, leurs conjoints et petits-neveux/nièces; exception utilisable une seule fois par entreprise; les enfants sont solidairement responsables de l'impôt supplémentaire si les conditions échouent, et les délais de nouvelle cotisation sont prolongés (+3 ans immédiat, +10 graduel). La provision pour gain en capital passe de cinq à dix ans. Le Québec suit : après 2023, le traitement en gain en capital plutôt qu'en dividende réputé exige les conditions immédiat/graduel (annexe G).",
+     "licence": "Aucun changement de permis; évaluation, structure d'actions, choix et responsabilité solidaire relèvent d'un fiscaliste/comptable et d'un notaire. Le représentant peut signaler l'échéancier successoral et les besoins de revenu de retraite/assurance des parents, sans promettre l'ECGC ni le traitement en gain en capital.",
+     "business": "Pour les propriétaires qui transmettent à leurs enfants, l'écart fiscal avec une vente à un tiers s'est fortement réduit — mais les conditions de contrôle et de participation sur 3 ans ou 5 à 10 ans décident du succès : on ne peut garder le contrôle et réclamer le gain en capital. Planifier des années d'avance la participation de l'enfant, l'évaluation et le revenu de retraite des parents (rythme de rachat des actions privilégiées) est le cœur du travail.",
+     "action": "Inventorier les propriétaires visant une relève : l'enfant travaille-t-il déjà dans l'entreprise, quand le contrôle passe-t-il, immédiat ou graduel, T2066 et évaluation; si les conditions ne sont pas réunies, référer à une équipe professionnelle avant de signer."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T2066, Election for Immediate or Gradual Intergenerational Business Transfer (2026)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2066/t2066-fill-26e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026版T2066：父母与子女共同选择immediate或gradual，表格在转让年报税截止日前完成并留存备查"
+      },
+      "en": {
+       "policy": "2026 Form T2066: parent and child(ren) jointly elect immediate or gradual treatment; complete by the filing-due date for the disposition year and keep on file"
+      },
+      "fr": {
+       "policy": "T2066 de 2026 : choix conjoint parent-enfant(s) entre immédiat et graduel; à remplir au plus tard à l'échéance de production de l'année de disposition et à conserver"
+      }
+     }
+    },
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Capital Gains Guide T4037 (2025): intergenerational business transfer",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4037/capital-gains.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年资本利得指南单列代际企业转让：QSBC/农渔公司股份售予成年子女控制公司、须T2066选择、储备用T2017"
+      },
+      "en": {
+       "policy": "The 2025 Capital Gains Guide features intergenerational business transfers: QSBC or farm/fishing shares to a corporation controlled by adult children, T2066 election, reserve on Form T2017"
+      },
+      "fr": {
+       "policy": "Le guide des gains en capital 2025 traite des transferts intergénérationnels : actions d'APE ou de société agricole/de pêche à une société contrôlée par des enfants adultes, choix T2066, provision au T2017"
+      }
+     }
+    },
+    {
+     "date": "2024-06-20",
+     "status": "in_force",
+     "source": {
+      "name": "Parliament — Bill C-59, Fall Economic Statement Implementation Act, 2023 (third reading text)",
+      "url": "https://www.parl.ca/DocumentViewer/en/44-1/bill/C-59/third-reading"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "Bill C-59于2024年通过：只有真代际转让才可豁免84.1，规则适用于2024-01-01起交易"
+      },
+      "en": {
+       "policy": "Bill C-59 passes in 2024: only genuine intergenerational transfers are excluded from section 84.1, applying to transactions on or after 2024-01-01"
+      },
+      "fr": {
+       "policy": "Le projet de loi C-59 est adopté en 2024 : seuls les transferts véritablement intergénérationnels échappent à l'article 84.1, pour les opérations dès le 2024-01-01"
+      }
+     }
+    },
+    {
+     "date": "2023-03-28",
+     "status": "announced",
+     "source": {
+      "name": "Budget 2023 — Strengthening the Intergenerational Business Transfer Framework",
+      "url": "https://www.budget.canada.ca/2023/report-rapport/tm-mf-en.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "预算2023（2023-03-28）提出immediate三年与gradual五至十年两条路、子女范围扩至侄甥、储备延至10年"
+      },
+      "en": {
+       "policy": "Budget 2023 (2023-03-28) proposes the immediate three-year and gradual five-to-ten-year options, extends 'child' to nieces/nephews, and stretches the reserve to 10 years"
+      },
+      "fr": {
+       "policy": "Le budget 2023 (2023-03-28) propose les options immédiat (trois ans) et graduel (cinq à dix ans), étend « enfant » aux nièces/neveux et porte la provision à 10 ans"
+      }
+     }
+    },
+    {
+     "date": "2022-04-07",
+     "status": "announced",
+     "source": {
+      "name": "Budget 2022, Chapter 9 — Bill C-208 follow-up",
+      "url": "https://www.budget.canada.ca/2022/report-rapport/chap9-en.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "预算2022指出C-208例外可能容许无真转让的surplus stripping，预告立法收紧"
+      },
+      "en": {
+       "policy": "Budget 2022 flags that the C-208 exception may permit surplus stripping without a genuine transfer and signals tightening legislation"
+      },
+      "fr": {
+       "policy": "Le budget 2022 signale que l'exception de C-208 peut permettre un dépouillement de surplus sans transfert véritable et annonce un resserrement"
+      }
+     }
+    },
+    {
+     "date": "2021-06-29",
+     "status": "in_force",
+     "source": {
+      "name": "Finance Canada — Clarifies taxation for intergenerational transfers of small business shares (2021-07-19)",
+      "url": "https://www.canada.ca/en/department-finance/news/2021/07/government-of-canada-clarifies-taxation-for-intergenerational-transfers-of-small-business-shares.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "Bill C-208于2021-06-29获御准生效：QSBC/农渔股份售予子女控制公司可按资本利得处理，政府同时预告防滥用修订"
+      },
+      "en": {
+       "policy": "Bill C-208 receives royal assent effective 2021-06-29: QSBC/farm-fishing shares sold to a child-controlled corporation can get capital-gains treatment, with anti-abuse amendments promised"
+      },
+      "fr": {
+       "policy": "C-208 reçoit la sanction royale avec effet le 2021-06-29 : les actions d'APE ou de société agricole/de pêche vendues à une société contrôlée par un enfant peuvent être traitées en gain en capital, modifications anti-abus annoncées"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "alter-ego-joint-partner-spousal-trusts",
+   "category": "personal-tax",
+   "accounts": [
+    "Non-registered"
+   ],
+   "effective": null,
+   "published": "2026-10-01",
+   "status": "in_force",
+   "source": {
+    "name": "CRA — Trust types and codes",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/trust-administrators/types-trusts.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "Alter ego／joint partner／配偶信托：65岁后免税转入、去世时视同处置",
+     "change": "三类信托共享同一税务骨架：转入时一般按成本rollover（所得税法73(1)，可选择按公平市值触发利得）、生前不适用21年视同处置、改在关键受益人去世时视同按公平市值处置全部财产并结束信托税年，税在信托内缴。区别在谁能受益：alter ego信托——1999年后设立、设立人设立时年满65岁、生前只有设立人可得全部收入与资本，去世时视同处置；joint partner（joint spousal）信托——设立人年满65岁、设立人与配偶/同居伴侣在后去世者去世前为唯一受益人，后去世时视同处置；配偶信托——生前（inter vivos）或遗嘱设立，受益配偶生前得全部收入且为唯一可得收入/资本者，配偶去世时视同处置（遗嘱配偶信托另有与GRE共同选择把去世年收入报在配偶最终税表的窄例外）。魁省注意：民法下信托是独立patrimony，设立人/受益人不能单独任受托人，须与既非设立人也非受益人的受托人共同行事（民法1275条），故alter ego在魁省不能一人全控；公证遗嘱本身无须验证，普通法省份的避probate卖点在魁省大打折扣。申报：联邦T3+Schedule 15（2025年起alter ego/joint partner身后受益人可免报Schedule 15）、魁省TP-646/RL-16，一般税年结束90天内。转入注册账户、主要住所、公司股份各有额外陷阱（如LCGE、住所豁免年数），须逐项核。",
+     "licence": "不改变执照；信托契约、受托人安排与转入资产选择须转介魁省公证人/律师及税务专业人士。代表可提示65岁门槛、去世时税负流动性与保险安排，不得起草契约或以避probate推销魁省客户。",
+     "business": "65岁以上老钱客户：alter ego/joint partner可安排失能时资产管理、身后分配保密与绕开遗嘱争议，但不省去世时的资本利得税——视同处置照样发生，寿险备流动性仍是配套。配偶信托则用于二婚家庭：配偶生前享收入、本金最终归前段婚姻子女。",
+     "action": "盘点65岁以上客户：是否已有此类信托、受托人构成是否符合民法1275条、T3/TP-646申报、去世时预计利得与流动性来源；新设前转介专业团队评估。"
+    },
+    "en": {
+     "title": "Alter ego, joint partner and spousal trusts: tax-deferred transfer in at 65+, deemed disposition at death",
+     "change": "These three trusts share one tax skeleton: transfers in generally roll over at cost (ITA 73(1), with an election to trigger gains at fair market value), the 21-year deemed disposition does not apply during the key beneficiary's lifetime, and instead the trust is deemed to dispose of all property at fair market value — and its tax year ends — on that person's death, with tax payable in the trust. They differ in who may benefit: an alter ego trust is created after 1999 by a settlor aged 65+ at creation, with the settlor alone entitled to all income and capital for life, deemed disposition at the settlor's death; a joint partner (joint spousal) trust has a 65+ settlor and the settlor plus spouse/common-law partner as sole beneficiaries until the later death, when the deemed disposition occurs; a spousal trust, inter vivos or testamentary, pays all income to the beneficiary spouse for life as the only person who may receive income or capital, with deemed disposition at that spouse's death (testamentary spousal trusts have a narrow joint election with the GRE to report death-year income on the spouse's final return). Quebec caution: under the Civil Code a trust is a separate patrimony and the settlor/beneficiary cannot be sole trustee — they must act jointly with a trustee who is neither (art. 1275) — so an alter ego trust cannot be one-person-controlled in Quebec; and since a notarial will needs no probate verification, the common-law probate-avoidance pitch is much weaker here. Filing: federal T3 plus Schedule 15 (from 2025, remainder beneficiaries of alter ego/joint partner trusts need not be reported on Schedule 15), Quebec TP-646/RL-16, generally within 90 days of year-end. Registered accounts, the principal residence and corporate shares each carry extra traps (LCGE, residence-exemption years) to check asset by asset.",
+     "licence": "No licence change; trust deeds, trustee arrangements and asset selection belong with a Quebec notary/lawyer and tax professional. Representatives may flag the age-65 threshold, death-time tax liquidity and insurance, but must not draft deeds or sell probate avoidance to Quebec clients.",
+     "business": "For clients 65+: alter ego/joint partner trusts can organize incapacity management, confidential post-death distribution and fewer will disputes, but they do not avoid capital-gains tax at death — the deemed disposition still happens, so life-insurance liquidity remains the companion piece. A spousal trust suits blended families: income to the spouse for life, capital ultimately to children of the first marriage.",
+     "action": "Inventory clients 65+: any such trusts, whether trustee composition meets art. 1275, T3/TP-646 filings, expected gains at death and liquidity sources; refer new setups to a professional team first."
+    },
+    "fr": {
+     "title": "Fiducies pour soi-même, mixtes au conjoint et au conjoint : transfert sans impôt dès 65 ans, aliénation réputée au décès",
+     "change": "Ces trois fiducies partagent la même ossature fiscale : transfert généralement au coût (par. 73(1) LIR, choix possible de déclencher le gain à la juste valeur marchande), pas d'aliénation réputée aux 21 ans du vivant du bénéficiaire clé, mais aliénation réputée de tous les biens à la juste valeur marchande — et fin de l'année d'imposition de la fiducie — au décès de cette personne, impôt payable dans la fiducie. Elles diffèrent par les bénéficiaires : la fiducie pour soi-même (alter ego) est créée après 1999 par un constituant de 65 ans et plus à la création, seul bénéficiaire du revenu et du capital sa vie durant, aliénation réputée à son décès; la fiducie mixte au conjoint exige un constituant de 65 ans et plus, le constituant et son conjoint étant seuls bénéficiaires jusqu'au second décès, moment de l'aliénation réputée; la fiducie au conjoint, entre vifs ou testamentaire, verse tout le revenu au conjoint bénéficiaire sa vie durant, seule personne pouvant recevoir revenu ou capital, aliénation réputée à son décès (choix conjoint étroit avec la succession assujettie à l'imposition à taux progressifs pour les fiducies testamentaires au conjoint). Prudence au Québec : au Code civil, la fiducie est un patrimoine distinct et le constituant/bénéficiaire ne peut être seul fiduciaire — il doit agir conjointement avec un fiduciaire qui n'est ni l'un ni l'autre (art. 1275) — donc pas de contrôle en solo; et le testament notarié n'ayant pas à être vérifié, l'argument d'évitement de l'homologation des provinces de common law y est bien plus faible. Déclarations : T3 fédérale et annexe 15 (dès 2025, les bénéficiaires résiduels des fiducies pour soi-même/mixtes n'ont pas à figurer à l'annexe 15), TP-646/RL-16 au Québec, généralement dans les 90 jours suivant la fin d'année. Comptes enregistrés, résidence principale et actions de société comportent chacun leurs pièges (ECGC, années d'exemption) à vérifier actif par actif.",
+     "licence": "Aucun changement de permis; actes de fiducie, choix des fiduciaires et des actifs relèvent d'un notaire/avocat du Québec et d'un fiscaliste. Le représentant peut signaler le seuil de 65 ans, les liquidités fiscales au décès et l'assurance, sans rédiger d'actes ni vendre l'évitement de l'homologation aux clients québécois.",
+     "business": "Pour les clients de 65 ans et plus : ces fiducies organisent la gestion en cas d'inaptitude, la distribution confidentielle après décès et moins de contestations, mais n'évitent pas l'impôt sur le gain en capital au décès — l'aliénation réputée a lieu, l'assurance vie comme liquidités reste le complément. La fiducie au conjoint convient aux familles recomposées : revenu au conjoint sa vie durant, capital ultimement aux enfants du premier mariage.",
+     "action": "Inventorier les clients de 65 ans et plus : fiducies existantes, conformité des fiduciaires à l'art. 1275, productions T3/TP-646, gains prévus au décès et sources de liquidités; référer toute nouvelle création à une équipe professionnelle."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec — TP-128.F-V (2026-10), trust rental income and rollover rules",
+      "url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-128.F-V%282026-10%29.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年魁省表格维持：生前转入配偶/alter ego/joint spousal信托按成本rollover，联邦选公平市值自动适用于魁省"
+      },
+      "en": {
+       "policy": "Quebec forms maintained in 2026: inter vivos transfers to spousal, alter ego or joint spousal trusts roll over at cost; a federal FMV election applies automatically in Quebec"
+      },
+      "fr": {
+       "policy": "Formulaires québécois maintenus en 2026 : transferts entre vifs aux fiducies au conjoint, pour soi-même ou mixtes au coût; le choix fédéral de juste valeur s'applique automatiquement au Québec"
+      }
+     }
+    },
+    {
+     "date": "2025-12-31",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T3 Trust Guide 2025 (Schedule 15 relief from 2025)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4013/t3-trust-guide.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年税年起：alter ego/joint partner信托仅身后才可受益的受益人无须报Schedule 15"
+      },
+      "en": {
+       "policy": "From tax years ending on or after 2025-12-31, beneficiaries of alter ego/joint partner trusts who can benefit only after a death need not be reported on Schedule 15"
+      },
+      "fr": {
+       "policy": "Dès les années se terminant le 2025-12-31 ou après, les bénéficiaires des fiducies pour soi-même/mixtes ne pouvant bénéficier qu'après un décès n'ont pas à figurer à l'annexe 15"
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec — Guide to Filing the Trust Income Tax Return TP-646.G-V (2024-11)",
+      "url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-646.G-V%282024-11%29.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年T3指南维持定义：alter ego/joint partner设立人须年满65岁且生前为唯一（或与配偶）受益人"
+      },
+      "en": {
+       "policy": "The 2024 T3 Guide maintains the definitions: alter ego/joint partner settlors must be 65+ with only the settlor (or settlor and spouse) benefiting during life"
+      },
+      "fr": {
+       "policy": "Le guide T3 de 2024 maintient les définitions : constituant de 65 ans et plus pour les fiducies pour soi-même/mixtes, seul bénéficiaire (ou avec son conjoint) de son vivant"
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T4013 T3 Trust Guide 2023 (large print)",
+      "url": "https://www.Canada.ca/content/dam/cra-arc/formspubs/pub/t4013/t4013-lp-23e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年维持：配偶信托受益配偶生前得全部收入且为唯一可得收入/资本者；信托加强申报同年启动"
+      },
+      "en": {
+       "policy": "Maintained in 2023: the beneficiary spouse of a spousal trust receives all income for life and is the only person who may receive income or capital; enhanced trust reporting also begins"
+      },
+      "fr": {
+       "policy": "Maintenu en 2023 : le conjoint bénéficiaire d'une fiducie au conjoint reçoit tout le revenu sa vie durant et est seul à pouvoir recevoir revenu ou capital; la déclaration renforcée des fiducies commence aussi"
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Transfers of capital property (spousal / joint spousal / alter ego trusts)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/transfers-capital-property.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年维持：alter ego信托可在首年T3选择不按alter ego处理（改回21年规则）"
+      },
+      "en": {
+       "policy": "Maintained in 2022: an alter ego trust may elect in its first-year T3 not to be treated as one (falling back to the 21-year rule)"
+      },
+      "fr": {
+       "policy": "Maintenu en 2022 : une fiducie pour soi-même peut choisir, dans sa première T3, de ne pas être traitée comme telle (retour à la règle des 21 ans)"
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T4013 T3 Trust Guide 2021",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/t4013/t4013-21e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年维持三类信托代码与定义：joint spousal代码335、alter ego代码336"
+      },
+      "en": {
+       "policy": "Trust codes and definitions maintained in 2021: code 335 for joint spousal trusts, code 336 for alter ego trusts"
+      },
+      "fr": {
+       "policy": "Codes et définitions maintenus en 2021 : code 335 pour les fiducies mixtes au conjoint, code 336 pour les fiducies pour soi-même"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "bare-trust-reporting-2026",
+   "category": "personal-tax",
+   "accounts": [
+    "Non-registered"
+   ],
+   "effective": "2026-12-31",
+   "published": "2026-12-16",
+   "status": "in_force",
+   "deadline": "2027-03-31",
+   "source": {
+    "name": "CRA — EFILE news: changes to bare trust reporting requirements (2026-10-05)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/e-services/digital-services-individuals/efile-electronic-filers/efile-news-program-updates.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "Bare trust信托申报：2023–2025豁免、2026年起部分须报T3",
+     "change": "Bare trust指法律名义持有人只是受益人的代理人、无实质裁量权的安排（如父母名字挂在成年子女房产上助贷款、成年子女加名父母银行账户代办、亲属代持账户）；魁省民法下信托概念不同，是否构成bare trust须按事实与私法判断。申报一波三折：加强信托申报原定2023年税年起包括bare trust，CRA在2024-03-28临截止前宣布2023年不要求报（除非直接要求），2024、2025年亦不要求；Bill C-15修订后，2026-12-31或之后结束的税年起，reportable bare trust（所得税法150(1.3)）须报T3+Schedule 15受益所有权信息，除非属listed trust或150(1.31)除外安排——如全体法律持有人同时为受益人的联名账户、相关人士共同持有且为其中一人主要住所的房产、配偶单方挂名的主要住所、合伙人代合伙持有、法院命令持有等。Listed trust门槛另有资产$50,000（不限资产类型）等豁免。收入与利得仍报在实际受益人税表，T3只填指定栏位；一般税年结束90天内申报（2026年12月31日年结者2027-03-31前），迟报罚$25/天（$100–$2,500）。魁省TP-646另有信托代码20（bare trust），魁省申报口径须单独核。2026年是多数bare trust首个申报年，纳税人监察专员2026-12-16公开提醒许多人仍不知情。",
+     "licence": "不改变执照；安排是否构成bare trust、是否属除外/listed trust须转介律师/会计师判断。代表可提示常见代持场景与2027-03-31截止，不得替客户认定法律性质或代报T3。",
+     "business": "老钱与新移民家庭代持很常见：父母出资子女挂名买房、子女加名账户、亲属代持投资账户——2026年起可能要报T3并披露受益所有人，隐私与罚金都是谈资。提前盘点代持安排、该解除的解除、该申报的备齐SIN等信息，是2027年报税季前的刚需服务。",
+     "action": "盘点客户代持安排：房产挂名、联名账户、代持投资；逐项对照150(1.31)除外与listed trust门槛，拿不准转介专业人士；须申报者备齐受托人/受益人信息赶2027-03-31。"
+    },
+    "en": {
+     "title": "Bare trust reporting: exempt 2023–2025, some must file a T3 from 2026",
+     "change": "A bare trust is an arrangement where the legal title holder is merely an agent for the beneficiary with no real discretion — a parent on title to an adult child's home to help financing, an adult child added to a parent's bank account to assist, a relative holding an account for a family member; in Quebec's civil law the trust concept differs, so characterization turns on the facts and private law. Reporting has whipsawed: enhanced trust reporting was to include bare trusts from the 2023 tax year, but on 2024-03-28, just before the deadline, the CRA said bare trusts need not file for 2023 unless directly requested, and likewise not for 2024 or 2025. After Bill C-15, for tax years ending on or after 2026-12-31 a reportable bare trust (ITA 150(1.3)) must file a T3 with Schedule 15 beneficial-ownership information unless it is a listed trust or an excluded arrangement under 150(1.31) — such as joint accounts where every legal owner is also a beneficiary, related-persons' real property that is a principal residence of a legal owner, a spouse solely on title to the principal residence, a partner holding for the partnership, or property held under court order. Listed-trust relief includes a $50,000 asset threshold (any asset type). Income and gains are still reported by the beneficial owner; only specified T3 fields are completed. Filing is generally within 90 days of year-end (by 2027-03-31 for a 2026-12-31 year-end); late filing costs $25 a day ($100–$2,500). Quebec's TP-646 has its own bare-trust code 20, so Quebec filing must be checked separately. 2026 is the first reporting year for most bare trusts, and the Taxpayers' Ombudsperson warned on 2026-12-16 that many taxpayers still do not know.",
+     "licence": "No licence change; whether an arrangement is a bare trust and whether an exclusion or listed-trust relief applies belong with a lawyer/accountant. Representatives may flag common nominee arrangements and the 2027-03-31 deadline, but must not characterize clients' legal arrangements or file their T3s.",
+     "business": "Nominee arrangements are common in wealthy and newcomer families — parents funding a home in a child's name, children added to accounts, relatives holding investments. From 2026 these may require a T3 disclosing beneficial owners: privacy and penalties both bite. Auditing nominee arrangements early — unwinding what should be unwound, gathering SINs and details for what must file — is a must-do service before the 2027 filing season.",
+     "action": "Inventory clients' nominee arrangements: title holdings, joint accounts, investment accounts held for others; test each against the 150(1.31) exclusions and listed-trust thresholds, refer uncertain cases, and prepare trustee/beneficiary information ahead of 2027-03-31."
+    },
+    "fr": {
+     "title": "Déclaration des fiducies nues : exemption 2023–2025, certaines doivent produire une T3 dès 2026",
+     "change": "Une fiducie nue est un arrangement où le détenteur du titre légal n'est que l'agent du bénéficiaire, sans réel pouvoir discrétionnaire — parent au titre de la maison d'un enfant adulte pour le financement, enfant adulte ajouté au compte bancaire d'un parent pour l'assister, proche détenant un compte pour un membre de la famille; en droit civil québécois, le concept de fiducie diffère, la qualification dépend des faits et du droit privé. La déclaration a fait des allers-retours : la déclaration renforcée devait inclure les fiducies nues dès 2023, mais le 2024-03-28, juste avant l'échéance, l'ARC a dit qu'elles n'avaient pas à déclarer pour 2023 sauf demande directe, ni pour 2024 et 2025. Après le projet de loi C-15, pour les années se terminant le 2026-12-31 ou après, une fiducie nue à déclarer (par. 150(1.3) LIR) doit produire une T3 avec l'annexe 15 sur la propriété effective, sauf fiducie cotée (listed trust) ou arrangement exclu au par. 150(1.31) — comptes conjoints où chaque détenteur légal est aussi bénéficiaire, immeuble de personnes liées qui est la résidence principale d'un détenteur, conjoint seul au titre de la résidence principale, associé détenant pour la société de personnes, bien détenu par ordonnance d'un tribunal, etc. L'allègement des fiducies cotées inclut un seuil d'actifs de 50 000 $ (tout type d'actif). Revenus et gains restent déclarés par le bénéficiaire effectif; seules les cases désignées de la T3 se remplissent. Production généralement dans les 90 jours suivant la fin d'année (au plus tard le 2027-03-31 pour une fin au 2026-12-31); retard : 25 $ par jour (100 $ à 2 500 $). Le TP-646 québécois a son code 20 pour les fiducies nues : vérifier séparément l'obligation au Québec. 2026 est la première année de déclaration pour la plupart des fiducies nues et l'ombudsman des contribuables a averti le 2026-12-16 que bien des gens l'ignorent encore.",
+     "licence": "Aucun changement de permis; déterminer si un arrangement est une fiducie nue et si une exclusion ou l'allègement des fiducies cotées s'applique relève d'un avocat/comptable. Le représentant peut signaler les arrangements de prête-nom courants et l'échéance du 2027-03-31, sans qualifier juridiquement les arrangements des clients ni produire leurs T3.",
+     "business": "Les prête-noms sont fréquents chez les familles fortunées et nouvellement arrivées — parents finançant une maison au nom d'un enfant, enfants ajoutés aux comptes, proches détenant des placements. Dès 2026, une T3 divulguant les bénéficiaires effectifs peut s'imposer : vie privée et pénalités en jeu. Auditer tôt ces arrangements — dénouer ce qui doit l'être, rassembler NAS et renseignements pour ce qui doit déclarer — est un service essentiel avant la saison 2027.",
+     "action": "Inventorier les prête-noms des clients : titres immobiliers, comptes conjoints, placements détenus pour autrui; tester chacun contre les exclusions du par. 150(1.31) et les seuils des fiducies cotées, référer les cas incertains et préparer les renseignements fiduciaire/bénéficiaire avant le 2027-03-31."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-16",
+     "status": "in_force",
+     "source": {
+      "name": "Taxpayers' Ombudsperson — Statement encouraging CRA to improve bare trust communication (2026-12-16)",
+      "url": "https://www.canada.ca/en/taxpayers-ombudsperson/news/2026/12/the-taxpayers-ombudsperson-encourages-the-canada-revenue-agency-to-improve-its-communication-about-bare-trust-filing-obligations.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026-12-16纳税人监察专员提醒：2026年是多数bare trust首个申报年，许多人仍不知须报T3，迟报罚$25/天"
+      },
+      "en": {
+       "policy": "The Taxpayers' Ombudsperson warns on 2026-12-16: 2026 is the first reporting year for most bare trusts, many remain unaware, late filing costs $25 a day"
+      },
+      "fr": {
+       "policy": "L'ombudsman des contribuables avertit le 2026-12-16 : 2026 est la première année de déclaration pour la plupart des fiducies nues, bien des gens l'ignorent, retard à 25 $ par jour"
+      }
+     }
+    },
+    {
+     "date": "2025-11-18",
+     "status": "announced",
+     "source": {
+      "name": "CRA — Important updates to trust reporting for the 2025 taxation year (Bill C-15)",
+      "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2026/important-updates-trust-reporting-requirements.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "Bill C-15于2025-11-18提出：bare trust 2025年仍不须报，2026年起部分须报，CRA按拟议法执行"
+      },
+      "en": {
+       "policy": "Bill C-15 tabled 2025-11-18: bare trusts still need not file for 2025, certain ones must from 2026, and the CRA administers the proposed changes"
+      },
+      "fr": {
+       "policy": "Projet de loi C-15 déposé le 2025-11-18 : pas de déclaration pour les fiducies nues en 2025, certaines devront déclarer dès 2026, l'ARC applique les changements proposés"
+      }
+     }
+    },
+    {
+     "date": "2024-10-29",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Trust reporting for the 2024 tax year: bare trusts not required to file",
+      "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2024/trust-reporting-for-the-2024-tax-year.html?utm_content=2024-10-29_0186&utm_term=BareTrust_SM_FB&hsid=804e22c9-033c-47f5-817a-05fe7e5d84e5"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024-10-29 CRA宣布：bare trust 2024年亦不须报T3/Schedule 15（除非直接要求），延续2023年豁免"
+      },
+      "en": {
+       "policy": "CRA announces 2024-10-29: bare trusts need not file a T3/Schedule 15 for 2024 either (unless directly requested), extending the 2023 relief"
+      },
+      "fr": {
+       "policy": "L'ARC annonce le 2024-10-29 : les fiducies nues n'ont pas non plus à produire T3/annexe 15 pour 2024 (sauf demande directe), prolongeant l'allègement de 2023"
+      }
+     }
+    },
+    {
+     "date": "2024-03-28",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Bare trusts are exempt from trust reporting requirements for 2023",
+      "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2024/bare-trusts-exempt-from-trust-reporting-requirements-2023.html?rss"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024-03-28临截止CRA宣布：bare trust 2023年不要求报T3/Schedule 15（除非直接要求）"
+      },
+      "en": {
+       "policy": "On 2024-03-28, just before the deadline, the CRA announces bare trusts need not file a T3/Schedule 15 for 2023 unless directly requested"
+      },
+      "fr": {
+       "policy": "Le 2024-03-28, juste avant l'échéance, l'ARC annonce que les fiducies nues n'ont pas à produire T3/annexe 15 pour 2023 sauf demande directe"
+      }
+     }
+    },
+    {
+     "date": "2023-10-27",
+     "status": "announced",
+     "source": {
+      "name": "CRA — New reporting requirements for trusts as of December 31, 2023",
+      "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2023/new-reporting-requirements-trusts-as-december-31-2023.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年CRA通知：2023-12-30后结束税年的信托（含bare trust）须报T3+Schedule 15，90天内申报"
+      },
+      "en": {
+       "policy": "CRA advises in 2023: trusts with tax years ending after 2023-12-30, including bare trusts, must file a T3 plus Schedule 15 within 90 days"
+      },
+      "fr": {
+       "policy": "L'ARC avise en 2023 : les fiducies dont l'année se termine après le 2023-12-30, fiducies nues incluses, doivent produire T3 et annexe 15 dans les 90 jours"
+      }
+     }
+    },
+    {
+     "date": "2022-12-15",
+     "status": "announced",
+     "source": {
+      "name": "Finance Canada — Explanatory notes, trust reporting amendments (Bill C-32, royal assent 2022-12-15)",
+      "url": "https://fin.canada.ca/drleg-apl/2022/nwmm-amvm-1122-n-eng.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "Bill C-32于2022-12-15获御准：信托加强申报适用于2023-12-30后结束的税年，bare trust纳入150条申报范围"
+      },
+      "en": {
+       "policy": "Bill C-32 receives royal assent 2022-12-15: enhanced trust reporting applies to tax years ending after 2023-12-30, bringing bare trusts into section 150 reporting"
+      },
+      "fr": {
+       "policy": "Le projet de loi C-32 reçoit la sanction royale le 2022-12-15 : déclaration renforcée pour les années se terminant après le 2023-12-30, fiducies nues incluses à l'article 150"
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Taxpayers' Ombudsperson — Unintended Consequences: Bare Trusts (2025-03-05)",
+      "url": "https://www.canada.ca/en/taxpayers-ombudsperson/programs/reports-publications/special-reports/unintended-consequences-bare-trusts.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年前后旧制：无收入、无处置、无分配的信托一般无须报年表，bare trust更不在申报之列"
+      },
+      "en": {
+       "policy": "Under the pre-reform rules around 2021, a trust with no income, dispositions or distributions generally filed no annual return, and bare trusts were outside reporting"
+      },
+      "fr": {
+       "policy": "Sous l'ancien régime vers 2021, une fiducie sans revenu, aliénation ni attribution ne produisait généralement pas de déclaration annuelle, et les fiducies nues étaient hors champ"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "accounts": [],
+   "category": "business-tax",
+   "effective": null,
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Income Tax Folio S4-F3-C1, Price Adjustment Clauses",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-4-businesses/folio-3-general-principles-business-income-calculation/income-tax-folio-s4-f3-c1-price-adjustment-clauses.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年CRA价格调整条款立场不变：条款可写进优先股条款、通过改赎回价值调整，但须满足真诚按市价等四项条件才被承认。"
+      },
+      "en": {
+       "policy": "In 2026 CRA's price-adjustment-clause position is unchanged: the clause may sit in the preferred-share terms and adjust redemption value, but is recognized only if the four conditions, including bona fide FMV intent, are met."
+      },
+      "fr": {
+       "policy": "En 2026, la position de l'ARC sur les clauses d'ajustement de prix est inchangée : la clause peut figurer dans les modalités des privilégiées et ajuster la valeur de rachat, mais n'est reconnue que si les quatre conditions, dont l'intention réelle de transiger à la JVM, sont remplies."
+      }
+     }
+    },
+    {
+     "date": "2025-03-21",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Capital gains inclusion rate announcement",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/sole-proprietorships-partnerships/report-business-income-expenses/claiming-capital-cost-allowance/disposing-a-building-year.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025-03-21政府宣布不推进资本利得计入率上调，CRA恢复按现行二分之一计入率执行；冻结价值将来实现的利得仍按二分之一计入。"
+      },
+      "en": {
+       "policy": "On 2025-03-21 the government said it would not proceed with the capital gains inclusion-rate increase and CRA reverted to the enacted one-half rate; gains on frozen value remain half-included when realized."
+      },
+      "fr": {
+       "policy": "Le 2025-03-21, le gouvernement a renoncé à la hausse du taux d'inclusion des gains en capital et l'ARC est revenue au taux en vigueur d'un demi; les gains sur la valeur gelée restent inclus à moitié à la réalisation."
+      }
+     }
+    },
+    {
+     "date": "2024-06-25",
+     "status": "announced",
+     "source": {
+      "name": "Budget 2024 — Chapter 8 Tax Fairness",
+      "url": "https://budget.canada.ca/2024/report-rapport/chap8-en.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年预算曾提议个人年利得超$250,000部分计入率由二分之一升至三分之二，一度催热提前冻结与结晶利得；该提议后被取消（见2025年节点）。"
+      },
+      "en": {
+       "policy": "Budget 2024 proposed raising the inclusion rate from one-half to two-thirds on individuals' annual gains above $250,000, prompting early freezes and gain crystallization; the proposal was later cancelled (see 2025)."
+      },
+      "fr": {
+       "policy": "Le budget 2024 proposait de porter le taux d'inclusion d'un demi à deux tiers pour les gains annuels des particuliers au-delà de 250 000 $, ce qui a accéléré gels et cristallisations; la proposition a ensuite été annulée (voir 2025)."
+      }
+     }
+    },
+    {
+     "date": "2023-06-22",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Mandatory disclosure rules guidance",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/compliance/mandatory-disclosure-rules-overview/guidance-document.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023-06-21后强制披露新规下，CRA指引明说：没有三项通用标记（或有费用、保密保护、合同保护）的遗产冻结本身没有法定申报义务；标准价格调整条款也不算合同保护标记。"
+      },
+      "en": {
+       "policy": "Under the mandatory disclosure rules for transactions after 2023-06-21, CRA guidance states an estate freeze with none of the three hallmarks (contingent fee, confidential protection, contractual protection) has no legislative reporting obligation, and a standard price adjustment clause is not a contractual-protection hallmark."
+      },
+      "fr": {
+       "policy": "Selon les règles de divulgation obligatoire pour les opérations après le 2023-06-21, l'ARC précise qu'un gel successoral sans les trois indices (honoraires conditionnels, protection confidentielle, protection contractuelle) n'a aucune obligation légale de déclaration, et qu'une clause d'ajustement de prix standard n'est pas un indice de protection contractuelle."
+      }
+     }
+    },
+    {
+     "date": "2022-08-09",
+     "status": "consultation",
+     "source": {
+      "name": "Finance Canada — GAAR consultation",
+      "url": "https://www.canada.ca/en/department-finance/programs/consultations/2022/general-anti-avoidance-rule-consultation.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022-08-09至09-30财政部就强化一般反避税规则（GAAR）咨询，议题包括经济实质与罚则；普通冻结仍属常规规划，但激进的盈余剥离安排风险上升。"
+      },
+      "en": {
+       "policy": "From 2022-08-09 to 09-30 Finance consulted on strengthening the general anti-avoidance rule (GAAR), including economic substance and penalties; ordinary freezes remain conventional planning, but aggressive surplus-stripping became riskier."
+      },
+      "fr": {
+       "policy": "Du 2022-08-09 au 09-30, Finances a consulté sur le renforcement de la règle générale anti-évitement (RGAE), dont la substance économique et les pénalités; le gel ordinaire reste une planification conventionnelle, mais le dépouillement de surplus agressif est devenu plus risqué."
+      }
+     }
+    },
+    {
+     "date": "2021-06-29",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Bill C-208 affidavits and valuations",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/whats-new-capital-gains/affidavits-valuations-transfer-small-business-family-farm-fishing-corporation-bill-c-208.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021-06-29 C-208法案生效：合格小企业等股份转给子女/孙辈控制的公司可按独立交易计税，须交独立估值报告与宣誓书；这是冻结之外、真正出售给下一代的另一条路。"
+      },
+      "en": {
+       "policy": "Bill C-208 took effect 2021-06-29: qualifying small-business and similar shares transferred to a corporation controlled by children or grandchildren can be taxed as an arm's-length sale, with an independent valuation and affidavit required — an alternative to a freeze when the business is truly sold to the next generation."
+      },
+      "fr": {
+       "policy": "Le projet de loi C-208 est entré en vigueur le 2021-06-29 : les actions admissibles de petite entreprise transférées à une société contrôlée par les enfants ou petits-enfants peuvent être imposées comme une vente sans lien de dépendance, avec évaluation indépendante et affidavit — une autre voie que le gel lors d'une vraie vente à la relève."
+      }
+     }
+    }
+   ],
+   "i18n": {
+    "zh": {
+     "title": "遗产冻结：换固定价值优先股，未来增长转给下一代",
+     "change": "遗产冻结不是免税工具，而是把现有价值锁住：股东在公司资本重组中把某一类全部普通股换成赎回价值等于当时公平市价的固定价值优先股（常用《所得税法》第86条自动滚转，或第85条转入控股公司），新普通股由子女或家族信托认购，之后增长归新普通股。冻结价值本身仍在赎回或去世视同处置时纳税；若新股总价值低于旧股且差额是给关联人的赠与利益，第86(2)条会触发收益。估值须公平合理，价格调整条款要满足CRA条件（真诚按市价、合理估值方法、接受CRA/法院定价、差额实际调整），否则调整不被承认。",
+     "licence": "不改变保险/基金执照；冻结涉及公司法、估值与税务，代表只能做需求发现和转介，不能代拟重组文件或给税务意见。",
+     "business": "适合有私营公司、房产公司或专业公司的老钱客户：冻结后可用公司人寿保险、企业自有保单或优先股赎回节奏来准备去世税款流动性，并把增长股的受益人、信托和遗嘱一起复核。",
+     "action": "先问三件事：公司现值有没有近期估值、增长想给谁、冻结后优先股靠什么赎回；然后转介税务律师/会计师做估值与条款，保险方案只在冻结价值和税款估算出来后再定额。"
+    },
+    "en": {
+     "title": "Estate freeze: fixed-value preferred shares shift future growth to the next generation",
+     "change": "An estate freeze does not eliminate tax; it caps today's value. In a capital reorganization the shareholder exchanges all shares of a class of common shares for fixed-value preferred shares redeemable at current fair market value (often the automatic section 86 rollover, or a section 85 transfer to a holding company), while children or a family trust subscribe for new common shares that capture future growth. The frozen value is still taxed on redemption or deemed disposition at death, and subsection 86(2) can trigger a gain if the new shares are worth less than the old and the shortfall is a benefit to a related person. Valuation must be fair and reasonable, and a price adjustment clause is recognized only if CRA conditions are met (bona fide FMV intent, reasonable valuation method, acceptance of CRA/court value, and actual adjustment of any difference).",
+     "licence": "No change to insurance or fund licensing; a freeze is corporate, valuation and tax work, so representatives should identify the need and refer out rather than draft the reorganization or give tax advice.",
+     "business": "Relevant for owners of private operating, real-estate or professional corporations: once value is frozen, corporate life insurance, policy ownership and the pace of preferred-share redemptions can be sized to fund tax at death, alongside the growth shares, trust and will.",
+     "action": "Ask three things first: is there a recent valuation, who should get the growth, and what will fund preferred-share redemptions; then refer to a tax lawyer/accountant for valuation and terms, and size insurance only after the frozen value and tax estimate exist."
+    },
+    "fr": {
+     "title": "Gel successoral : des actions privilégiées à valeur fixe transfèrent la croissance future à la relève",
+     "change": "Un gel successoral n'élimine pas l'impôt; il plafonne la valeur actuelle. Lors d'une réorganisation du capital, l'actionnaire échange toutes les actions d'une catégorie d'actions ordinaires contre des actions privilégiées à valeur fixe rachetables à la juste valeur marchande du moment (souvent le roulement automatique de l'article 86, ou un transfert selon l'article 85 à une société de portefeuille), tandis que les enfants ou une fiducie familiale souscrivent de nouvelles actions ordinaires qui capteront la croissance future. La valeur gelée reste imposable au rachat ou à la disposition réputée au décès, et le paragraphe 86(2) peut déclencher un gain si les nouvelles actions valent moins que les anciennes et que l'écart est un avantage pour une personne liée. L'évaluation doit être juste et raisonnable, et une clause d'ajustement de prix n'est reconnue que si les conditions de l'ARC sont remplies (intention réelle de transiger à la JVM, méthode raisonnable, acceptation de la valeur de l'ARC ou du tribunal et ajustement réel de l'écart).",
+     "licence": "Aucun changement au permis d'assurance ou de fonds; un gel relève du droit des sociétés, de l'évaluation et de la fiscalité : le représentant repère le besoin et réfère, sans rédiger la réorganisation ni donner d'avis fiscal.",
+     "business": "Pertinent pour les propriétaires de sociétés privées d'exploitation, immobilières ou professionnelles : une fois la valeur gelée, l'assurance vie corporative, la propriété de la police et le rythme de rachat des privilégiées peuvent être dimensionnés pour payer l'impôt au décès, avec les actions de croissance, la fiducie et le testament.",
+     "action": "Poser d'abord trois questions : existe-t-il une évaluation récente, qui doit recevoir la croissance et qu'est-ce qui financera le rachat des privilégiées; puis référer à un avocat fiscaliste ou comptable pour l'évaluation et les modalités, et ne dimensionner l'assurance qu'après l'estimation de la valeur gelée et de l'impôt."
+    }
+   },
+   "id": "estate-freeze-preferred-shares-section-86",
+   "published": "2026-01-01",
+   "source": {
+    "name": "Justice Laws — Income Tax Act, section 86",
+    "url": "https://lois.justice.gc.ca/eng/acts/i-3.3/page-62.html"
+   },
+   "status": "in_force"
+  },
+  {
+   "accounts": [],
+   "category": "business-tax",
+   "effective": null,
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T2 Corporation Income Tax Return (2026)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2/t2-26e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年T2表仍分ERDTOH（第530行）与NERDTOH（第545行）两池，股息退税按所派合格/非合格股息的38⅓%与池余额孰低计算。"
+      },
+      "en": {
+       "policy": "The 2026 T2 still tracks ERDTOH (line 530) and NERDTOH (line 545) separately, with the dividend refund at 38⅓% of eligible or non-eligible dividends paid, capped at the pool balance."
+      },
+      "fr": {
+       "policy": "La T2 de 2026 suit toujours l'ERDTOH (ligne 530) et le NERDTOH (ligne 545) séparément, le remboursement étant de 38⅓ % des dividendes déterminés ou non déterminés versés, plafonné au solde du compte."
+      }
+     }
+    },
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T2 Schedule 3 (2025), Part IV tax",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2sch3/t2sch3-25e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年附表3：收到股息的第四部分税按38⅓%计，关联公司股息的ERDTOH归属要看付款公司退税来自哪个池。"
+      },
+      "en": {
+       "policy": "2025 Schedule 3: Part IV tax on dividends received is 38⅓%, and for connected-corporation dividends the ERDTOH allocation depends on which pool funded the payer's dividend refund."
+      },
+      "fr": {
+       "policy": "Annexe 3 de 2025 : l'impôt de la partie IV sur les dividendes reçus est de 38⅓ %, et pour les dividendes de sociétés rattachées, l'attribution à l'ERDTOH dépend du compte ayant financé le remboursement du payeur."
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T2 Corporation Income Tax Return (2024)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2/t2-24e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年T2表两池结构与38⅓%退税率不变；汇总投资收入的30⅔%为可退还第一部分税上限口径。"
+      },
+      "en": {
+       "policy": "The 2024 T2 keeps the two-pool structure and 38⅓% refund rate; 30⅔% of aggregate investment income is the refundable Part I tax measure."
+      },
+      "fr": {
+       "policy": "La T2 de 2024 conserve la structure à deux comptes et le taux de remboursement de 38⅓ %; 30⅔ % du revenu de placement global mesure l'impôt remboursable de la partie I."
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Dividend refund rules (Budget 2018 Q&A)",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2018-equality-growth-strong-middle-class/passive-investment-income/dividend-refund-rules.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年执行的仍是2019年起的两池制：退还税一般只在派非合格股息时退，例外是合格组合股息产生的ERDTOH可随合格股息退。"
+      },
+      "en": {
+       "policy": "In 2023 the two-pool system in place since 2019 still applied: refunds generally arise only on non-eligible dividends, except ERDTOH from eligible portfolio dividends, which can be refunded on eligible dividends."
+      },
+      "fr": {
+       "policy": "En 2023, le système à deux comptes en place depuis 2019 s'appliquait toujours : le remboursement naît généralement des dividendes non déterminés, sauf l'ERDTOH provenant de dividendes déterminés de portefeuille, remboursable sur dividendes déterminés."
+      }
+     }
+    },
+    {
+     "date": "2022-04-07",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T4012 Chapter 7, line 604 refundable tax",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-7-page-8-t2-return.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022-04-06后开始的税年，实质CCPC（substantive CCPC）投资收入也缴10⅔%附加可退还税并记入NERDTOH，堵住先脱离CCPC身份再赚被动收入的路。"
+      },
+      "en": {
+       "policy": "For tax years starting after 2022-04-06, a substantive CCPC also pays the 10⅔% additional refundable tax on investment income into NERDTOH, closing the route of dropping CCPC status before earning passive income."
+      },
+      "fr": {
+       "policy": "Pour les années d'imposition commençant après le 2022-04-06, une SPCC en substance paie aussi l'impôt remboursable additionnel de 10⅔ % sur le revenu de placement au NERDTOH, fermant la voie consistant à perdre le statut de SPCC avant de gagner du revenu passif."
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T2 Corporation Income Tax Return (2021)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2/t2-21e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年T2表已按ERDTOH/NERDTOH两池结转上年余额（第520/535行），两池制进入常规申报。"
+      },
+      "en": {
+       "policy": "The 2021 T2 already carried ERDTOH and NERDTOH opening balances separately (lines 520/535); the two-pool system was routine filing by then."
+      },
+      "fr": {
+       "policy": "La T2 de 2021 reportait déjà séparément les soldes d'ouverture ERDTOH et NERDTOH (lignes 520/535); le système à deux comptes faisait partie de la déclaration courante."
+      }
+     }
+    }
+   ],
+   "i18n": {
+    "zh": {
+     "title": "RDTOH退还税：公司投资收入先重税、派息时按38⅓%退回",
+     "change": "私人公司投资收入（利息、租金、应税资本利得等汇总投资收入）先按高税率缴税，其中30⅔%记入非合格RDTOH（NERDTOH）；收到加拿大公司股息缴的第四部分税（38⅓%）按股息性质记入合格RDTOH（ERDTOH，主要来自非关联公司合格股息）或NERDTOH。公司派应税股息时取得股息退税：合格股息只能从ERDTOH退，非合格股息先退NERDTOH、超出部分可再退ERDTOH，退税为股息的38⅓%且不超过账户余额。不派息，退还税就一直锁在公司里；资本股息不产生退税。",
+     "licence": "不改变执照；RDTOH余额、股息性质与派息时点属会计税务决定，基金/保险代表应让客户会计师确认后再谈公司内投资或保单配置。",
+     "business": "控股公司客户最容易误解的一点：公司里赚投资收入并不比个人便宜，只是把一部分税变成派息才退的押金。复核公司投资组合、保单现金价值与派息计划时，要把ERDTOH/NERDTOH余额和GRIP、CDA一起看。",
+     "action": "年度复核时请客户向会计师要四个数：ERDTOH、NERDTOH、GRIP、CDA余额；派息前先算要派多少非合格股息才能把NERDTOH退满（约每退$1需派$2.61股息）。"
+    },
+    "en": {
+     "title": "RDTOH dividend refund: corporate investment income is taxed high first, refunded at 38⅓% of dividends paid",
+     "change": "A private corporation pays high upfront tax on investment income (interest, rent, taxable capital gains and other aggregate investment income), with 30⅔% recorded in non-eligible RDTOH (NERDTOH); Part IV tax (38⅓%) on Canadian dividends received goes to eligible RDTOH (ERDTOH, mainly eligible dividends from non-connected corporations) or NERDTOH depending on the dividend. When the corporation pays taxable dividends it earns a dividend refund: eligible dividends draw only on ERDTOH, non-eligible dividends draw NERDTOH first and then ERDTOH for any excess, at 38⅓% of dividends paid up to the account balance. No dividend, no refund — the tax stays locked in the corporation; capital dividends generate no refund.",
+     "licence": "No licence change; RDTOH balances, dividend character and payment timing are accounting and tax decisions, so fund and insurance representatives should have the client's accountant confirm before discussing corporate investments or policy placement.",
+     "business": "The point holding-company clients most often miss: earning investment income in a corporation is not cheaper than personally — part of the tax is a deposit refunded only when dividends are paid. Review corporate portfolios and policy cash values together with ERDTOH/NERDTOH, GRIP and CDA balances.",
+     "action": "At the annual review, ask the client to get four numbers from their accountant — ERDTOH, NERDTOH, GRIP and CDA balances — and before paying dividends calculate the non-eligible dividend needed to recover NERDTOH in full (about $2.61 of dividends per $1 of refund)."
+    },
+    "fr": {
+     "title": "Remboursement RDTOH : le revenu de placement corporatif est d'abord taxé lourdement, puis remboursé à 38⅓ % des dividendes versés",
+     "change": "Une société privée paie d'abord un impôt élevé sur son revenu de placement (intérêts, loyers, gains en capital imposables et autre revenu de placement global), dont 30⅔ % est inscrit au RDTOH non déterminé (NERDTOH); l'impôt de la partie IV (38⅓ %) sur les dividendes canadiens reçus va au RDTOH déterminé (ERDTOH, surtout les dividendes déterminés de sociétés non rattachées) ou au NERDTOH selon le dividende. Quand la société verse des dividendes imposables, elle obtient un remboursement au titre de dividendes : les dividendes déterminés ne puisent que dans l'ERDTOH, les non déterminés d'abord dans le NERDTOH puis, pour l'excédent, dans l'ERDTOH, à raison de 38⅓ % des dividendes versés jusqu'au solde du compte. Sans dividende, pas de remboursement : l'impôt reste bloqué dans la société; les dividendes en capital ne donnent aucun remboursement.",
+     "licence": "Aucun changement de permis; les soldes RDTOH, la nature des dividendes et le moment des versements relèvent de la comptabilité et de la fiscalité : le représentant doit faire confirmer par le comptable du client avant de discuter placements corporatifs ou police.",
+     "business": "Le point que les clients en société de portefeuille manquent le plus : gagner du revenu de placement en société n'est pas moins cher que personnellement — une partie de l'impôt est un dépôt remboursé seulement au versement de dividendes. Revoir portefeuilles corporatifs et valeurs de rachat avec les soldes ERDTOH/NERDTOH, GRIP et CDC.",
+     "action": "À la révision annuelle, demander au client quatre chiffres à son comptable — soldes ERDTOH, NERDTOH, GRIP et CDC — et, avant tout dividende, calculer le dividende non déterminé nécessaire pour récupérer tout le NERDTOH (environ 2,61 $ de dividendes par 1 $ de remboursement)."
+    }
+   },
+   "id": "rdtoh-dividend-refund-corporate-investment-income",
+   "published": "2026-01-01",
+   "source": {
+    "name": "CRA — T4012 T2 Guide, Chapter 6 (RDTOH)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4012/t2-corporation-income-tax-guide-chapter-6-pages-6-7-t2-return.html#P3074_227259"
+   },
+   "status": "in_force"
+  },
+  {
+   "accounts": [],
+   "category": "personal-tax",
+   "effective": null,
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Principal residence",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12700-capital-gains/principal-residence-other-real-estate.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年CRA口径不变：出售主居所必须在附表3申报并指定，另填T2091(IND)；每个家庭单位每年只能指定一套。"
+      },
+      "en": {
+       "policy": "In 2026 CRA's position is unchanged: a principal-residence sale must be reported and designated on Schedule 3 with Form T2091(IND), and only one property per family unit can be designated per year."
+      },
+      "fr": {
+       "policy": "En 2026, la position de l'ARC est inchangée : la vente d'une résidence principale doit être déclarée et désignée à l'annexe 3 avec le formulaire T2091(IND), et une seule propriété par unité familiale peut être désignée par année."
+      }
+     }
+    },
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T2091(IND) (2025)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2091ind/t2091ind-fill-25e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年T2091表保留翻房警告：2022年后处置、持有不足365天的住房利润按经营收入纳税、不能用主居所豁免（人生大事例外除外）。"
+      },
+      "en": {
+       "policy": "The 2025 T2091 keeps the flipped-property warning: for dispositions after 2022, profit on a housing unit owned less than 365 days is business income and the principal residence exemption is unavailable, life-event exceptions aside."
+      },
+      "fr": {
+       "policy": "Le T2091 de 2025 conserve l'avertissement sur les biens retournés : pour les dispositions après 2022, le profit d'un logement détenu moins de 365 jours est un revenu d'entreprise et l'exemption pour résidence principale est inapplicable, sauf exceptions d'événements de vie."
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T2091(IND) (2024)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2091ind/t2091ind-24e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年T2091表：每年只能指定一套，但同年卖旧买新时加一规则可让两套房同年都享豁免计算。"
+      },
+      "en": {
+       "policy": "The 2024 T2091: only one property can be designated per year, but the plus-one rule lets both properties benefit in the year one home is sold and another acquired."
+      },
+      "fr": {
+       "policy": "Le T2091 de 2024 : une seule propriété peut être désignée par année, mais la règle du plus un permet aux deux propriétés d'en bénéficier l'année de la vente de l'une et de l'acquisition de l'autre."
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Residential property flipping rule",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/residential-property-flipping-rule.html?utm_campaign=not-applicable&utm_medium=vanity-url&utm_source=canada-ca_cra-property-flipping"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023-01-01起翻房推定规则生效：持有不足365天出售的加拿大住房利润视为经营收入全额纳税，不享资本利得计入率也不享主居所豁免（人生大事例外除外）。"
+      },
+      "en": {
+       "policy": "From 2023-01-01 the flipped-property deeming rule applies: profit on a Canadian housing unit owned less than 365 days is deemed business income, fully taxed with no capital-gains inclusion rate and no principal residence exemption, life-event exceptions aside."
+      },
+      "fr": {
+       "policy": "Depuis le 2023-01-01, la règle des biens retournés s'applique : le profit d'un logement canadien détenu moins de 365 jours est réputé revenu d'entreprise, entièrement imposé sans taux d'inclusion ni exemption pour résidence principale, sauf exceptions d'événements de vie."
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T1079, designation by a personal trust",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t1079/t1079-20e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年信托指定仍用T1079表：须确认指定受益人及其家庭单位同年没有指定其他房产，并区分2016年前后指定年份与合格信托要求。"
+      },
+      "en": {
+       "policy": "In 2022 trust designation still used Form T1079: the trustee confirms no specified beneficiary or family-unit member designated another property in those years, separating pre- and post-2016 designation years and the eligible-trust requirement."
+      },
+      "fr": {
+       "policy": "En 2022, la désignation par une fiducie utilisait toujours le formulaire T1079 : le fiduciaire confirme qu'aucun bénéficiaire déterminé ni membre de son unité familiale n'a désigné une autre propriété ces années-là, en distinguant les années avant et après 2016 et l'exigence de fiducie admissible."
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Income Tax Folio S1-F3-C2, Principal Residence",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-1-individuals/folio-3-family-unit-issues/income-tax-folio-s1-f3-c2-principal-residence.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年CRA主居所 folio 口径：个人信托可指定主居所，但指定受益人家庭单位同年不得再指定另一套，2016年后另加合格信托限制。"
+      },
+      "en": {
+       "policy": "CRA's 2021 principal-residence folio position: a personal trust may designate a principal residence, but the specified beneficiary's family unit cannot designate another property for the same year, with the eligible-trust limit added for post-2016 years."
+      },
+      "fr": {
+       "policy": "Position du folio de l'ARC de 2021 : une fiducie personnelle peut désigner une résidence principale, mais l'unité familiale du bénéficiaire déterminé ne peut désigner une autre propriété la même année, avec la limite de fiducie admissible ajoutée après 2016."
+      }
+     }
+    }
+   ],
+   "i18n": {
+    "zh": {
+     "title": "主居所豁免与信托指定：普通家族信托2016年后一般指不了",
+     "change": "主居所豁免（PRE）每个家庭单位每年只能指定一套房，指定在出售时做：个人用附表3加T2091(IND)表，个人信托用T1079表随T3申报并列明指定受益人。关键限制：2016年后开始的税年，信托必须是合格信托才能指定——只有三类：终身受益信托（alter ego、配偶/共同法伴侣、联合配偶等，指定受益人须为设立人或其配偶且当年居加）、合格残疾信托、以及指定受益人为未满18岁居加子女且父母一方已故等情形的信托。普通家族信托持有自住房或度假屋，2016年后年份一般不能再靠信托指定拿豁免（2016年底前已持有且连续持有到出售的，2016年前累积利得有过渡保护）。另外持有不足365天出售的翻房规则下，利润按经营收入全额纳税、不能用PRE（人生大事例外除外）。",
+     "licence": "不改变执照；房产放不放进信托、指定哪套房属税务法律决定，代表只做提醒和转介，不代填T1079/T2091。",
+     "business": "老钱客户常把度假屋、第二套房放进家族信托以为还能免税——这是最常见的误会。做遗产复核时把每套房的持有方式、指定年份和家庭单位占用情况列成表，能避免出售时才发现豁免年份不够。",
+     "action": "出售或转入信托前先核对：持有者是谁、信托是否属三类合格信托、配偶/未成年子女同年有没有指定别的房；三项有一项不对，先找税务顾问再签约。"
+    },
+    "en": {
+     "title": "Principal residence exemption and trust designation: ordinary family trusts generally cannot designate after 2016",
+     "change": "The principal residence exemption (PRE) allows one designated property per family unit per year, designated when the property is sold: individuals use Schedule 3 plus Form T2091(IND), personal trusts use Form T1079 with the T3 return listing specified beneficiaries. The key limit: for tax years beginning after 2016 a trust must be an eligible trust to designate — only three categories qualify: life-time benefit trusts (alter ego, spousal/common-law partner, joint spousal and similar, where the specified beneficiary is the settlor or spouse resident in Canada that year), qualified disability trusts, and trusts whose specified beneficiary is a Canadian-resident child under 18 in the deceased-parent circumstances described by CRA. An ordinary family trust holding a home or cottage generally cannot designate for post-2016 years (with transitional protection for gains accrued to the end of 2016 if the trust owned the property then and continuously until disposition). Separately, under the flipped-property rule, profit on a housing unit owned less than 365 days is fully taxed as business income with no PRE, life-event exceptions aside.",
+     "licence": "No licence change; whether to hold property in a trust and which property to designate are tax and legal decisions — representatives should flag and refer, not complete T1079 or T2091 forms.",
+     "business": "Wealthy clients often assume a cottage or second home in a family trust stays tax-free — the most common misunderstanding here. An estate review that tables each property's ownership, designated years and family-unit usage prevents discovering a shortfall of exempt years at sale time.",
+     "action": "Before a sale or transfer into trust, check who owns the property, whether the trust is one of the three eligible categories, and whether a spouse or minor child designated another property in the same years; if any answer is wrong, get tax advice before signing."
+    },
+    "fr": {
+     "title": "Exemption pour résidence principale et désignation par une fiducie : la fiducie familiale ordinaire ne peut généralement plus désigner après 2016",
+     "change": "L'exemption pour résidence principale (ERP) ne permet qu'une propriété désignée par unité familiale par année, désignée à la vente : les particuliers utilisent l'annexe 3 et le formulaire T2091(IND), les fiducies personnelles le formulaire T1079 avec la déclaration T3 en nommant les bénéficiaires déterminés. Limite clé : pour les années d'imposition commençant après 2016, la fiducie doit être une fiducie admissible — trois catégories seulement : les fiducies au bénéfice exclusif du vivant (alter ego, conjoint ou conjoint de fait, conjointe, etc., où le bénéficiaire déterminé est le constituant ou son conjoint résidant au Canada cette année-là), les fiducies admissibles pour personne handicapée et les fiducies dont le bénéficiaire déterminé est un enfant de moins de 18 ans résidant au Canada dans les cas de parent décédé décrits par l'ARC. Une fiducie familiale ordinaire détenant une maison ou un chalet ne peut généralement pas désigner pour les années postérieures à 2016 (avec protection transitoire pour les gains accumulés jusqu'à la fin de 2016 si la fiducie détenait alors la propriété et continuellement jusqu'à la disposition). Par ailleurs, selon la règle des biens retournés, le profit d'un logement détenu moins de 365 jours est entièrement imposé comme revenu d'entreprise sans ERP, sauf exceptions d'événements de vie.",
+     "licence": "Aucun changement de permis; détenir un immeuble en fiducie et choisir la propriété à désigner relèvent de la fiscalité et du droit : le représentant signale et réfère, sans remplir les formulaires T1079 ou T2091.",
+     "business": "Les clients fortunés supposent souvent qu'un chalet ou une deuxième maison en fiducie familiale reste libre d'impôt — le malentendu le plus fréquent. Une révision successorale qui tabule détention, années désignées et usage par l'unité familiale évite de découvrir un manque d'années exemptes à la vente.",
+     "action": "Avant une vente ou un transfert en fiducie, vérifier qui détient la propriété, si la fiducie est de l'une des trois catégories admissibles et si un conjoint ou un enfant mineur a désigné une autre propriété les mêmes années; si une réponse cloche, consulter un fiscaliste avant de signer."
+    }
+   },
+   "id": "principal-residence-exemption-trust-designation",
+   "published": "2026-01-01",
+   "source": {
+    "name": "CRA — Principal residence exemption: trust eligibility",
+    "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/budget-2016-growing-middle-class/proposed-changes-claiming-principal-residence-exemption.html"
+   },
+   "status": "in_force"
+  },
+  {
+   "accounts": [],
+   "category": "personal-tax",
+   "effective": null,
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "IRS — What's new, estate and gift tax",
+      "url": "https://www.irs.gov/businesses/small-businesses-self-employed/whats-new-estate-and-gift-tax"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年美国基本豁免额为US$15,000,000（2025-07-04签署的Public Law 119-21修订），加拿大人按比例抵免的基数相应提高。"
+      },
+      "en": {
+       "policy": "The 2026 U.S. basic exclusion amount is US$15,000,000 under Public Law 119-21 signed 2025-07-04, raising the base for a Canadian's pro-rated treaty credit."
+      },
+      "fr": {
+       "policy": "L'exclusion de base américaine de 2026 est de 15 000 000 $ US selon la Public Law 119-21 signée le 2025-07-04, ce qui relève la base du crédit proportionnel d'un Canadien."
+      }
+     }
+    },
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "IRS — Tax inflation adjustments for tax year 2025",
+      "url": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年去世者美国基本豁免额US$13,990,000，高于2024年的US$13,610,000。"
+      },
+      "en": {
+       "policy": "Estates of decedents dying in 2025 have a U.S. basic exclusion of US$13,990,000, up from US$13,610,000 for 2024."
+      },
+      "fr": {
+       "policy": "Les successions des personnes décédées en 2025 ont une exclusion de base américaine de 13 990 000 $ US, contre 13 610 000 $ US en 2024."
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "IRS — Tax inflation adjustments for tax year 2024",
+      "url": "https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2024"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年去世者美国基本豁免额US$13,610,000，高于2023年的US$12,920,000。"
+      },
+      "en": {
+       "policy": "Estates of decedents dying in 2024 have a U.S. basic exclusion of US$13,610,000, up from US$12,920,000 for 2023."
+      },
+      "fr": {
+       "policy": "Les successions des personnes décédées en 2024 ont une exclusion de base américaine de 13 610 000 $ US, contre 12 920 000 $ US en 2023."
+      }
+     }
+    },
+    {
+     "date": "2023-05-26",
+     "status": "in_force",
+     "source": {
+      "name": "IRS — IRM 4.25.4 International Estate and Gift Tax Examinations",
+      "url": "https://www.irs.gov/irm/part4/irm_04-025-004"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023-05-26 IRS国际遗产税审查手册确认加美协定三件套：按比例统一抵免、配偶抵免、全球遗产不超过US$1,200,000的小遗产豁免（美国证券等资产）。"
+      },
+      "en": {
+       "policy": "The IRS international estate examination manual dated 2023-05-26 confirms the Canada treaty trio: pro-rated unified credit, marital credit, and the small-estate exemption for U.S. securities and certain property where the worldwide estate does not exceed US$1,200,000."
+      },
+      "fr": {
+       "policy": "Le manuel d'examen international des successions de l'IRS daté du 2023-05-26 confirme le trio conventionnel Canada : crédit unifié proportionnel, crédit matrimonial et exemption des petites successions pour les titres américains et certains biens si la succession mondiale ne dépasse pas 1 200 000 $ US."
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "IRS — Tax inflation adjustments for tax year 2022",
+      "url": "https://www.irs.gov/newsroom/irs-provides-tax-inflation-adjustments-for-tax-year-2022"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年去世者美国基本豁免额US$12,060,000，高于2021年的US$11,700,000。"
+      },
+      "en": {
+       "policy": "Estates of decedents dying in 2022 have a U.S. basic exclusion of US$12,060,000, up from US$11,700,000 for 2021."
+      },
+      "fr": {
+       "policy": "Les successions des personnes décédées en 2022 ont une exclusion de base américaine de 12 060 000 $ US, contre 11 700 000 $ US en 2021."
+      }
+     }
+    },
+    {
+     "date": "2021-09-01",
+     "status": "in_force",
+     "source": {
+      "name": "IRS — Instructions for Form 706-NA (Rev. September 2021)",
+      "url": "https://www.irs.gov/pub/irs-prior/i706na--2021.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年706-NA说明：美国境内资产超过US$60,000须在去世后9个月内申报；加拿大在死亡税协定名单内，协定依据为加美协定第XXIX B条。"
+      },
+      "en": {
+       "policy": "The 2021 Form 706-NA instructions: filing is required within nine months of death if U.S.-situated assets exceed US$60,000; Canada is listed among death-tax-treaty countries under Article XXIX B of the Canada–U.S. convention."
+      },
+      "fr": {
+       "policy": "Instructions du formulaire 706-NA de 2021 : déclaration requise dans les neuf mois du décès si les biens situés aux États-Unis dépassent 60 000 $ US; le Canada figure parmi les pays de convention sur les droits de succession selon l'article XXIX B de la convention Canada–États-Unis."
+      }
+     }
+    }
+   ],
+   "i18n": {
+    "zh": {
+     "title": "美国遗产税与加拿大人：协定按比例抵免，不是整额豁免",
+     "change": "非美国公民、非美国定居的加拿大人只就美国境内资产（美国房产、美国公司股票等）缴美国遗产税；美国境内资产超过US$60,000就要在去世后9个月内报Form 706-NA。无协定时统一抵免只有US$13,000；加美协定第XXIX B条给加拿大居民（非美国公民）按比例抵免：美国公民可享的统一抵免 × 美国境内遗产÷全球遗产，取其与US$13,000孰高。2026年美国基本豁免额升至US$15,000,000，按比例抵免的基数随之变大，但全球遗产越大、美国资产占比越小，能抵的比例越低。另有配偶抵免（执行人选择协定利益并放弃婚姻扣除时，上限为统一抵免与转给配偶合格财产应纳美国税孰低）、全球遗产不超过US$1,200,000时美国证券等资产的小遗产保护，以及加拿大一侧对美国遗产税的有限抵扣（第XXIX B(6)条，限于当年美国来源收入/利得的加拿大税）。",
+     "licence": "不改变加拿大执照；美国遗产税申报与资产持有结构属跨境税务法律事务，代表只能识别美国资产敞口并转介跨境顾问，不能代报706-NA。",
+     "business": "持有美国股票、ETF、度假屋的老钱客户，风险不在税率而在占比：全球资产大、美国资产集中时按比例抵免可能不够。做遗产复核时把美国境内资产清单、全球遗产估值和配偶国籍/居住地一起列出，是保险与持有结构讨论的前提。",
+     "action": "先盘点三件事：美国境内资产市值、全球遗产总值、配偶是否为美国公民或居民；占比算出来后再谈是否需要调整持有方式或用保险准备流动性，不要先承诺免税。"
+    },
+    "en": {
+     "title": "U.S. estate tax for Canadians: the treaty credit is pro-rated, not a full exemption",
+     "change": "A Canadian who is neither a U.S. citizen nor U.S.-domiciled pays U.S. estate tax only on U.S.-situated assets (U.S. real estate, shares of U.S. corporations and the like), and Form 706-NA is due within nine months of death if U.S.-situated assets exceed US$60,000. Without a treaty the unified credit is only US$13,000; Article XXIX B of the Canada–U.S. convention gives a Canadian resident (not a U.S. citizen) a pro-rated credit: the unified credit available to a U.S. citizen multiplied by U.S.-situated estate over worldwide estate, or US$13,000 if greater. The 2026 U.S. basic exclusion rises to US$15,000,000, enlarging the base for the pro-rated credit, but the larger the worldwide estate and the smaller the U.S. share, the smaller the fraction sheltered. There is also a marital credit (executor elects treaty benefits and waives the marital deduction, capped at the lesser of the unified credit and U.S. tax on qualifying property passing to the spouse), small-estate protection for U.S. securities and certain property where the worldwide estate does not exceed US$1,200,000, and a limited Canadian deduction for U.S. estate tax under Article XXIX B(6), confined to Canadian tax on U.S.-source income and gains for the year.",
+     "licence": "No change to Canadian licensing; U.S. estate filings and holding structures are cross-border tax and legal work — representatives should identify U.S. asset exposure and refer out, not prepare Form 706-NA.",
+     "business": "For wealthy clients holding U.S. stocks, ETFs or a vacation home, the risk is the ratio, not the rate: a large worldwide estate with concentrated U.S. assets may not be fully sheltered by the pro-rated credit. Listing U.S.-situated assets, worldwide estate value and the spouse's citizenship and residence is the prerequisite to any insurance or holding-structure discussion.",
+     "action": "Inventory three things first: value of U.S.-situated assets, total worldwide estate, and whether the spouse is a U.S. citizen or resident; only after the ratio is known discuss holding changes or insurance for liquidity — do not promise tax-free treatment first."
+    },
+    "fr": {
+     "title": "Impôt successoral américain pour les Canadiens : le crédit conventionnel est proportionnel, pas une exemption totale",
+     "change": "Un Canadien qui n'est ni citoyen américain ni domicilié aux États-Unis ne paie l'impôt successoral américain que sur ses biens situés aux États-Unis (immeubles américains, actions de sociétés américaines, etc.), et le formulaire 706-NA est dû dans les neuf mois du décès si ces biens dépassent 60 000 $ US. Sans convention, le crédit unifié n'est que de 13 000 $ US; l'article XXIX B de la convention Canada–États-Unis donne au résident canadien (non citoyen américain) un crédit proportionnel : le crédit unifié d'un citoyen américain multiplié par la succession située aux États-Unis divisée par la succession mondiale, ou 13 000 $ US si c'est plus élevé. L'exclusion de base américaine passe à 15 000 000 $ US en 2026, ce qui grossit la base du crédit proportionnel, mais plus la succession mondiale est grande et la part américaine petite, plus la fraction abritée est faible. S'ajoutent un crédit matrimonial (l'exécuteur choisit les avantages de la convention et renonce à la déduction matrimoniale, plafonné au moindre du crédit unifié et de l'impôt américain sur les biens admissibles transmis au conjoint), la protection des petites successions pour les titres américains et certains biens si la succession mondiale ne dépasse pas 1 200 000 $ US, et une déduction canadienne limitée pour l'impôt successoral américain selon l'article XXIX B(6), limitée à l'impôt canadien sur le revenu et les gains de source américaine de l'année.",
+     "licence": "Aucun changement au permis canadien; les déclarations successorales américaines et les structures de détention relèvent de la fiscalité et du droit transfrontaliers : le représentant repère l'exposition aux biens américains et réfère, sans préparer le formulaire 706-NA.",
+     "business": "Pour les clients fortunés détenant actions, FNB ou résidence de vacances aux États-Unis, le risque est le ratio, pas le taux : une grande succession mondiale avec des biens américains concentrés peut ne pas être entièrement abritée par le crédit proportionnel. Lister les biens situés aux États-Unis, la valeur mondiale et la citoyenneté et résidence du conjoint est le préalable à toute discussion d'assurance ou de structure.",
+     "action": "Inventorier d'abord trois choses : valeur des biens situés aux États-Unis, succession mondiale totale et citoyenneté ou résidence américaine du conjoint; ne discuter changements de détention ou assurance liquidité qu'après le ratio — ne pas promettre d'abord un traitement libre d'impôt."
+    }
+   },
+   "id": "us-estate-tax-canadians-treaty-credit",
+   "published": "2026-01-01",
+   "source": {
+    "name": "Finance Canada — Canada–U.S. Convention, Article XXIX B",
+    "url": "https://www.canada.ca/en/department-finance/programs/tax-policy/tax-treaties/country/united-states-america-convention-consolidated-1980-1983-1984-1997.html"
+   },
+   "status": "in_force"
+  },
+  {
+   "accounts": [],
+   "category": "personal-tax",
+   "effective": null,
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Summary policy C02, Charitable remainder trust",
+      "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/policies-guidance/summary-policy-c02-charitable-remainder-trust.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年CRA慈善余值信托政策不变：保留终身权益、余值不可撤销赠给注册慈善机构，余值归属时按其公平市价开收据。"
+      },
+      "en": {
+       "policy": "In 2026 CRA's charitable remainder trust policy is unchanged: retain a life interest, gift the residual interest irrevocably to a registered charity, and receipt the residual's fair market value when it vests in the charity."
+      },
+      "fr": {
+       "policy": "En 2026, la politique de l'ARC sur les fiducies résiduaires de bienfaisance est inchangée : conserver un intérêt viager, donner irrévocablement l'intérêt résiduel à un organisme enregistré et émettre un reçu pour sa juste valeur marchande à sa dévolution."
+      }
+     }
+    },
+    {
+     "date": "2025-07-30",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T4033 Completing the Registered Charity Information Return",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4033.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025-07-30更新的T4033指南仍为第24版口径，含DAF申报问题C18（第5860行）与支出配额说明。"
+      },
+      "en": {
+       "policy": "The T4033 guide updated 2025-07-30 remains the version-24 guidance, including the DAF reporting question C18 (line 5860) and disbursement quota instructions."
+      },
+      "fr": {
+       "policy": "Le guide T4033 mis à jour le 2025-07-30 reste la version 24, incluant la question C18 sur les DAF (ligne 5860) et les instructions sur le contingent des versements."
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Budget 2024 — Notice of Ways and Means Motion (AMT)",
+      "url": "https://budget.canada.ca/2024/report-rapport/nwmm-amvm-1-en.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年替代最低税改革适用于2023-12-31后开始的税年，AMT率为20.5%；大额DAF/CRT捐赠当年须另算AMT，未必能把税降到零。"
+      },
+      "en": {
+       "policy": "The 2024 alternative minimum tax reform applies to tax years beginning after 2023-12-31 with a 20.5% AMT rate; a large DAF or CRT gift needs a separate AMT calculation and may not reduce tax to zero in the gift year."
+      },
+      "fr": {
+       "policy": "La réforme de l'impôt minimum de remplacement de 2024 s'applique aux années commençant après le 2023-12-31 avec un taux d'IMR de 20,5 %; un don DAF ou CRT important exige un calcul d'IMR distinct et peut ne pas ramener l'impôt à zéro l'année du don."
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Disbursement quota calculation",
+      "url": "https://www.canada.ca/en/revenue-agency/services/charities-giving/charities/operating-a-registered-charity/annual-spending-requirement-disbursement-quota/disbursement-quota-calculation.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023-01-01起慈善机构支出配额：未用于慈善活动/行政的财产平均值100万加元以内按3.5%、超出部分按5%计算最低支出，DAF所在机构也要满足。"
+      },
+      "en": {
+       "policy": "From 2023-01-01 the charity disbursement quota is 3.5% of average property not used in charitable activities or administration up to $1 million and 5% above that; the charity hosting a DAF must meet it too."
+      },
+      "fr": {
+       "policy": "Depuis le 2023-01-01, le contingent des versements est de 3,5 % de la valeur moyenne des biens non utilisés pour les activités de bienfaisance ou l'administration jusqu'à 1 million de dollars et de 5 % au-delà; l'organisme hébergeant un DAF doit aussi le respecter."
+      }
+     }
+    },
+    {
+     "date": "2022-06-23",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — T4033 guide (version 23)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4033/t4033-completing-registered-charity-information-return-23.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022-06-23预算实施法获御准，注册慈善机构可向非合格受赠者（grantees）拨款，DAF拨款对象范围随之扩大到合规的非慈善机构项目。"
+      },
+      "en": {
+       "policy": "Budget Implementation Act, 2022, No. 1 received royal assent on 2022-06-23, allowing registered charities to make grants to non-qualified donees (grantees) and widening where DAF grants can go under the qualifying-disbursement rules."
+      },
+      "fr": {
+       "policy": "La Loi d'exécution du budget de 2022, no 1, a reçu la sanction royale le 2022-06-23, permettant aux organismes enregistrés de subventionner des donataires non reconnus et élargissant les destinations possibles des subventions DAF selon les règles de versements admissibles."
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — IT-226R Gift of a residual interest (archived)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/it226r/archived-gift-a-charity-a-residual-interest-real-property-equitable-interest-a-trust.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年余值赠与仍按IT-226R四要件判断：自愿转让、权益在转让时确定归属、不可撤销、慈善机构最终取得完整所有权，缺一不算赠与。"
+      },
+      "en": {
+       "policy": "In 2021 a residual-interest gift was still tested against IT-226R's four requirements: voluntary transfer, interest vested and ascertained at transfer, irrevocability, and the charity eventually receiving full ownership — missing any one, there is no gift."
+      },
+      "fr": {
+       "policy": "En 2021, un don d'intérêt résiduel se jugeait toujours selon les quatre exigences de l'IT-226R : transfert volontaire, intérêt dévolu et déterminé au transfert, irrévocabilité et pleine propriété éventuelle pour l'organisme — sans l'une d'elles, pas de don."
+      }
+     }
+    }
+   ],
+   "i18n": {
+    "zh": {
+     "title": "捐赠者建议基金与慈善余值信托：钱捐出去了，控制权不在捐赠者手里",
+     "change": "捐赠者建议基金（DAF）在加拿大不是独立账户类型，而是注册慈善机构拥有并控制、按捐赠者分户的基金：捐赠者可就拨款提持续但无约束力的建议，最终决定权在慈善机构；捐赠当下取得收据、之后分年拨给受赠机构。慈善余值信托（CRT）是把财产转入信托、捐赠者保留终身或收入权益、余值不可撤销地赠给注册慈善机构；余值权益归属慈善机构时，可按余值公平市价开捐赠收据，前提是转让已完成、权益已确定归属、不可撤销且慈善机构最终能取得完整所有权。两者都不是捐赠者继续控制资产的工具；大额捐赠还要算替代最低税（AMT）下捐赠抵免只能用80%的影响，慈善机构本身另有支出配额（DQ）义务。",
+     "licence": "不改变执照；DAF开户、CRT信托文件与估值属慈善与法律专业工作，代表可谈捐赠意愿与保险捐赠配合，不能承诺收据金额或税务结果。",
+     "business": "适合想分年做慈善、或保留终身收入又想锁定遗产捐赠的老钱客户：DAF解决拨款节奏，CRT解决保留权益加余值捐赠。配合人寿保险捐赠或证券捐赠时，先确认慈善机构是否接受该类资产、费用与拨款政策。",
+     "action": "先问客户要的是拨款建议权还是保留收入，再核对慈善机构的DAF条款（最低额、费用、继承建议人）或CRT估值与不可撤销性；金额大时请税务顾问先跑AMT与收据年份。"
+    },
+    "en": {
+     "title": "Donor-advised funds and charitable remainder trusts: the gift is made, control is not retained",
+     "change": "In Canada a donor-advised fund (DAF) is not a standalone account type but a fund owned and controlled by a registered charity, segregated into donor accounts: donors may give ongoing non-binding suggestions on payouts, but the charity alone decides; the receipt is issued when the gift is made and grants flow to recipient charities over later years. A charitable remainder trust (CRT) transfers property to a trust where the donor retains a life or income interest and the residual interest is irrevocably gifted to a registered charity; when the residual interest vests in the charity, a receipt can be issued for its fair market value, provided the transfer is complete, the interest is vested and ascertained, the gift is irrevocable and the charity will eventually receive full ownership. Neither vehicle leaves the donor in control of the assets; large gifts also need the alternative minimum tax check, where only 80% of the donation credit counts, and charities themselves face disbursement quota (DQ) obligations.",
+     "licence": "No licence change; DAF accounts, CRT trust deeds and valuations are charity and legal work — representatives can discuss giving intent and insurance-gift coordination but cannot promise receipt amounts or tax outcomes.",
+     "business": "Suits wealthy clients who want to spread grants over years or keep lifetime income while locking in a legacy gift: a DAF manages grant timing, a CRT combines a retained interest with a residual gift. When pairing with life-insurance or securities gifts, first confirm the charity accepts that asset type and its fees and payout policy.",
+     "action": "Ask whether the client wants advisory privileges over grants or retained income, then check the charity's DAF terms (minimums, fees, successor advisors) or the CRT valuation and irrevocability; for large amounts have a tax advisor run AMT and receipt timing first."
+    },
+    "fr": {
+     "title": "Fonds orientés par le donateur et fiducies résiduaires de bienfaisance : le don est fait, le contrôle ne reste pas au donateur",
+     "change": "Au Canada, un fonds orienté par le donateur (DAF) n'est pas un type de compte autonome mais un fonds détenu et contrôlé par un organisme de bienfaisance enregistré, séparé en comptes de donateurs : le donateur peut formuler des suggestions continues mais non contraignantes sur les versements, la décision revenant au seul organisme; le reçu est émis au moment du don et les subventions sont versées aux organismes bénéficiaires au fil des ans. Une fiducie résiduaire de bienfaisance (CRT) transfère un bien à une fiducie où le donateur conserve un intérêt viager ou de revenu et où l'intérêt résiduel est donné irrévocablement à un organisme enregistré; quand l'intérêt résiduel est dévolu à l'organisme, un reçu peut être émis pour sa juste valeur marchande, à condition que le transfert soit complet, l'intérêt dévolu et déterminé, le don irrévocable et l'organisme appelé à recevoir la pleine propriété. Aucun des deux véhicules ne laisse le contrôle des biens au donateur; les dons importants exigent aussi le calcul de l'impôt minimum de remplacement, où seulement 80 % du crédit pour don compte, et les organismes ont leurs propres obligations de contingent des versements (DQ).",
+     "licence": "Aucun changement de permis; les comptes DAF, actes de fiducie CRT et évaluations relèvent des organismes et du droit : le représentant peut discuter intention de don et coordination avec un don d'assurance, sans promettre montant de reçu ni résultat fiscal.",
+     "business": "Convient aux clients fortunés qui veulent étaler leurs subventions ou conserver un revenu viager en verrouillant un don successoral : le DAF gère le rythme des subventions, la CRT combine intérêt conservé et don résiduel. Avec un don d'assurance vie ou de titres, confirmer d'abord que l'organisme accepte ce type de bien, ses frais et sa politique de versement.",
+     "action": "Demander si le client veut un droit de suggestion sur les subventions ou un revenu conservé, puis vérifier les modalités DAF de l'organisme (minimums, frais, conseillers successeurs) ou l'évaluation et l'irrévocabilité de la CRT; pour les gros montants, faire d'abord calculer l'IMR et le moment du reçu par un fiscaliste."
+    }
+   },
+   "id": "donor-advised-fund-charitable-remainder-trust",
+   "published": "2026-01-01",
+   "source": {
+    "name": "CRA — T4033 Completing Form T3010 (DAF definition)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/t4033/t4033-completing-registered-charity-information-return.html"
+   },
+   "status": "in_force"
   }
  ],
  "updated": "2026-12-20"
