@@ -1,0 +1,1 @@
+{"dependencies":{"hono":"^4.6.0"},"devDependencies":{"@cloudflare/workers-types":"^4.20241000.0","typescript":"^5.6.0","wrangler":"^4.0.0"},"name":"canada-regulatory-radar","private":true,"scripts":{"check":"tsc --noEmit","collect":"node scripts/collect.mjs","deploy":"wrangler deploy","dev":"wrangler dev","test":"node --test test/app.test.mjs"},"type":"module","version":"1.0.0"}
