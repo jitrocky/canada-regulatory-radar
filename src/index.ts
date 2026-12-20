@@ -52,6 +52,51 @@ const STATUS: Record<string, Record<Lang, string>> = {
   proposed: { zh: "提案", en: "Proposed", fr: "Proposé" },
 };
 const esc = (s: unknown) => String(s ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]!));
+// 「发生了什么变化」拆成一条一条：按句号/问号/感叹号/分号断句，每条一句话。
+// 小数点（6.30%）和常见缩写（No.、par.、U.S. 等）不误拆。
+export function splitChange(text: string): string[] {
+  const ABBR = /(?:^|\s)(?:No|par|art|al|etc|approx|vs|Mr|Mrs|Ms|Dr|St|U\.S|e\.g|i\.e)$/i;
+  const out: string[] = []; let cur = "";
+  const s = String(text ?? "").replace(/\s+/g, " ").trim();
+  for (let k = 0; k < s.length; k++) {
+    const ch = s[k]; cur += ch;
+    if ("。！？；;".includes(ch)) { out.push(cur); cur = ""; continue; }
+    if (ch === "." || ch === "!" || ch === "?") {
+      const next = s[k + 1] ?? "";
+      if (ch === "." && /\d/.test(s[k - 1] ?? "") && /\d/.test(next)) continue; // 小数
+      if (next && next !== " ") continue; // 域名/缩写内部
+      if (ch === "." && ABBR.test(cur.slice(0, -1))) continue;
+      out.push(cur); cur = "";
+    }
+  }
+  if (cur.trim()) out.push(cur);
+  // 单句仍太长时，再按括号外的逗号/冒号/破折号分句切短（数字千分位、括号内列举不拆）。
+  const splitLong = (seg: string): string[] => {
+    const limit = /[\u4e00-\u9fff]/.test(seg) ? 110 : 240;
+    if (seg.length <= limit) return [seg];
+    const clauses: string[] = []; let buf = "", depth = 0;
+    for (let k = 0; k < seg.length; k++) {
+      const ch = seg[k];
+      if ("（(".includes(ch)) depth++;
+      if ("）)".includes(ch)) depth = Math.max(0, depth - 1);
+      buf += ch;
+      const isDash = seg.startsWith("——", k) || seg.startsWith(" — ", k);
+      if (depth === 0 && ("，、：:".includes(ch) || (ch === "," && seg[k + 1] === " ") || isDash)) {
+        if (isDash) { buf += seg.slice(k + 1, k + (seg[k + 1] === "—" ? 2 : 3)); k += seg[k + 1] === "—" ? 1 : 2; }
+        clauses.push(buf); buf = "";
+      }
+    }
+    if (buf) clauses.push(buf);
+    const merged: string[] = [];
+    for (const cl of clauses) {
+      const last = merged[merged.length - 1];
+      if (last && last.length + cl.length <= limit) merged[merged.length - 1] = last + cl;
+      else merged.push(cl);
+    }
+    return merged.map((x) => x.trim().replace(/[，、：:,]$/, "").replace(/\s*[—-]{1,2}$/, "").trim()).filter(Boolean);
+  };
+  return out.flatMap((x) => splitLong(x.trim().replace(/[；;]$/, ""))).filter(Boolean);
+}
 const langOf = (v?: string): Lang => (v === "en" || v === "fr" ? v : "zh");
 const catName = (id: string, lang: Lang) => (CATEGORIES.find(([c]) => c === id)?.[1] as any)?.[lang] ?? id;
 const sceneName = (id: string, lang: Lang) => (SCENES.find(([c]) => c === id)?.[1] as any)?.[lang] ?? id;
@@ -79,13 +124,14 @@ app.get("/", (c) => {
   const t = UI[lang], list = filterPolicies(q, cat, account, scene);
   const qs = (extra: Record<string, string>) => "/?" + new URLSearchParams({ lang, ...(q ? { q } : {}), ...(cat ? { cat } : {}), ...(account ? { account } : {}), ...(scene ? { scene } : {}), ...extra }).toString();
   const sec = (icon: string, title: string, body: string, cls = "") => `<section class="block ${cls}"><h3><span class="ico">${icon}</span>${esc(title)}</h3><p>${esc(body)}</p></section>`;
+  const changeSec = (body: string) => `<section class="block change"><h3><span class="ico">◉</span>${esc(t.change)}</h3><ul class="change-list">${splitChange(body).map((x) => `<li>${esc(x)}</li>`).join("")}</ul></section>`;
   const cards = list.map((p: any) => { const i = p.i18n[lang]; return `<article class="card">
     <div class="meta"><span class="badge st-${esc(p.status)}">${esc(STATUS[p.status]?.[lang] ?? p.status)}</span>
     <span class="tag">${esc(catName(p.category, lang))}</span>${p.accounts.map((a: string) => `<span class="tag alt">${esc(a)}</span>`).join("")}
     ${(p.scenes ?? []).map((x: string) => `<a class="tag scene" href="${qs({ scene: x })}">${esc(sceneName(x, lang))}</a>`).join("")}
     ${p.effective ? `<span class="date">${t.effective} <b>${esc(p.effective)}</b></span>` : ""}${p.deadline ? `<span class="date warn">${t.deadline} <b>${esc(p.deadline)}</b></span>` : ""}</div>
     <h2>${esc(i.title)}</h2>
-    ${sec("◉", t.change, i.change, "change")}
+    ${changeSec(i.change)}
     <div class="grid">${sec("§", t.licence, i.licence)}${sec("◆", t.business, i.business)}</div>
     ${sec("✓", t.action, i.action, "action")}
     ${(p.history?.length) ? `<section class="block history"><h3><span class="ico">↺</span>${esc(t.history)}</h3><ol class="timeline">${[...p.history].sort((a: any, b: any) => b.date.localeCompare(a.date)).map((h: any) => `<li><span class="dot"></span><div class="tl-head"><b>${esc(h.date)}</b><span class="badge sm st-${esc(h.status)}">${esc(STATUS[h.status]?.[lang] ?? h.status)}</span></div><p>${esc(h.i18n[lang].policy)}</p><a class="official" href="${esc(h.source.url)}" target="_blank" rel="noopener">${t.official}: ${esc(h.source.name)} ↗</a></li>`).join("")}</ol></section>` : ""}
@@ -118,6 +164,10 @@ h2.sec{font-size:16px;margin:22px 0 2px;color:#0b2a4a}.count{color:#476174;margi
 .grid{display:grid;grid-template-columns:1fr 1fr;gap:14px}.grid .block{background:#f7fafc;border:1px solid #e4edf3;border-radius:14px;padding:16px 18px}
 .block.action{background:#f2fbf6;border:1px solid #bfe6d2;border-left:5px solid #35c48d;border-radius:14px;padding:16px 18px}
 .block.change p{font-size:16.5px}
+.change-list{margin:2px 0 0;padding:0;list-style:none}
+.change-list li{position:relative;padding:5px 0 5px 22px;line-height:1.7;font-size:16px;color:#24384a}
+.change-list li:before{content:"";position:absolute;left:4px;top:15px;width:7px;height:7px;border-radius:50%;background:#35c48d}
+.change-list li+li{border-top:1px dashed #e4edf3}
 .timeline{margin:14px 0 0;padding:0;position:relative}.timeline:before{content:"";position:absolute;left:7px;top:8px;bottom:8px;width:2px;background:linear-gradient(#35c48d,#c8d5de)}
 .timeline li{list-style:none;position:relative;padding:0 0 18px 34px}.timeline li:last-child{padding-bottom:2px}
 .timeline .dot{position:absolute;left:1px;top:5px;width:14px;height:14px;border-radius:50%;background:#35c48d;border:3px solid #fff;box-shadow:0 0 0 2px #9fd8bf}
