@@ -1,4 +1,105 @@
 {
  "candidates": [],
- "updated": "2026-12-20T22:26:15.572Z"
+ "updated": "2026-12-20T22:27:15.435Z",
+ "seenLinks": {
+  "Chambre": [
+   "https://www.chambreassurance.ca/",
+   "https://www.chambreassurance.ca/propos/lois-et-reglements",
+   "https://www.chambresf.com/fr/membres-industrie/responsables-conformite",
+   "https://www.chambresf.com/fr/connexion/courtier",
+   "https://www.chambresf.com/fr/membres-industrie/responsables-conformite/inscriptions-multiples-formations",
+   "https://chambreassurance.ca/",
+   "https://www.chambresf.com/fr/taxonomy/term/167",
+   "https://www.chambresf.com/fr/actualites/communiques-presse/nomination-membres-comite-revision-chambre-lassurance",
+   "https://www.chambresf.com/fr/taxonomy/term/165",
+   "https://www.chambresf.com/fr/taxonomy/term/170",
+   "https://www.chambresf.com/fr/actualites/dossier/ecart-detention-dassurance-vie-entre-hommes-femmes",
+   "https://www.chambresf.com/fr/taxonomy/term/158",
+   "https://www.chambresf.com/fr/taxonomy/term/159",
+   "https://www.chambresf.com/fr/taxonomy/term/179",
+   "https://www.chambresf.com/fr/actualites/article/pourquoi-femmes-detiennent-moins-dassurance-vie-hommes",
+   "https://www.chambresf.com/fr/actualites/article/reduire-lecart-detention-dassurance-vie-entre-hommes-femmes",
+   "https://www.chambresf.com/fr/actualites/article/ecarts-persistants-detention-dassurance-vie"
+  ],
+  "FINTRAC": [],
+  "CRA": [
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/whats-new.html",
+   "https://www.canada.ca/en/services/taxes/savings-and-pension-plans.html",
+   "https://www.canada.ca/en/services/taxes/savings-and-pension-plans/savings-and-pension-plan-administration.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/whats-new-archive.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/filing-forms-registered-plans-directorate.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/newsletters-technical-manual/no-95-6r-specimen-pension-plans-speeding-process.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-plans-directorate-technical-manual-24.html",
+   "https://www.rrq.gouv.qc.ca/en/services/formulaires/rcr/autres/Pages/t1200-fill-09.aspx",
+   "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/rc4137.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/actuarial-bulletin-4.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/first-home-savings-account/register-qualifying-arrangement.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/first-home-savings-account/transfers-between-fhsa-specimens.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/first-home-savings-account.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-disability-savings-plans-rdsps/payments.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-disability-savings-plans-rdsps/sample-forma-declaration-trust.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/rdsp-bulletin-3.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-disability-savings-plans-rdsps/register-apply.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/resp-bulletin-1.html",
+   "https://www.canada.ca/en/services/benefits/education/education-savings.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-education-savings-plans-resps/administration-procedures/corrections-transaction-errors-under-resp.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-investments/registered-investments-1.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs/registered-retirement-savings-plans-registered-retirement-income-funds-rrsps-rrifs-2.html",
+   "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic78-18.html",
+   "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/ic72-22.html",
+   "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/tax-free-savings-account-tfsa/tax-free-savings-account-tfsa-2.html"
+  ],
+  "CCIR": [
+   "https://www.ccir-ccrra.org/Documents/View/4076",
+   "https://www.ccir-ccrra.org/Documents/View/4045",
+   "https://www.ccir-ccrra.org/Documents/View/4038",
+   "https://www.ccir-ccrra.org/Documents/View/4036",
+   "https://www.ccir-ccrra.org/Documents/View/4033",
+   "https://www.ccir-ccrra.org/Documents/View/4019",
+   "https://www.ccir-ccrra.org/Documents/View/4005",
+   "https://www.ccir-ccrra.org/Documents/View/4001",
+   "https://www.ccir-ccrra.org/Documents/View/4002",
+   "https://www.ccir-ccrra.org/Documents/View/3999",
+   "https://www.ccir-ccrra.org/Documents/View/3979"
+  ],
+  "CISRO": [
+   "https://www.cisro-ocra.com/Documents/View/2765",
+   "https://www.cisro-ocra.com/Documents/View/2767",
+   "https://www.cisro-ocra.com/Documents/View/2769",
+   "https://www.cisro-ocra.com/Documents/View/2751",
+   "https://www.cisro-ocra.com/Documents/View/2736",
+   "https://www.cisro-ocra.com/Documents/View/2709"
+  ],
+  "Gazette": [],
+  "Budget": [],
+  "ESDC": [
+   "https://www.canada.ca/en/services/benefits/ei/employment-insurance-reporting.html",
+   "https://www.canada.ca/en/services/benefits/ei/ei-regular-benefit.html",
+   "https://www.canada.ca/en/services/benefits/publicpensions/cpp.html",
+   "https://www.canada.ca/en/services/benefits/ei.html",
+   "https://www.canada.ca/en/services/benefits/calendar.html",
+   "https://www.canada.ca/en/services/benefits/publicpensions.html",
+   "https://www.canada.ca/en/services/benefits/family.html",
+   "https://www.canada.ca/en/services/benefits/disability.html",
+   "https://www.canada.ca/en/services/benefits/housing.html",
+   "https://www.canada.ca/en/services/benefits/education.html",
+   "https://www.canada.ca/en/services/benefits/audience.html",
+   "https://api.io.canada.ca/io-server/gc/news/en/v2?dept=departmentofemploymentandsocialdevelopment&amp;sort=publishedDate&amp;orderBy=desc&amp;publishedDate%3E=2022-01-01&amp;pick=3&amp;format=atom&amp;atomtitle=News",
+   "https://www.canada.ca/content/canadasite/en/services/benefits/dental/dental-care-plan.html"
+  ],
+  "Retraite Québec": [
+   "https://www.retraitequebec.gouv.qc.ca/fr",
+   "https://www.retraitequebec.gouv.qc.ca/fr/citoyens/retraite-et-planification",
+   "https://www.retraitequebec.gouv.qc.ca/fr/actualites/2026/webinaire-retraite-plus-planification-moins-stress",
+   "https://www.retraitequebec.gouv.qc.ca/fr/montants-prestations-et-donnees-base",
+   "https://www.retraitequebec.gouv.qc.ca/fr/actualites/2026/augmentation-prestations-famille",
+   "https://www.retraitequebec.gouv.qc.ca/fr/actualites/2026/excedent-actif-regime-retraite-secteur-prive",
+   "https://www.retraitequebec.gouv.qc.ca/fr/actualites/2026/nomination-mme-christyne-tremblay-titre-presidente-directrice-generale-retraite-quebec"
+  ],
+  "LEGISinfo": [
+   "https://www.parl.ca/legisinfo/en/bill/45-1/s-8"
+  ]
+ }
 }

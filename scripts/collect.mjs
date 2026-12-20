@@ -38,6 +38,9 @@ let inbox = { candidates: [] };
 try { inbox = JSON.parse(await readFile(inboxPath, "utf8")); } catch {}
 let seenLinks = {};
 try { seenLinks = JSON.parse(await readFile(seenPath, "utf8")); } catch {}
+// Live baseline also lives in inbox.seenLinks: the hourly workflow only
+// commits data/inbox.json, so embedding keeps the baseline persistent.
+if (inbox.seenLinks && Object.keys(inbox.seenLinks).length) seenLinks = inbox.seenLinks;
 const candidateHashes = new Set(inbox.candidates.map((c) => c.hash));
 let added = 0, seeded = 0;
 const report = [];
@@ -75,6 +78,7 @@ for (const [name, url] of SOURCES) {
   } catch (e) { report.push(`${name}: fetch failed (${e.message})`); }
 }
 inbox.candidates = inbox.candidates.slice(0, 500);
+inbox.seenLinks = seenLinks;
 inbox.updated = new Date().toISOString();
 await writeFile(inboxPath, JSON.stringify(inbox, null, 1) + "\n");
 await writeFile(seenPath, JSON.stringify(seenLinks, null, 1) + "\n");
