@@ -4191,6 +4191,3281 @@
     "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html"
    },
    "status": "in_force"
+  },
+  {
+   "id": "fintrac-identity-verification-kyc",
+   "category": "fund-regulation",
+   "accounts": [],
+   "effective": "2025-10-01",
+   "published": "2025-09-15",
+   "status": "in_force",
+   "source": {
+    "name": "FINTRAC",
+    "url": "https://fintrac-canafe.canada.ca/businesses-entreprises/changes-changements-eng"
+   },
+   "i18n": {
+    "zh": {
+     "title": "FINTRAC身份识别（KYC）：五种核实方法，2025年起代理人可核实实体",
+     "change": "报告实体须核实客户身份。个人可用5种方法：政府带照片证件、信用档案、双流程、关联机构/成员、依赖法；实体用确认存续、依赖法或简化识别（适用者）。证券经销商须核实开户人及每位有权下指令者；寿险公司/经纪/代理须核实需建信息记录的人。自2025-10-01，代理人/受托人也可代为核实公司及其他实体，事先须有书面协议。",
+     "licence": "不改变牌照类别；但开户/出单流程必须按所属报告实体的合规计划执行，顾问不能用自创的证件清单替代规定方法。",
+     "business": "远程开户时提前告诉客户备好有效政府带照片证件，可减少补件；企业客户另需受益所有权信息（直接或间接拥有/控制至少25%者）。",
+     "action": "按公司合规手册选定一种规定方法并留存记录；用代理人核实前先签书面协议；证件须真实、有效、现行且与本人姓名外貌相符。"
+    },
+    "en": {
+     "title": "FINTRAC identity verification (KYC): five methods; agents may verify entities from 2025",
+     "change": "Reporting entities must verify client identity. For a person there are 5 methods: government-issued photo ID, credit file, dual-process, affiliate/member, and reliance; for entities, confirmation of existence, reliance, or simplified identification where available. Securities dealers verify the account holder and every person authorized to give instructions; life insurers/brokers/agents verify persons for whom an information record is required. From 2025-10-01 an agent or mandatary may also verify corporations and other entities, under a prior written agreement.",
+     "licence": "No change to licence category, but account opening and policy issuance must follow the reporting entity's compliance program; advisors cannot substitute an ad-hoc ID list for a prescribed method.",
+     "business": "Tell remote clients in advance to have valid government photo ID ready to cut rework; business clients also require beneficial-ownership information (persons owning/controlling at least 25%, directly or indirectly).",
+     "action": "Use one prescribed method per the firm's compliance manual and keep the record; sign the written agreement before using an agent; ID must be authentic, valid, current and match the person's name and appearance."
+    },
+    "fr": {
+     "title": "Vérification d'identité CANAFE (KYC) : cinq méthodes; mandataires pour les entités dès 2025",
+     "change": "Les entités déclarantes doivent vérifier l'identité des clients. Pour une personne, 5 méthodes : pièce d'identité gouvernementale avec photo, dossier de crédit, double processus, affilié/membre et recours à un tiers; pour les entités, confirmation d'existence, recours à un tiers ou identification simplifiée si applicable. Les courtiers en valeurs mobilières vérifient le titulaire et toute personne autorisée à donner des instructions; les assureurs-vie/courtiers/agents vérifient les personnes visées par un relevé d'information. Depuis le 2025-10-01, un agent ou mandataire peut aussi vérifier les sociétés et autres entités, avec entente écrite préalable.",
+     "licence": "Aucun changement de catégorie de permis, mais l'ouverture de compte et l'émission doivent suivre le programme de conformité de l'entité déclarante; pas de liste de pièces improvisée.",
+     "business": "Prévenir les clients à distance de préparer une pièce gouvernementale valide avec photo; pour les entreprises, obtenir aussi les bénéficiaires effectifs (propriété/contrôle d'au moins 25 %, directement ou indirectement).",
+     "action": "Appliquer une méthode prescrite selon le manuel de conformité et conserver le relevé; signer l'entente écrite avant de recourir à un mandataire; pièce authentique, valide, à jour et concordante."
+    }
+   },
+   "history": [
+    {
+     "date": "2025-10-01",
+     "status": "in_force",
+     "source": {
+      "name": "FINTRAC",
+      "url": "https://fintrac-canafe.canada.ca/notices-avis/notices-avis-eng"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025-10-01起，代理人/受托人可代为核实公司及其他实体身份；FINTRAC于2025-09-15更新相关指引。"
+      },
+      "en": {
+       "policy": "From 2025-10-01, agents/mandataries may verify corporations and other entities; FINTRAC updated its guidance on 2025-09-15."
+      },
+      "fr": {
+       "policy": "Depuis le 2025-10-01, les agents/mandataires peuvent vérifier les sociétés et autres entités; le CANAFE a mis à jour ses directives le 2025-09-15."
+      }
+     }
+    },
+    {
+     "date": "2025-10-01",
+     "status": "in_force",
+     "source": {
+      "name": "FINTRAC",
+      "url": "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/bor-eng"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "同日起，高风险的联邦注册公司如受益所有权信息与Corporations Canada登记有重大差异，须在30天内报告差异并保留确认回执；受益所有人门槛为至少25%。"
+      },
+      "en": {
+       "policy": "From the same date, material discrepancies for high-risk federally incorporated companies versus Corporations Canada records must be reported within 30 days, keeping the acknowledgement; the beneficial-owner threshold is at least 25%."
+      },
+      "fr": {
+       "policy": "À la même date, les écarts importants pour les sociétés fédérales à risque élevé par rapport à Corporations Canada doivent être signalés sous 30 jours, avec conservation de l'accusé; seuil du bénéficiaire effectif : au moins 25 %."
+      }
+     }
+    },
+    {
+     "date": "2023-02-22",
+     "status": "in_force",
+     "source": {
+      "name": "FINTRAC",
+      "url": "https://fintrac-canafe.canada.ca/new-neuf/1-eng"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "FINTRAC在身份核实指引中新增一节：无身份文件/信息者开立零售存款账户时如何核实（适用范围有限，不等于基金/保险开户可免证件）。"
+      },
+      "en": {
+       "policy": "FINTRAC added guidance on verifying a person with no identity documentation/information for a retail deposit account (narrow scope; not an ID exemption for fund/insurance accounts)."
+      },
+      "fr": {
+       "policy": "Le CANAFE a ajouté une section sur la vérification sans pièce/information pour un compte de dépôt de détail (portée limitée; pas d'exemption pour les fonds/assurances)."
+      }
+     }
+    },
+    {
+     "date": "2021-06-01",
+     "status": "in_force",
+     "source": {
+      "name": "Justice Laws (PCMLTF Regulations, s.105)",
+      "url": "https://laws-lois.justice.gc.ca/eng/regulations/SOR-2002-184/section-105.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "现行个人身份核实方法体系生效，包括依赖法与实体简化识别等修订；信用档案法要求档案在加拿大、存在至少3年且信息来自多个来源。"
+      },
+      "en": {
+       "policy": "The current identity-verification method set took effect, including reliance and simplified entity identification; the credit-file method requires a Canadian file in existence at least 3 years with information from more than one source."
+      },
+      "fr": {
+       "policy": "Entrée en vigueur de l'ensemble actuel de méthodes, dont le recours à un tiers et l'identification simplifiée des entités; le dossier de crédit doit être canadien, exister depuis au moins 3 ans et provenir de plusieurs sources."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "quebec-law-25-privacy",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "effective": "2024-09-22",
+   "published": "2021-09-22",
+   "status": "in_force",
+   "source": {
+    "name": "Commission d'accès à l'information du Québec (CAI)",
+    "url": "https://www.cai.gouv.qc.ca/actualites/dispositions-loi-25-entrent-en-vigueur-aujourdhui"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省Law 25隐私法已全量生效：负责人、事件登记、可携权",
+     "change": "Law 25分三阶段于2022-09-22、2023-09-22、2024-09-22生效，现已全量适用。企业须指定个人信息保护负责人（默认最高负责人，可书面委托）并公布联系方式；制定治理政策；新系统/出魁省传输前做隐私影响评估；同意须明确、自由、知情且针对具体目的；保密事件有严重伤害风险时及时通知CAI与受影响者，事件登记至少保留5年；访问/更正请求30天内答复；2024年起计算机化个人信息可要求以结构化常用格式提供（可携权）。企业行政罚款最高$10,000,000或全球营业额2%（取高者），刑事罚款最高$25,000,000或4%（取高者）。",
+     "licence": "不改变保险/基金牌照，但顾问自己的客户名单、网站、CRM与云工具都受其约束；所属公司政策不能替代顾问个人业务的合规安排。",
+     "business": "客户资料跨省/跨境存放、微信或云盘传证件、营销名单来源不清，都是高风险点；把隐私说明与同意记录做扎实反而是获客信任资产。",
+     "action": "公布负责人联系方式与隐私政策；盘点客户资料存放在哪、谁能看、保留多久；建事件登记与30天答复流程；新工具上线前做隐私影响评估。"
+    },
+    "en": {
+     "title": "Quebec Law 25 privacy regime fully in force: officer, incident register, portability",
+     "change": "Law 25 came into force in three phases (2022-09-22, 2023-09-22, 2024-09-22) and now fully applies. Enterprises must name a person in charge of personal information (the highest authority by default, delegable in writing) and publish contact details; adopt governance policies; run privacy impact assessments for new systems and transfers outside Quebec; obtain manifest, free and enlightened consent for specific purposes; promptly notify the CAI and affected persons of confidentiality incidents posing a risk of serious injury and keep an incident register at least 5 years; answer access/correction requests within 30 days; and since 2024 provide computerized personal information in a structured, commonly used format on request (portability). Administrative penalties for enterprises reach $10,000,000 or 2% of worldwide turnover (greater of the two); penal fines reach $25,000,000 or 4%.",
+     "licence": "No change to insurance/fund licensing, but an advisor's own client lists, website, CRM and cloud tools are caught; the firm's policy does not replace compliance for the advisor's own practice.",
+     "business": "Cross-border storage, sending ID documents over messaging/cloud drives, and unclear marketing-list sources are key risks; solid privacy notices and consent records build client trust.",
+     "action": "Publish the responsible person's contact details and a privacy policy; inventory where client data sits, who can access it and retention periods; set up an incident register and a 30-day response process; assess privacy impact before adopting new tools."
+    },
+    "fr": {
+     "title": "Loi 25 du Québec pleinement en vigueur : responsable, registre d'incidents, portabilité",
+     "change": "La Loi 25 est entrée en vigueur en trois phases (2022-09-22, 2023-09-22, 2024-09-22) et s'applique désormais entièrement. L'entreprise doit désigner un responsable de la protection des renseignements personnels (plus haute autorité par défaut, délégation écrite possible) et publier ses coordonnées; adopter des politiques de gouvernance; réaliser des évaluations des facteurs relatifs à la vie privée pour les nouveaux systèmes et les communications hors Québec; obtenir un consentement manifeste, libre et éclairé à des fins précises; aviser promptement la CAI et les personnes concernées en cas de risque de préjudice sérieux et tenir un registre des incidents au moins 5 ans; répondre aux demandes d'accès/rectification sous 30 jours; et depuis 2024, communiquer les renseignements informatisés dans un format structuré et couramment utilisé sur demande (portabilité). Sanctions administratives pour les entreprises : jusqu'à 10 000 000 $ ou 2 % du chiffre d'affaires mondial (le plus élevé); amendes pénales jusqu'à 25 000 000 $ ou 4 %.",
+     "licence": "Aucun changement aux permis d'assurance/fonds, mais les listes de clients, le site Web, le CRM et les outils infonuagiques du conseiller sont visés; la politique de la firme ne remplace pas la conformité de sa propre pratique.",
+     "business": "Hébergement hors province/pays, envoi de pièces d'identité par messagerie/infonuagique et listes marketing d'origine incertaine sont des risques clés; des avis et consentements solides renforcent la confiance.",
+     "action": "Publier les coordonnées du responsable et une politique de confidentialité; inventorier où sont les données, qui y accède et les délais de conservation; créer un registre d'incidents et un processus de réponse de 30 jours; évaluer l'impact avant tout nouvel outil."
+    }
+   },
+   "history": [
+    {
+     "date": "2024-09-22",
+     "status": "in_force",
+     "source": {
+      "name": "CAI",
+      "url": "https://www.cai.gouv.qc.ca/uploads/pdfs/CAI_RQ_2026.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "最后一阶段生效：数据可携权——计算机化个人信息按要求以结构化、常用技术格式提供；Law 25至此全量生效。"
+      },
+      "en": {
+       "policy": "Final phase in force: data portability — computerized personal information provided on request in a structured, commonly used technological format; Law 25 is now fully in force."
+      },
+      "fr": {
+       "policy": "Dernière phase en vigueur : portabilité — renseignements informatisés communiqués sur demande dans un format technologique structuré et couramment utilisé; la Loi 25 est pleinement en vigueur."
+      }
+     }
+    },
+    {
+     "date": "2023-09-22",
+     "status": "in_force",
+     "source": {
+      "name": "CAI",
+      "url": "https://www.cai.gouv.qc.ca/uploads/pdfs/CAI_GU_EFVP.pdf?gt=%C3%89valuer"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "主体义务生效：治理政策、隐私影响评估、强化同意、透明度、默认隐私、魁省外传输评估、自动决策与去索引等。"
+      },
+      "en": {
+       "policy": "Core obligations in force: governance policies, privacy impact assessments, strengthened consent, transparency, privacy by default, assessment of transfers outside Quebec, automated decisions and de-indexing."
+      },
+      "fr": {
+       "policy": "Obligations principales en vigueur : gouvernance, évaluations des facteurs relatifs à la vie privée, consentement renforcé, transparence, confidentialité par défaut, transferts hors Québec, décisions automatisées et désindexation."
+      }
+     }
+    },
+    {
+     "date": "2022-09-22",
+     "status": "in_force",
+     "source": {
+      "name": "CAI",
+      "url": "https://www.cai.gouv.qc.ca/uploads/pdfs/CAI_RAAG_2022-2023.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "第一阶段生效：指定个人信息保护负责人并公布；保密事件的风险处置、登记与严重风险通知义务。"
+      },
+      "en": {
+       "policy": "First phase in force: designate and publish the person in charge of personal information; confidentiality-incident risk handling, register and serious-risk notification duties."
+      },
+      "fr": {
+       "policy": "Première phase en vigueur : désigner et publier le responsable des renseignements personnels; gestion du risque, registre et avis en cas d'incident de confidentialité à risque sérieux."
+      }
+     }
+    },
+    {
+     "date": "2021-09-22",
+     "status": "announced",
+     "source": {
+      "name": "Publications du Québec (SQ 2021, c.25)",
+      "url": "https://www.publicationsduquebec.gouv.qc.ca/fileadmin/Fichiers_client/lois_et_reglements/LoisAnnuelles/en/2021/2021C25A.PDF"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "原Bill 64获批准成为Law 25（2021年第25章），义务分三年逐步生效至2024年。"
+      },
+      "en": {
+       "policy": "Former Bill 64 was assented to as Law 25 (SQ 2021, c.25), with obligations phased in over three years to 2024."
+      },
+      "fr": {
+       "policy": "L'ancien projet de loi 64 est sanctionné comme Loi 25 (LQ 2021, c. 25), obligations échelonnées sur trois ans jusqu'en 2024."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "pipeda-quebec-private-sector-advisor",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "effective": "2024-09-22",
+   "published": "2023-04-26",
+   "status": "in_force",
+   "source": {
+    "name": "Office of the Privacy Commissioner of Canada (OPC)",
+    "url": "https://www.priv.gc.ca/en/privacy-topics/privacy-laws-in-canada/the-personal-information-protection-and-electronic-documents-act-pipeda/r_o_p/prov-pipeda/"
+   },
+   "i18n": {
+    "zh": {
+     "title": "PIPEDA与魁省私营部门隐私法：顾问到底适用哪一套",
+     "change": "魁省私营部门隐私法被认定与联邦PIPEDA基本等同（substantially similar），由CAI监管：纯魁省内收集/使用/披露一般适用魁省法（经Law 25强化），而非PIPEDA。但个人信息跨省/跨境传输、或联邦监管企业（如银行、电信、运输）仍适用PIPEDA；哪套适用须逐案判断，多套同时适用时须同时遵守。PIPEDA下：有重大伤害真实风险的泄露须报告OPC并通知受影响者，全部泄露记录保留24个月；魁省法下：有严重伤害风险的保密事件及时通知CAI与当事人，登记至少保留5年——两套门槛与期限不同，别混用。",
+     "licence": "不改变牌照；但顾问把魁省客户资料发给省外总部、基金公司或云服务商时，可能同时触发魁省法与PIPEDA，须按公司与自身业务分别确认。",
+     "business": "招募/获客跨省经营、客户搬省、资料存美国云端，都会改变适用法；先画清数据流向再选表单与同意文本。",
+     "action": "列出客户资料的收集地、存放地与接收方所在地；魁省内按Law 25、跨界部分叠加PIPEDA要求；泄露预案里把CAI与OPC两条报告线分开写。"
+    },
+    "en": {
+     "title": "PIPEDA vs Quebec private-sector privacy law: which regime governs an advisor",
+     "change": "Quebec's private-sector privacy act is deemed substantially similar to federal PIPEDA and is overseen by the CAI: collection, use or disclosure occurring within Quebec is generally governed by Quebec law (as strengthened by Law 25), not PIPEDA. But PIPEDA still applies to personal information transferred across provincial/national borders and to federally regulated businesses (e.g. banks, telecommunications, transportation); applicability is case-by-case, and where more than one law applies, all must be complied with. Under PIPEDA, breaches posing a real risk of significant harm must be reported to the OPC and notified to individuals, with records of all breaches kept 24 months; under Quebec law, confidentiality incidents posing a risk of serious injury must be promptly notified to the CAI and affected persons, with the register kept at least 5 years — different thresholds and periods, do not conflate them.",
+     "licence": "No licensing change, but sending Quebec client data to an out-of-province head office, fund company or cloud provider can trigger both Quebec law and PIPEDA; confirm for the firm and for your own practice separately.",
+     "business": "Cross-province recruiting/marketing, clients moving provinces, and US cloud storage all change which law applies; map data flows before choosing forms and consent language.",
+     "action": "List where client data is collected, stored and received; apply Law 25 inside Quebec and layer PIPEDA for cross-border flows; keep separate CAI and OPC reporting lines in the breach plan."
+    },
+    "fr": {
+     "title": "LPRPDE et loi québécoise du secteur privé : quel régime s'applique au conseiller",
+     "change": "La loi québécoise sur le secteur privé est réputée essentiellement similaire à la LPRPDE fédérale et relève de la CAI : la collecte, l'utilisation ou la communication au Québec relève généralement du droit québécois (renforcé par la Loi 25), non de la LPRPDE. Mais la LPRPDE s'applique toujours aux renseignements transférés hors province/pays et aux entreprises sous réglementation fédérale (banques, télécommunications, transport); l'applicabilité se juge au cas par cas et, si plusieurs lois s'appliquent, il faut toutes les respecter. Sous la LPRPDE, les atteintes présentant un risque réel de préjudice grave doivent être déclarées au Commissariat et notifiées aux personnes, registres conservés 24 mois; au Québec, les incidents à risque de préjudice sérieux doivent être avisés promptement à la CAI et aux personnes, registre conservé au moins 5 ans — seuils et délais différents, ne pas les confondre.",
+     "licence": "Aucun changement de permis, mais l'envoi de données de clients québécois à un siège hors province, une société de fonds ou un fournisseur infonuagique peut déclencher les deux régimes; vérifier pour la firme et pour sa propre pratique.",
+     "business": "Recrutement/marketing interprovincial, déménagement de clients et hébergement infonuagique aux É.-U. changent la loi applicable; cartographier les flux avant de choisir formulaires et consentements.",
+     "action": "Lister où les données sont collectées, hébergées et reçues; appliquer la Loi 25 au Québec et ajouter la LPRPDE pour les flux transfrontaliers; prévoir des lignes de déclaration distinctes CAI et Commissariat."
+    }
+   },
+   "history": [
+    {
+     "date": "2024-09-22",
+     "status": "in_force",
+     "source": {
+      "name": "CAI",
+      "url": "https://www.cai.gouv.qc.ca/actualites/dispositions-loi-25-entrent-en-vigueur-aujourdhui"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "魁省Law 25最后一阶段（可携权）生效，魁省私营部门制度全量运行，与PIPEDA的等同认定框架不变、但魁省义务明显更细。"
+      },
+      "en": {
+       "policy": "Quebec Law 25's final phase (portability) took effect; the Quebec private-sector regime is fully operative — the substantial-similarity framework remains, but Quebec duties are now more detailed."
+      },
+      "fr": {
+       "policy": "Dernière phase de la Loi 25 (portabilité) en vigueur; le régime québécois du secteur privé est pleinement opérationnel — cadre de similarité inchangé, obligations québécoises plus détaillées."
+      }
+     }
+    },
+    {
+     "date": "2023-09-22",
+     "status": "in_force",
+     "source": {
+      "name": "CAI",
+      "url": "https://www.cai.gouv.qc.ca/uploads/pdfs/CAI_GU_EFVP.pdf?gt=%C3%89valuer"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "Law 25主体义务在魁省生效（治理、隐私影响评估、同意、魁省外传输等），魁省内顾问业务以魁省法为主要合规线。"
+      },
+      "en": {
+       "policy": "Law 25 core duties took effect in Quebec (governance, privacy impact assessments, consent, transfers outside Quebec); for intra-Quebec advisor activity, Quebec law is the primary compliance line."
+      },
+      "fr": {
+       "policy": "Obligations principales de la Loi 25 en vigueur au Québec (gouvernance, évaluations, consentement, transferts hors Québec); pour l'activité intra-québécoise, le droit québécois est la ligne principale."
+      }
+     }
+    },
+    {
+     "date": "2023-04-26",
+     "status": "proposal",
+     "source": {
+      "name": "OPC",
+      "url": "https://www.priv.gc.ca/en/opc-actions-and-decisions/submissions-to-consultations/sub_indu_c27_2304/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "OPC就Bill C-27提交意见：该法案2022-06-16提出，拟以《消费者隐私保护法》取代PIPEDA第一部分；属提案，未取代现行PIPEDA，顾问仍按现行法合规。"
+      },
+      "en": {
+       "policy": "OPC submission on Bill C-27, tabled 2022-06-16, which proposed replacing PIPEDA Part 1 with a Consumer Privacy Protection Act; it remained a proposal and did not replace PIPEDA — advisors comply with the law in force."
+      },
+      "fr": {
+       "policy": "Mémoire du Commissariat sur le projet de loi C-27, déposé le 2022-06-16, qui proposait de remplacer la partie 1 de la LPRPDE par une Loi sur la protection de la vie privée des consommateurs; resté à l'état de proposition, la LPRPDE actuelle continue de s'appliquer."
+      }
+     }
+    },
+    {
+     "date": "2022-09-22",
+     "status": "in_force",
+     "source": {
+      "name": "CAI",
+      "url": "https://www.cai.gouv.qc.ca/uploads/pdfs/CAI_RAAG_2022-2023.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "Law 25第一阶段在魁省生效（负责人、保密事件登记与通知），魁省私营部门合规开始与PIPEDA拉开细节差距。"
+      },
+      "en": {
+       "policy": "Law 25 phase one took effect in Quebec (person in charge, incident register and notification); Quebec private-sector compliance began diverging in detail from PIPEDA."
+      },
+      "fr": {
+       "policy": "Première phase de la Loi 25 en vigueur au Québec (responsable, registre et avis d'incidents); la conformité québécoise commence à diverger en détail de la LPRPDE."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "casl-anti-spam-marketing-consent",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "effective": "2014-07-01",
+   "published": "2014-07-01",
+   "status": "in_force",
+   "source": {
+    "name": "CRTC",
+    "url": "https://crtc.gc.ca/eng/internet/anti/reg.htm"
+   },
+   "i18n": {
+    "zh": {
+     "title": "CASL反垃圾邮件：营销邮件/短信先有同意、表明身份、可退订",
+     "change": "发送商业电子信息（CEM，如营销邮件、短信、私信）须同时满足三项：事先取得同意（明示或默示）、提供身份与联系信息、包含可实际操作的退订机制。明示同意须主动勾选/确认，预勾选或沉默不算；默示同意主要来自现有业务关系（购买/合同后2年内、咨询/申请后6个月内）等法定情形。退订须在10个工作日内执行；发送者负举证同意的责任。CRTC可处行政罚款：个人最高$1,000,000/次违规，企业最高$10,000,000/次违规。",
+     "licence": "不改变牌照；但无同意群发招募/产品营销可能同时触发CRTC执法与所属公司合规处分，顾问个人品牌账号同样受CASL约束。",
+     "business": "买名单、展会扫码默认订阅、客户转介绍直接群发都是高风险；把明示同意做进FNA/讲座报名流程，名单才可长期复用。",
+     "action": "每封营销信息写清发送者名称、邮寄地址及电话/邮箱/网址之一，并带退订；保存谁、何时、如何同意的记录；默示同意到期即停发或转明示同意。"
+    },
+    "en": {
+     "title": "CASL anti-spam rules: consent, identification and unsubscribe for marketing messages",
+     "change": "Sending a commercial electronic message (CEM — marketing email, text or DM) requires all three: prior consent (express or implied), identification and contact information, and a working unsubscribe mechanism. Express consent needs a positive opt-in; pre-checked boxes or silence do not count. Implied consent mainly arises from an existing business relationship (within 2 years of a purchase/contract, 6 months of an inquiry/application) and other statutory cases. Unsubscribes must be honoured within 10 business days, and the sender bears the onus of proving consent. CRTC administrative monetary penalties reach $1,000,000 per violation for an individual and $10,000,000 per violation for a business.",
+     "licence": "No licensing change, but bulk recruiting/product marketing without consent can draw CRTC enforcement and firm discipline; an advisor's personal-brand accounts are equally subject to CASL.",
+     "business": "Purchased lists, event scans treated as subscriptions, and blasting referrals are high-risk; build express consent into FNA/seminar registration so lists stay reusable.",
+     "action": "Every marketing message: sender name, mailing address and one of phone/email/web address, plus unsubscribe; keep records of who consented, when and how; stop or convert implied consent before it expires."
+    },
+    "fr": {
+     "title": "LCAP anti-pourriel : consentement, identification et désabonnement pour le marketing",
+     "change": "L'envoi d'un message électronique commercial (MEC — courriel, texto ou message privé de marketing) exige trois éléments : consentement préalable (exprès ou tacite), identification et coordonnées, et mécanisme de désabonnement fonctionnel. Le consentement exprès exige une adhésion active; cases précochées ou silence ne comptent pas. Le consentement tacite découle surtout d'une relation d'affaires existante (2 ans après achat/contrat, 6 mois après demande/demande de renseignements) et d'autres cas prévus par la loi. Les désabonnements doivent être honorés sous 10 jours ouvrables et l'expéditeur doit prouver le consentement. Sanctions administratives du CRTC : jusqu'à 1 000 000 $ par violation pour un particulier et 10 000 000 $ pour une entreprise.",
+     "licence": "Aucun changement de permis, mais le marketing de masse (recrutement/produits) sans consentement peut entraîner l'intervention du CRTC et des mesures de la firme; les comptes de marque personnelle sont aussi visés.",
+     "business": "Listes achetées, numérisations d'événements traitées comme abonnements et envois massifs aux références sont à risque; intégrer le consentement exprès à l'inscription (analyse des besoins/séminaires) pour réutiliser les listes.",
+     "action": "Chaque message : nom de l'expéditeur, adresse postale et téléphone/courriel/site Web, plus désabonnement; conserver qui a consenti, quand et comment; cesser ou convertir le consentement tacite avant son expiration."
+    }
+   },
+   "history": [
+    {
+     "date": "2025-09-30",
+     "status": "in_force",
+     "source": {
+      "name": "CRTC",
+      "url": "https://crtc.gc.ca/eng/internet/pub/20250930.htm"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CRTC 2025-04-01至2025-09-30执法报告期：发出123封警告信、153份出示通知、1份违规通知；退订困难仍是投诉重点。"
+      },
+      "en": {
+       "policy": "CRTC enforcement period 2025-04-01 to 2025-09-30: 123 warning letters, 153 notices to produce, 1 notice of violation; unsubscribe difficulties remain a complaint focus."
+      },
+      "fr": {
+       "policy": "Période d'application du CRTC du 2025-04-01 au 2025-09-30 : 123 lettres d'avertissement, 153 avis de production, 1 avis de violation; les difficultés de désabonnement restent au cœur des plaintes."
+      }
+     }
+    },
+    {
+     "date": "2025-03-31",
+     "status": "in_force",
+     "source": {
+      "name": "CRTC",
+      "url": "https://crtc.gc.ca/eng/internet/pub/20250331.htm"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CRTC报告披露：Hudson's Bay因营销邮件退订机制无法实际操作，于2024年6月达成承诺并支付$120,000、复查合规计划。"
+      },
+      "en": {
+       "policy": "CRTC reported Hudson's Bay entered an undertaking in June 2024 and paid $120,000 after marketing emails lacked a readily performable unsubscribe mechanism, and undertook to review its compliance program."
+      },
+      "fr": {
+       "policy": "Le CRTC rapporte que Hudson's Bay a conclu un engagement en juin 2024 et payé 120 000 $ pour des courriels sans mécanisme de désabonnement facilement utilisable, avec révision de son programme de conformité."
+      }
+     }
+    },
+    {
+     "date": "2024-09-30",
+     "status": "in_force",
+     "source": {
+      "name": "CRTC",
+      "url": "https://crtc.gc.ca/eng/internet/pub/20240930.htm"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CRTC报告披露：2024年4月一案发送逾111,000条未获同意的短信，涉案者承诺支付$17,000并停止违规活动。"
+      },
+      "en": {
+       "policy": "CRTC reported an April 2024 case involving over 111,000 text messages sent without consent; the person agreed to pay $17,000 and cease the activity."
+      },
+      "fr": {
+       "policy": "Le CRTC rapporte un cas d'avril 2024 : plus de 111 000 textos envoyés sans consentement; la personne a accepté de payer 17 000 $ et de cesser l'activité."
+      }
+     }
+    },
+    {
+     "date": "2023-11-16",
+     "status": "in_force",
+     "source": {
+      "name": "CRTC (Bulletin 2023-368)",
+      "url": "https://crtc.gc.ca/eng/archive/2023/2023-368.htm"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CRTC发布合规与执法信息公告2023-368，说明CASL违规程序：违反第6至9条可处行政罚款，主张已获同意者负举证责任。"
+      },
+      "en": {
+       "policy": "CRTC issued Compliance and Enforcement Information Bulletin 2023-368 explaining CASL violation proceedings: breaches of sections 6 to 9 can attract administrative monetary penalties, and anyone claiming consent bears the onus of proving it."
+      },
+      "fr": {
+       "policy": "Le CRTC publie le bulletin d'information 2023-368 sur les procédures en cas de violation de la LCAP : les manquements aux articles 6 à 9 peuvent entraîner des sanctions administratives pécuniaires, et quiconque invoque un consentement doit le prouver."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciro-amf-disciplinary-advisor-record",
+   "category": "fund-regulation",
+   "accounts": [],
+   "effective": "2023-01-01",
+   "published": "2023-01-01",
+   "status": "in_force",
+   "source": {
+    "name": "CIRO",
+    "url": "https://www.ciro.ca/advisor-report-search"
+   },
+   "i18n": {
+    "zh": {
+     "title": "CIRO/AMF纪律处分与顾问公开记录：查得到、删不掉",
+     "change": "CIRO自2023-01-01整合IIROC与MFDA，监管投资经销商与共同基金经销商，可处罚款、停牌、永久禁业、开除会员等。公开查询分工：CIRO AdvisorReport查现任投资经销商顾问的类别、省份、条件、前雇主、课程与纪律披露，但不提供共同基金经销商类别个人的报告——这类人查CSA全国注册查询；已离行者的纪律信息仍永久保留在CIRO网站，用纪律案件搜索查。CSA受处分名单汇总各监管机构处分（含AMF自2007年、CIRO自2023-01-01），无论处分是否已过期都列示。魁省另查AMF授权执业公司与个人登记册，并核对电话/地址是否与登记一致，防冒充顾问。",
+     "licence": "纪律记录直接影响注册与执业资格：停牌/禁业期间不得执业，处分与条件会出现在公开查询中，换公司不能清零。",
+     "business": "招募新人或与同行合作前先查三处（AMF登记册、CSA全国注册/受处分名单、CIRO纪律案件）；向客户主动出示自己的干净记录是信任工具。",
+     "action": "保存自己登记信息的截图与链接备客户核验；收到投诉先走公司合规流程；发现有人冒用自己姓名/证书号立即报AMF/CIRO。"
+    },
+    "en": {
+     "title": "CIRO/AMF discipline and public advisor records: searchable and permanent",
+     "change": "CIRO consolidated IIROC and the MFDA on 2023-01-01 and oversees investment dealers and mutual fund dealers; sanctions include fines, suspensions, permanent bars and expulsion. Public lookups are split: CIRO's AdvisorReport covers currently regulated investment-dealer advisors (categories, provinces, conditions, former firms, courses, disciplinary disclosures) but is not available for Mutual Fund Dealer category individuals — use the CSA National Registration Search for them; disciplinary information on former advisors remains permanently on CIRO's website via Search Disciplinary Cases. The CSA Disciplined List aggregates sanctions across regulators (AMF since 2007, CIRO since 2023-01-01) whether or not sanctions have expired. In Quebec, also check the AMF Register of firms and individuals authorized to practise and confirm phone/address match the register to guard against impersonation.",
+     "licence": "Discipline directly affects registration and the right to practise: no practising while suspended/barred, and sanctions/conditions appear in public searches — changing firms does not reset the record.",
+     "business": "Before recruiting or partnering, check three places (AMF register, CSA registration/disciplined lists, CIRO disciplinary cases); showing clients your own clean record builds trust.",
+     "action": "Keep screenshots/links of your own registration for client verification; route complaints through firm compliance first; report impersonation of your name/certificate number to the AMF/CIRO immediately."
+    },
+    "fr": {
+     "title": "Mesures disciplinaires OCRCVM/AMF et dossiers publics des conseillers : consultables et permanents",
+     "change": "L'OCRCVM résulte du regroupement de l'IIROC et de l'ACFM le 2023-01-01 et supervise les courtiers en placement et en épargne collective; sanctions possibles : amendes, suspensions, interdictions permanentes, expulsion. Consultations publiques réparties : le rapport AdvisorReport de l'OCRCVM vise les conseillers actuels de courtiers en placement (catégories, provinces, conditions, anciens employeurs, cours, mesures disciplinaires) mais pas les personnes de la catégorie courtier en épargne collective — utiliser la recherche nationale d'inscription des ACVM; les mesures visant d'anciens conseillers restent en permanence sur le site de l'OCRCVM (recherche de dossiers disciplinaires). La liste des personnes sanctionnées des ACVM regroupe les sanctions des régulateurs (AMF depuis 2007, OCRCVM depuis le 2023-01-01), expirées ou non. Au Québec, vérifier aussi le registre AMF des entreprises et individus autorisés et la concordance téléphone/adresse contre l'usurpation.",
+     "licence": "Les mesures disciplinaires touchent directement l'inscription et le droit d'exercice : interdiction d'exercer pendant suspension/interdiction, sanctions et conditions publiques — changer de firme n'efface rien.",
+     "business": "Avant de recruter ou de s'associer, vérifier trois sources (registre AMF, listes ACVM, dossiers OCRCVM); montrer son dossier sans tache aux clients crée la confiance.",
+     "action": "Conserver captures/liens de sa propre inscription pour vérification par les clients; passer d'abord par la conformité de la firme en cas de plainte; signaler sans délai toute usurpation de nom/numéro de certificat à l'AMF/OCRCVM."
+    }
+   },
+   "history": [
+    {
+     "date": "2025-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "AMF",
+      "url": "https://lautorite.qc.ca/en/professionals/market-structures/ciro"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "魁省分工调整：投资经销商/共同基金经销商/衍生品经销商的注册与检查由CIRO负责（含AMF向CIRO委托相关批准权），AMF继续检查组合管理人、豁免市场经销商、投资基金管理人等未委托类别。"
+      },
+      "en": {
+       "policy": "Quebec division of roles: CIRO handles registration/inspection of investment dealers, mutual fund dealers and derivatives dealers (including delegated AMF approval powers), while the AMF keeps inspecting non-delegated categories such as portfolio managers, exempt market dealers and investment fund managers."
+      },
+      "fr": {
+       "policy": "Partage des rôles au Québec : l'OCRCVM s'occupe de l'inscription/inspection des courtiers en placement, en épargne collective et en dérivés (pouvoirs d'approbation délégués par l'AMF), l'AMF conservant les catégories non déléguées comme gestionnaires de portefeuille, courtiers sur le marché dispensé et gestionnaires de fonds d'investissement."
+      }
+     }
+    },
+    {
+     "date": "2023-06-01",
+     "status": "in_force",
+     "source": {
+      "name": "CSA recognition order (Newfoundland and Labrador)",
+      "url": "https://www.gov.nl.ca/gs/files/Recognition-Order-2023-06-N.L.S.A.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "新自律组织正式更名为加拿大投资监管组织（CIRO/OCRCVM），承接IIROC与MFDA的规则与纪律职能。"
+      },
+      "en": {
+       "policy": "The new self-regulatory organization formally took the name Canadian Investment Regulatory Organization (CIRO), carrying on IIROC/MFDA rules and discipline functions."
+      },
+      "fr": {
+       "policy": "Le nouvel organisme d'autoréglementation prend officiellement le nom d'Organisme canadien de réglementation des investissements (OCRCVM), reprenant règles et discipline de l'IIROC et de l'ACFM."
+      }
+     }
+    },
+    {
+     "date": "2023-05-24",
+     "status": "in_force",
+     "source": {
+      "name": "AMF / CSA",
+      "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/investor-alert-advisor-impersonation-schemes"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CSA与新自律组织发布冒充顾问警示：用AdvisorReport（投资经销商）或CSA全国注册查询核实顾问背景、资格与纪律史，勿信陌生来电自称注册。"
+      },
+      "en": {
+       "policy": "CSA and the new SRO warned about advisor impersonation: verify background, qualifications and disciplinary history via AdvisorReport (investment dealers) or the CSA National Registration Search; do not trust unsolicited claims of registration."
+      },
+      "fr": {
+       "policy": "Les ACVM et le nouvel OAR alertent sur l'usurpation de conseillers : vérifier antécédents, qualifications et discipline via AdvisorReport (courtiers en placement) ou la recherche nationale des ACVM; ne pas croire un appelant se disant inscrit."
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CSA",
+      "url": "https://www.securities-administrators.ca/csa-activities/enforcement/disciplined-list/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "IIROC与MFDA合并为单一自律组织并获各省认可；CSA受处分名单自此以CIRO名义收录处分（此前分别为IIROC/MFDA至2022-12-31）。"
+      },
+      "en": {
+       "policy": "IIROC and the MFDA amalgamated into a single recognized SRO; the CSA Disciplined List records sanctions under CIRO from this date (IIROC/MFDA entries run to 2022-12-31)."
+      },
+      "fr": {
+       "policy": "Fusion de l'IIROC et de l'ACFM en un seul OAR reconnu; la liste des sanctions des ACVM est tenue sous le nom OCRCVM depuis cette date (entrées IIROC/ACFM jusqu'au 2022-12-31)."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "fund-kyc-kyp-suitability-client-focused-reforms",
+   "category": "fund-regulation",
+   "accounts": [
+    "Non-registered",
+    "RRSP",
+    "TFSA"
+   ],
+   "effective": "2021-12-31",
+   "published": "2025-12-10",
+   "status": "in_force",
+   "source": {
+    "name": "AMF / CSA / CIRO",
+    "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/csa-and-ciro-provide-findings-and-guidance-from-latest-phase-of-client-focused-reforms-reviews"
+   },
+   "i18n": {
+    "zh": {
+     "title": "基金KYC/KYP与适当性：客户优先改革（NI 31-103）",
+     "change": "自2021-12-31，KYC须收集个人与财务状况、投资需求目标、投资知识、风险画像（风险承受意愿与承受能力分开评）、投资期限，并请客户确认准确性；重大变化后及时更新，管理账户至少每12个月、其他账户至少每36个月复核。KYP要求公司评估、批准并持续监控所提供证券，顾问个人须理解所推荐产品的结构、风险与初始/持续成本。适当性判断须在开户、交易或推荐前作出，综合KYC、KYP、对账户的影响（集中度/流动性）、成本对回报的影响及合理替代方案，并把客户利益放在首位。2025-12-10 CSA/CIRO联合通知31-368公布对105家公司的KYC/KYP/适当性审查结果与进一步指引。",
+     "licence": "共同基金代表只能推荐公司批准且自己理解的产品；KYC过期或风险画像不完整时不应继续交易/推荐，须按公司政策更新或限制账户。",
+     "business": "把年度复核做成服务触点：更新收入、负债、目标与期限，顺带检视集中度与费用；记录替代方案比较过程，投诉时是关键证据。",
+     "action": "每次推荐留痕：KYC依据、产品成本与风险、考虑过的替代方案、为何符合客户利益；客户坚持不适当交易时按规定警示并记录。"
+    },
+    "en": {
+     "title": "Fund KYC/KYP and suitability: Client Focused Reforms (NI 31-103)",
+     "change": "Since 2021-12-31, KYC must capture personal and financial circumstances, investment needs and objectives, investment knowledge, risk profile (risk tolerance and risk capacity assessed separately) and time horizon, with client confirmation of accuracy; update promptly after a significant change, at least every 12 months for managed accounts and every 36 months for other accounts. KYP requires firms to assess, approve and monitor securities offered, and individual advisors to understand the structure, risks and initial/ongoing costs of what they recommend. Suitability must be determined before opening an account, trading or recommending, considering KYC, KYP, impact on the account (concentration/liquidity), cost impact on returns and a reasonable range of alternatives, putting the client's interest first. On 2025-12-10, Joint CSA/CIRO Staff Notice 31-368 published findings from reviews of 105 firms' KYC/KYP/suitability practices with further guidance.",
+     "licence": "Mutual fund representatives may only recommend firm-approved products they understand; do not keep trading/recommending on stale KYC or an incomplete risk profile — update or restrict the account per firm policy.",
+     "business": "Turn periodic reviews into service touchpoints: refresh income, debts, goals and horizon, and check concentration and costs; documenting alternatives considered is key evidence if a complaint arises.",
+     "action": "Document every recommendation: KYC basis, product risks/costs, alternatives considered, why it serves the client's interest; where a client insists on an unsuitable trade, warn and record as required."
+    },
+    "fr": {
+     "title": "KYC/KYP et convenance des fonds : réformes axées sur le client (Règlement 31-103)",
+     "change": "Depuis le 2021-12-31, le KYC doit recueillir situation personnelle et financière, besoins et objectifs de placement, connaissances, profil de risque (tolérance et capacité évaluées séparément) et horizon, avec confirmation d'exactitude par le client; mise à jour rapide après changement important, au moins tous les 12 mois (comptes gérés) et 36 mois (autres comptes). Le KYP exige que la firme évalue, approuve et surveille les titres offerts et que le conseiller comprenne structure, risques et coûts initiaux/continus des produits recommandés. La convenance se détermine avant ouverture de compte, opération ou recommandation, en tenant compte du KYC, du KYP, de l'impact sur le compte (concentration/liquidité), de l'impact des coûts sur le rendement et d'une gamme raisonnable de solutions de rechange, l'intérêt du client d'abord. Le 2025-12-10, l'Avis conjoint 31-368 des ACVM/OCRCVM a publié les résultats d'examens de 105 firmes (KYC/KYP/convenance) et des indications supplémentaires.",
+     "licence": "Le représentant en épargne collective ne recommande que des produits approuvés par la firme et qu'il comprend; ne pas continuer sur un KYC périmé ou un profil incomplet — mettre à jour ou restreindre le compte selon la politique de la firme.",
+     "business": "Faire des revues périodiques des occasions de service : actualiser revenus, dettes, objectifs, horizon, concentration et coûts; documenter les solutions envisagées, preuve clé en cas de plainte.",
+     "action": "Documenter chaque recommandation : base KYC, risques/coûts du produit, solutions envisagées, intérêt du client; si le client insiste pour une opération non convenable, avertir et consigner selon les règles."
+    }
+   },
+   "history": [
+    {
+     "date": "2025-12-10",
+     "status": "in_force",
+     "source": {
+      "name": "CSA / CIRO (Staff Notice 31-368)",
+      "url": "https://fcaa.gov.sk.ca/public/plugins/pdfs/6602/31_368_client_focused_reforms_december_10_2025.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "联合通知31-368发布：审查105家公司的KYC/KYP/适当性做法并给出指引，包括风险画像、财务信息充分性、产品评估留痕与适当性因素。"
+      },
+      "en": {
+       "policy": "Joint Staff Notice 31-368 published: review of 105 firms' KYC/KYP/suitability practices with guidance on risk profiles, sufficiency of financial information, documented product assessment and suitability factors."
+      },
+      "fr": {
+       "policy": "Avis conjoint 31-368 publié : examen des pratiques KYC/KYP/convenance de 105 firmes et indications sur profils de risque, suffisance de l'information financière, évaluation documentée des produits et facteurs de convenance."
+      }
+     }
+    },
+    {
+     "date": "2021-12-31",
+     "status": "in_force",
+     "source": {
+      "name": "CSA",
+      "url": "https://www.securities-administrators.ca/investor-tools/putting-investors-first-how-client-focused-reforms-affect-you/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "KYC、KYP、适当性与关系披露改革生效：记录风险承受意愿与承受能力并与客户复核，产品成本与限制须更充分披露。"
+      },
+      "en": {
+       "policy": "KYC, KYP, suitability and relationship-disclosure reforms took effect: record risk tolerance and capacity and review with the client; fuller disclosure of product costs and limitations."
+      },
+      "fr": {
+       "policy": "Entrée en vigueur des réformes KYC, KYP, convenance et information sur la relation : consigner tolérance et capacité au risque et les revoir avec le client; divulgation accrue des coûts et limites des produits."
+      }
+     }
+    },
+    {
+     "date": "2021-12-17",
+     "status": "announced",
+     "source": {
+      "name": "CSA",
+      "url": "https://www.securities-administrators.ca/wp-content/uploads/2021/12/CFRsFAQsDecember2021EN.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CSA/自律组织更新客户优先改革问答，说明2021-12-31起按新KYC/适当性触发与周期执行存量客户更新。"
+      },
+      "en": {
+       "policy": "CSA/SRO updated Client Focused Reforms FAQs: from 2021-12-31, existing-client KYC/suitability updates follow the new triggers and cycles."
+      },
+      "fr": {
+       "policy": "FAQ mise à jour des ACVM/OAR : dès le 2021-12-31, les mises à jour KYC/convenance des clients existants suivent les nouveaux déclencheurs et cycles."
+      }
+     }
+    },
+    {
+     "date": "2021-06-30",
+     "status": "in_force",
+     "source": {
+      "name": "CSA",
+      "url": "https://www.securities-administrators.ca/csa-activities/client-focused-reforms/csa-publications-cfr-2/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "客户优先改革第一阶段生效：利益冲突须以客户最佳利益处理、无法如此处理的重大冲突须避免，并向客户披露。"
+      },
+      "en": {
+       "policy": "First Client Focused Reforms phase in force: material conflicts must be addressed in the client's best interest, avoided where that is not possible, and disclosed to clients."
+      },
+      "fr": {
+       "policy": "Première phase des réformes en vigueur : les conflits importants doivent être traités dans l'intérêt supérieur du client, évités si impossible, et divulgués aux clients."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "mortgage-b20-mqr-525",
+   "category": "insurance-regulation",
+   "accounts": [
+    "Mortgage"
+   ],
+   "effective": "2021-06-01",
+   "published": "2026-01-29",
+   "status": "in_force",
+   "source": {
+    "name": "OSFI — Minimum qualifying rate for uninsured mortgages",
+    "url": "https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages"
+   },
+   "i18n": {
+    "zh": {
+     "title": "房贷压力测试 B-20：合同利率+2% 与 5.25% 取高者",
+     "change": "OSFI 现行最低合格利率（MQR）为合同利率加2个百分点或5.25%取高者，至少每年复核。2024-11-21起，无保险房贷在续约时直转另一联邦监管机构、且不增加剩余摊还期或贷款额（交易成本最多可增$3,000），OSFI不再规定须用该MQR；新购、再融资等新承保仍须按B-20审慎承保。保险房贷由财政部定同类标准。魁省caisses不受OSFI B-20直接管辖，须问该机构自身标准。",
+     "licence": "房贷资格、额度与转贷判断须由持牌房贷经纪/贷款机构作出；保险/基金代表只能做现金流与保障需求教育，不能承诺批核。",
+     "business": "客户算可负担房价时先用合格利率而非合同利率测月供，并把续约直转与再融资/套现分开谈；压力测试通过不等于家庭现金流安全，仍要看失业、伤残与利率续约风险。",
+     "action": "预批前请贷款机构书面确认：合格利率、GDS/TDS口径、是否属直转豁免；不要为绕过测试虚报收入或用途。"
+    },
+    "en": {
+     "title": "Mortgage stress test (B-20): greater of contract rate +2% or 5.25%",
+     "change": "OSFI's current minimum qualifying rate (MQR) is the greater of the contract rate plus 2 percentage points or 5.25%, reviewed at least annually. Since 2024-11-21 OSFI no longer prescribes the MQR for an uninsured straight switch at renewal to another federally regulated lender with no increase in remaining amortization or loan amount (up to $3,000 may be added for transaction costs); new purchases and refinances remain subject to prudent B-20 underwriting. Finance sets the parallel standard for insured mortgages. Quebec caisses are not directly governed by OSFI B-20—ask the institution for its own test.",
+     "licence": "Mortgage qualification, amount and switch decisions belong to licensed mortgage brokers/lenders; insurance/fund representatives may provide cash-flow and protection education only and must not promise approval.",
+     "business": "Test affordability at the qualifying rate, not the contract rate, and separate a straight switch at renewal from a refinance/equity take-out. Passing the test is not proof of household cash-flow safety—still review job loss, disability and renewal-rate risk.",
+     "action": "Before pre-approval, get the lender to confirm in writing the qualifying rate, GDS/TDS basis and whether the straight-switch exemption applies; never misstate income or purpose to bypass the test."
+    },
+    "fr": {
+     "title": "Test de résistance hypothécaire B-20 : taux contractuel +2 % ou 5,25 %, le plus élevé",
+     "change": "Le taux admissible minimal actuel du BSIF est le plus élevé du taux contractuel plus 2 points ou 5,25 %, revu au moins chaque année. Depuis le 2024-11-21, le BSIF ne prescrit plus ce taux pour un transfert direct sans assurance au renouvellement vers une autre institution fédérale, sans hausse de l'amortissement restant ni du prêt (jusqu'à 3 000 $ de frais); achats et refinancements restent assujettis à la souscription prudente B-20. Le ministère des Finances fixe la norme parallèle pour les prêts assurés. Les caisses du Québec ne relèvent pas directement de B-20 : demandez leur propre test.",
+     "licence": "L'admissibilité, le montant et le transfert relèvent de courtiers/prêteurs hypothécaires autorisés; un représentant en assurance/fonds ne peut qu'éduquer sur les flux et la protection, sans promettre d'approbation.",
+     "business": "Évaluez l'abordabilité au taux admissible, pas au taux contractuel, et distinguez transfert direct et refinancement/retrait d'équité. Réussir le test ne prouve pas la sécurité des flux : examinez perte d'emploi, invalidité et risque au renouvellement.",
+     "action": "Avant la préapprobation, obtenez par écrit le taux admissible, la base ABD/ATD et l'applicabilité de l'exemption de transfert direct; ne dénaturez jamais revenu ou objet pour contourner le test."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-01-29",
+     "status": "in_force",
+     "source": {
+      "name": "OSFI — Minimum qualifying rate for uninsured mortgages",
+      "url": "https://www.osfi-bsif.gc.ca/en/supervision/financial-institutions/banks/minimum-qualifying-rate-uninsured-mortgages"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "OSFI页面（2026-01-29更新）现行MQR：合同利率+2%或5.25%取高者，直转豁免。"
+      },
+      "en": {
+       "policy": "OSFI page (updated 2026-01-29): current MQR is greater of contract +2% or 5.25%, with straight-switch exemption."
+      },
+      "fr": {
+       "policy": "Page du BSIF (mise à jour 2026-01-29) : taux actuel = contrat +2 % ou 5,25 %, le plus élevé, avec exemption de transfert direct."
+      }
+     }
+    },
+    {
+     "date": "2024-11-21",
+     "status": "in_force",
+     "source": {
+      "name": "OSFI — Backgrounder: Minimum Qualifying Rate (MQR)",
+      "url": "https://www.osfi-bsif.gc.ca/en/news/backgrounder-minimum-qualifying-rate-mqr"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024-11-21起无保险直转续约不再规定MQR；同时引入组合贷款收入比限额。"
+      },
+      "en": {
+       "policy": "From 2024-11-21, no prescribed MQR for uninsured straight switches at renewal; portfolio loan-to-income limits introduced."
+      },
+      "fr": {
+       "policy": "Dès le 2024-11-21, plus de taux prescrit pour les transferts directs sans assurance au renouvellement; limites de portefeuille prêt/revenu introduites."
+      }
+     }
+    },
+    {
+     "date": "2023-12-12",
+     "status": "in_force",
+     "source": {
+      "name": "Finance Canada — Statement on the Canadian housing market",
+      "url": "https://www.canada.ca/en/department-finance/news/2023/12/statement-by-the-deputy-prime-minister-and-minister-of-finance-on-the-canadian-housing-market.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年12月复核维持合同利率+2%或5.25%下限（保险与无保险）。"
+      },
+      "en": {
+       "policy": "December 2023 review maintained contract +2% or 5.25% floor (insured and uninsured)."
+      },
+      "fr": {
+       "policy": "Revue de décembre 2023 : maintien de contrat +2 % ou plancher 5,25 % (assuré et non assuré)."
+      }
+     }
+    },
+    {
+     "date": "2021-12-17",
+     "status": "in_force",
+     "source": {
+      "name": "Finance Canada — Statement on the Canadian housing market (Dec 2021)",
+      "url": "https://www.canada.ca/en/department-finance/news/2021/12/statement-by-the-deputy-prime-minister-and-minister-of-finance-on-the-canadian-housing-market.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "首次12月复核维持2021年6月起的+2%/5.25%标准。"
+      },
+      "en": {
+       "policy": "First December review maintained the June 2021 +2%/5.25% standard."
+      },
+      "fr": {
+       "policy": "Première revue de décembre : maintien de la norme +2 %/5,25 % de juin 2021."
+      }
+     }
+    },
+    {
+     "date": "2021-06-01",
+     "status": "in_force",
+     "source": {
+      "name": "OSFI — Amendments to the minimum qualifying rate for uninsured mortgages",
+      "url": "http://www.osfi-bsif.gc.ca/en/news/amendments-minimum-qualifying-rate-uninsured-mortgages"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021-06-01起无保险MQR改为合同利率+2%或固定下限5.25%取高者，取代五年基准利率下限。"
+      },
+      "en": {
+       "policy": "From 2021-06-01, uninsured MQR became greater of contract +2% or fixed 5.25% floor, replacing the five-year benchmark floor."
+      },
+      "fr": {
+       "policy": "Dès le 2021-06-01, taux non assuré = contrat +2 % ou plancher fixe 5,25 %, remplaçant le taux de référence 5 ans."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "first-home-gst-rebate-50000-fthbi-ended",
+   "category": "personal-tax",
+   "accounts": [
+    "FHSA",
+    "Mortgage"
+   ],
+   "effective": "2025-03-20",
+   "deadline": "2030-12-31",
+   "published": "2026-03-12",
+   "status": "in_force",
+   "source": {
+    "name": "CRA — First-time home buyers' GST/HST rebate is available now",
+    "url": "https://www.canada.ca/en/revenue-agency/news/newsroom/tax-tips/tax-tips-2026/first-time-buyers-can-save-more-on-new-homes-the-first-time-home-buyers-gst-hst-rebate-is-available-now.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "首套新房 GST/HST 退税最高 $50,000；旧 FTHBI 已结束",
+     "change": "Bill C-4于2026-03-12获御准。合资格首套买家购买/自建新建或大幅翻新住房：与原新房退税合计，房价≤$1,000,000可退100% GST或HST联邦部分（最高$50,000），$1M–$1.5M直线递减，≥$1.5M为零。向建筑商购买的协议须在2025-03-20至2030年底之间、2031年前开工、2036年前基本完工并取得所有权；自建须2025-03-20起至2030年底前开工。一般须在取得所有权/完工后2年内申请（GST190/GST191或建筑商抵扣）。魁省QST不在此联邦退税内。旧First-Time Home Buyer Incentive共享产权计划已于2024-03-21停止新申请、2024-03-31后不再新批，已批者按原约继续。",
+     "licence": "税务资格与退税申请以CRA/建筑商/公证人或税务专业人士确认为准；代表不能保证退税额，魁省购房另核QST与土地转让等成本。",
+     "business": "把退税当作交割现金流而非首付来源先行承诺；与FHSA、RRSP HBP并列做首套资金表时，分清可提前动用与交割后退回的钱。旧FTHBI不要再向新客户推介。",
+     "action": "签约前核对：首套定义（本人及配偶当年及此前4年未住自有主要居所、18岁以上、公民/永久居民、未领过此退税）、协议日期、房价口径、建筑商是否抵扣，并保存发票与协议。"
+    },
+    "en": {
+     "title": "First-time new-home GST/HST rebate up to $50,000; former FTHBI ended",
+     "change": "Bill C-4 received Royal Assent on 2026-03-12. For eligible first-time buyers of new/substantially renovated homes, combined with the existing new housing rebate: 100% of GST/federal HST up to $1,000,000 value (max $50,000), phased out linearly $1M–$1.5M, nil at $1.5M+. Builder agreements must be entered 2025-03-20 to end of 2030, construction begin before 2031 and be substantially completed/ownership transferred before 2036; owner-built construction must begin 2025-03-20 to end of 2030. Generally claim within 2 years of ownership/completion (GST190/GST191 or builder credit). Quebec QST is not covered. The former First-Time Home Buyer Incentive shared-equity program stopped new submissions 2024-03-21, with no new approvals after 2024-03-31; approved participants continue under their agreements.",
+     "licence": "Eligibility and claims must be confirmed by CRA/the builder/a notary or tax professional; representatives must not guarantee the rebate. In Quebec, separately check QST and transfer costs.",
+     "business": "Treat the rebate as closing cash flow, not as promised down-payment money. When stacking with FHSA and RRSP HBP, separate funds available upfront from amounts refunded after closing. Do not pitch the former FTHBI to new buyers.",
+     "action": "Before signing, verify first-time status (neither buyer nor spouse lived in an owned principal residence in the current or previous 4 years, 18+, citizen/permanent resident, no prior FTHB rebate), agreement date, value basis and whether the builder credits it; keep invoices and the agreement."
+    },
+    "fr": {
+     "title": "Remboursement TPS/TVH premier logement neuf jusqu'à 50 000 $; ancien FTHBI terminé",
+     "change": "Le projet C-4 a reçu la sanction royale le 2026-03-12. Pour un premier acheteur admissible d'un logement neuf/rénové en profondeur, avec le remboursement existant : 100 % de la TPS/part fédérale de TVH jusqu'à 1 000 000 $ (max. 50 000 $), réduction linéaire de 1 M$ à 1,5 M$, nul à 1,5 M$+. Entente avec le constructeur entre le 2025-03-20 et fin 2030, début des travaux avant 2031, achèvement substantiel/transfert avant 2036; autoconstruction commencée entre 2025-03-20 et fin 2030. Demande généralement dans les 2 ans (GST190/GST191 ou crédit du constructeur). La TVQ du Québec n'est pas couverte. L'ancien incitatif FTHBI (équité partagée) a fermé aux nouvelles demandes le 2024-03-21, sans nouvelle approbation après le 2024-03-31; les dossiers approuvés continuent.",
+     "licence": "L'admissibilité et la demande relèvent de l'ARC/du constructeur/d'un notaire ou fiscaliste; aucun montant ne doit être garanti. Au Québec, vérifiez séparément TVQ et frais de transfert.",
+     "business": "Traitez le remboursement comme un flux à la clôture, non comme mise de fonds promise. Avec CELIAPP et RAP, distinguez fonds disponibles d'avance et sommes remboursées après. Ne proposez plus l'ancien FTHBI aux nouveaux acheteurs.",
+     "action": "Avant de signer, vérifiez le statut de premier acheteur (ni acheteur ni conjoint n'a habité un logement principal détenu l'année courante ni les 4 précédentes, 18 ans+, citoyen/résident permanent, aucun remboursement antérieur), la date d'entente, la valeur et le crédit du constructeur; conservez factures et entente."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-03-12",
+     "status": "in_force",
+     "source": {
+      "name": "Finance Canada — Legislation to make life more affordable receives Royal Assent",
+      "url": "https://www.canada.ca/en/department-finance/news/2026/03/legislation-to-make-life-more-affordable-receives-royal-assent.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "Bill C-4御准，首套GST退税成法，一般适用于2025-03-20起至2031年前协议，CRA可处理申请。"
+      },
+      "en": {
+       "policy": "Bill C-4 received Royal Assent; FTHB GST rebate enacted, generally for agreements on/after 2025-03-20 and before 2031; CRA can process claims."
+      },
+      "fr": {
+       "policy": "Sanction royale du projet C-4; remboursement TPS premier acheteur adopté, ententes dès le 2025-03-20 et avant 2031; l'ARC peut traiter les demandes."
+      }
+     }
+    },
+    {
+     "date": "2025-05-27",
+     "status": "proposed",
+     "source": {
+      "name": "Finance Canada — GST relief for first-time home buyers",
+      "url": "https://www.canada.ca/en/department-finance/news/2025/05/gst-relief-for-first-time-home-buyers-on-new-homes-valued-up-to-15-million.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025-05-27提出退税：≤$1M免GST、$1M–$1.5M递减、最高$50,000（当时拟协议日为2025-05-27起，后改为03-20）。"
+      },
+      "en": {
+       "policy": "Proposed 2025-05-27: GST eliminated up to $1M, reduced $1M–$1.5M, max $50,000 (agreement date then proposed as 2025-05-27, later moved to Mar 20)."
+      },
+      "fr": {
+       "policy": "Proposé le 2025-05-27 : TPS éliminée jusqu'à 1 M$, réduite de 1 M$ à 1,5 M$, max. 50 000 $ (date alors proposée : 2025-05-27, ensuite 20 mars)."
+      }
+     }
+    },
+    {
+     "date": "2024-03-21",
+     "status": "in_force",
+     "source": {
+      "name": "CMHC — First-Time Home Buyer Incentive",
+      "url": "https://www.cmhc-schl.gc.ca/consumers/home-buying/first-time-home-buyer-incentive"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "FTHBI新申请截止2024-03-21午夜，2024-03-31后不再新批。"
+      },
+      "en": {
+       "policy": "FTHBI new submissions ended midnight 2024-03-21; no new approvals after 2024-03-31."
+      },
+      "fr": {
+       "policy": "FTHBI : fin des nouvelles demandes le 2024-03-21 à minuit; aucune approbation après le 2024-03-31."
+      }
+     }
+    },
+    {
+     "date": "2021-05-03",
+     "status": "in_force",
+     "source": {
+      "name": "CMHC — First-Time Home Buyer Incentive expansion (briefing note)",
+      "url": "https://assets.cmhc-schl.gc.ca/sites/cmhc/about-cmhc/corporate-reporting/transparency/briefing-materials/question-period-notes/2021/july/qp-card-first-time-homebuyers-2021-06-03-en.pdf?rev=408dbb4b-68a2-4642-bc45-7420d4cdfbb0"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年春FTHBI在多伦多/温哥华/维多利亚扩至收入上限$150,000、借款4.5倍收入。"
+      },
+      "en": {
+       "policy": "Spring 2021 FTHBI expansion in Toronto/Vancouver/Victoria: income cap $150,000, borrowing 4.5× income."
+      },
+      "fr": {
+       "policy": "Printemps 2021 : FTHBI élargi à Toronto/Vancouver/Victoria, revenu max. 150 000 $, emprunt 4,5× le revenu."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ramq-drug-plan-2026-rates",
+   "category": "government-benefits",
+   "accounts": [],
+   "effective": "2026-07-01",
+   "published": "2026-07-01",
+   "status": "in_force",
+   "source": {
+    "name": "RAMQ — Rates in effect (Public Prescription Drug Insurance Plan)",
+    "url": "https://www.ramq.gouv.qc.ca/en/citizens/prescription-drug-insurance/rates-effect"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省药保 RAMQ：强制参保，2026-07-01费率",
+     "change": "永久定居魁省者须全时有处方药保险：有资格参加私人团体计划者（65岁以下一般）必须参加私人计划并为配偶/子女投保；无私人计划者须登记RAMQ公共计划。2026-07-01至2027-06-30公共计划：年保费按家庭净收入$0–$789/人（经魁省报税Schedule K缴Revenu Québec，即使不买药也要缴）；药房月自付额$21.25，其后共付30%，18–64岁及无GIS的65岁以上月上限$105.25、年$1,263；领1%–93%最高GIS者月上限$58.08、年$697。费率每年7月1日调整。",
+     "licence": "药保资格、登记/注销与私人团体计划协调以RAMQ/雇主计划为准；保险代表销售补充健康险前须先确认客户现有团体/RAMQ状态，不得让客户误以为可自由二选一或无保空窗。",
+     "business": "新移民、自雇、换工作、退休、满65岁是关键时点：先查私人计划资格再谈补充保障；RAMQ只保清单内处方药，牙科/眼科/理疗等不在此公共药保内，预算时分开。",
+     "action": "入职/离职/配偶计划变化时立即向RAMQ登记或注销并保留确认；报税时完成Schedule K，核对全年每个月覆盖状态。"
+    },
+    "en": {
+     "title": "Quebec drug insurance (RAMQ): mandatory coverage, rates from 2026-07-01",
+     "change": "Everyone permanently settled in Quebec must have prescription drug insurance at all times: those eligible for a private group plan (generally under 65) must join it and cover spouse/children; those without access must register for RAMQ's public plan. Public plan 2026-07-01 to 2027-06-30: annual premium $0–$789 per person by net family income (paid to Revenu Québec via Schedule K, even if no drugs are bought); pharmacy deductible $21.25/month, then 30% co-insurance, capped at $105.25/month ($1,263/year) for ages 18–64 and 65+ without GIS, and $58.08/month ($697/year) for those receiving 1%–93% of maximum GIS. Rates adjust each July 1.",
+     "licence": "Eligibility, registration/deregistration and private-plan coordination are determined by RAMQ/the employer plan. Before selling supplementary health coverage, confirm group/RAMQ status; do not imply clients may freely choose or go uninsured.",
+     "business": "Key moments: newcomers, self-employment, job change, retirement, turning 65. Check private-plan eligibility before discussing supplements. RAMQ covers listed prescription drugs only—budget dental/vision/therapy separately.",
+     "action": "On starting/leaving a job or a spouse-plan change, register or deregister with RAMQ promptly and keep confirmation; complete Schedule K at tax time and verify coverage for every month."
+    },
+    "fr": {
+     "title": "Assurance médicaments du Québec (RAMQ) : obligatoire, taux dès le 2026-07-01",
+     "change": "Toute personne établie en permanence au Québec doit être couverte en tout temps : admissible à un régime privé collectif (généralement avant 65 ans), elle doit y adhérer et couvrir conjoint/enfants; sans accès au privé, elle doit s'inscrire au régime public de la RAMQ. Régime public du 2026-07-01 au 2027-06-30 : prime annuelle 0–789 $ par personne selon le revenu familial net (à Revenu Québec via l'annexe K, même sans achat); franchise 21,25 $/mois, puis coassurance 30 %, plafond 105,25 $/mois (1 263 $/an) pour 18–64 ans et 65 ans+ sans SRG, et 58,08 $/mois (697 $/an) avec 1 %–93 % du SRG maximal. Ajustement chaque 1er juillet.",
+     "licence": "L'admissibilité, l'inscription/radiation et la coordination relèvent de la RAMQ/du régime d'employeur. Avant de vendre une complémentaire santé, confirmez le statut collectif/RAMQ; ne laissez pas croire à un libre choix ou à une période sans couverture.",
+     "business": "Moments clés : arrivée, travail autonome, changement d'emploi, retraite, 65 ans. Vérifiez l'accès au privé avant les suppléments. La RAMQ couvre les médicaments inscrits seulement; budgétisez dentaire/vision/thérapies à part.",
+     "action": "À l'embauche, au départ ou lors d'un changement du régime du conjoint, inscrivez-vous ou radiez-vous sans délai auprès de la RAMQ et conservez la confirmation; remplissez l'annexe K et vérifiez chaque mois."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "RAMQ — Rates in effect",
+      "url": "https://www.ramq.gouv.qc.ca/en/citizens/prescription-drug-insurance/rates-effect"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026-07-01起：保费最高$789，月自付额$21.25，共付30%，月上限$105.25/年$1,263。"
+      },
+      "en": {
+       "policy": "From 2026-07-01: premium max $789, deductible $21.25/month, 30% co-insurance, cap $105.25/month ($1,263/year)."
+      },
+      "fr": {
+       "policy": "Dès le 2026-07-01 : prime max. 789 $, franchise 21,25 $/mois, coassurance 30 %, plafond 105,25 $/mois (1 263 $/an)."
+      }
+     }
+    },
+    {
+     "date": "2025-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec — Premium payable under the Québec prescription drug insurance plan",
+      "url": "https://www.revenuquebec.ca:443/en/citizens/your-situation/tax-benefits-for-students/premium-payable-under-the-quebec-prescription-drug-insurance-plan/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025-07-01起保费最高$766（2025年报税混合上限$755）；月自付额$22、共付30%、月上限$102.64。"
+      },
+      "en": {
+       "policy": "From 2025-07-01 premium max $766 (blended 2025 tax-return max $755); deductible $22, 30%, cap $102.64/month."
+      },
+      "fr": {
+       "policy": "Dès le 2025-07-01, prime max. 766 $ (max. mixte 2025 : 755 $); franchise 22 $, 30 %, plafond 102,64 $/mois."
+      }
+     }
+    },
+    {
+     "date": "2024-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "RAMQ — Amount to pay for prescription drugs",
+      "url": "https://www.ramq.gouv.qc.ca/en/citizens/prescription-drug-insurance/amount-pay-prescription-drugs"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024-07-01起保费最高$744，月自付额$22，共付32%，月上限$99.65。"
+      },
+      "en": {
+       "policy": "From 2024-07-01: premium max $744, deductible $22, 32% co-insurance, cap $99.65/month."
+      },
+      "fr": {
+       "policy": "Dès le 2024-07-01 : prime max. 744 $, franchise 22 $, coassurance 32 %, plafond 99,65 $/mois."
+      }
+     }
+    },
+    {
+     "date": "2023-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "RAMQ — Annual premium",
+      "url": "https://www.ramq.gouv.qc.ca/en/citizens/prescription-drug-insurance/annual-premium"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023-07-01起保费最高$731，月自付额$22.90，共付33%，月上限$99.65/年$1,196。"
+      },
+      "en": {
+       "policy": "From 2023-07-01: premium max $731, deductible $22.90, 33%, cap $99.65/month ($1,196/year)."
+      },
+      "fr": {
+       "policy": "Dès le 2023-07-01 : prime max. 731 $, franchise 22,90 $, 33 %, plafond 99,65 $/mois (1 196 $/an)."
+      }
+     }
+    },
+    {
+     "date": "2022-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "RAMQ — Obligation to have prescription drug insurance coverage",
+      "url": "https://www.ramq.gouv.qc.ca/en/citizens/prescription-drug-insurance/obligation"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022-07-01起费率维持：保费最高$710，月自付额$22.25，共付35%，月上限$96.74。"
+      },
+      "en": {
+       "policy": "From 2022-07-01 rates held: premium max $710, deductible $22.25, 35%, cap $96.74/month."
+      },
+      "fr": {
+       "policy": "Dès le 2022-07-01, taux maintenus : prime max. 710 $, franchise 22,25 $, 35 %, plafond 96,74 $/mois."
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "LégisQuébec — Regulation respecting the basic prescription drug insurance plan (2021-01-25 version)",
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cr/A-29.01,%20r.%204/20210125"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021-01-01指数化：保费最高$662，年自付额$267，共付35%，年上限最高$1,144。"
+      },
+      "en": {
+       "policy": "2021-01-01 indexation: premium max $662, annual deductible $267, 35% co-insurance, annual cap up to $1,144."
+      },
+      "fr": {
+       "policy": "Indexation du 2021-01-01 : prime max. 662 $, franchise annuelle 267 $, coassurance 35 %, plafond annuel jusqu'à 1 144 $."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "quebec-wills-succession-beneficiary",
+   "category": "personal-tax",
+   "accounts": [
+    "TFSA",
+    "RRSP",
+    "RRIF"
+   ],
+   "effective": "2025-06-30",
+   "published": "2025-10-07",
+   "status": "in_force",
+   "source": {
+    "name": "Gouvernement du Québec — Wills",
+    "url": "https://www.quebec.ca/en/justice-and-civil-status/wills-estate/wills"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省遗嘱、遗产清算与受益人指定：与外省不同",
+     "change": "魁省只承认三种遗嘱：公证遗嘱（notarial，无须身后验证、原件由公证人保管）、亲笔遗嘱（holograph，须全手写签名）、见证人面前遗嘱；后两者身后须经公证人或法院验证（probate）。遗产由遗嘱指定的清算人（liquidator）处理。无遗嘱时按民法法定继承：事实配偶（de facto）一般不能继承；但2025-06-30起，父母联盟（parental union）配偶——2025-06-30后共同生育/收养孩子、同居并公开以伴侣相称的事实配偶——可如已婚配偶般参与法定继承。受益人：人寿保险指定受益人一般直接受领、不入遗产（指定遗产/继承人则入遗产）；但TFSA存款/信托型及RRSP受益人指定在魁省一般不被承认（年金合同等有限例外），注册账户资产多落入遗产按遗嘱分配，配偶税务递延须靠遗嘱安排与申报实现。",
+     "licence": "遗嘱起草、验证、清算与税务申报须转介魁省公证人/律师及税务专业人士；保险/基金代表可核对保单受益人并提醒复核，但不能代拟遗嘱或保证注册账户指定在魁省有效。",
+     "business": "华人客户常按外省经验在银行表格填TFSA/RRSP受益人以为已安排好——在魁省这是核心误区。面谈应同时核：遗嘱形式与存放、清算人、保单受益人、婚姻/事实配偶/父母联盟状态、未成年子女监护与信托意愿。",
+     "action": "请客户带遗嘱副本与全部保单/账户清单做受益人审计；无公证遗嘱或家庭状态变化（新生儿、结婚、离婚、购房）时转介公证人更新，并确认保单受益人仍符合意愿。"
+    },
+    "en": {
+     "title": "Quebec wills, succession and beneficiary designations: different from other provinces",
+     "change": "Quebec recognizes only three will forms: notarial (no post-death probate/verification, original kept by the notary), holograph (entirely handwritten and signed), and made before witnesses; the latter two must be probated/verified by a notary or court after death. A liquidator named in the will settles the succession. Without a will, legal succession applies: a de facto spouse generally cannot inherit; but from 2025-06-30, parental-union spouses—de facto spouses who become parents of a common child born/adopted on or after 2025-06-30, live together and present publicly as a couple—can inherit like married spouses. Beneficiaries: life insurance payable to a named beneficiary is generally paid directly outside the succession (payable to the succession/heirs, it falls in); but TFSA (deposit/trust) and RRSP beneficiary designations are generally not recognized in Quebec (limited exceptions such as annuity contracts), so registered assets usually fall into the succession under the will, with spousal tax deferral achieved through will planning and filings.",
+     "licence": "Will drafting, probate, liquidation and tax filings must be referred to a Quebec notary/lawyer and tax professional. Insurance/fund representatives may check policy beneficiaries and prompt review, but must not draft wills or guarantee that registered-account designations work in Quebec.",
+     "business": "Clients often assume bank-form TFSA/RRSP beneficiaries work as in other provinces—in Quebec that is the key misconception. Review together: will form and location, liquidator, policy beneficiaries, marital/de facto/parental-union status, and guardianship/trust wishes for minor children.",
+     "action": "Ask clients to bring the will and a full policy/account list for a beneficiary audit; refer to a notary when there is no notarial will or after family changes (new child, marriage, divorce, home purchase), and confirm policy beneficiaries still match intentions."
+    },
+    "fr": {
+     "title": "Testaments, succession et bénéficiaires au Québec : différent des autres provinces",
+     "change": "Le Québec ne reconnaît que trois formes : notarié (sans vérification après décès, original chez le notaire), olographe (entièrement manuscrit et signé) et devant témoins; ces deux derniers doivent être vérifiés par notaire ou tribunal après le décès. Le liquidateur désigné règle la succession. Sans testament, succession légale : le conjoint de fait n'hérite généralement pas; mais dès le 2025-06-30, les conjoints en union parentale — conjoints de fait devenus parents d'un enfant commun né/adopté dès le 2025-06-30, vivant ensemble et se présentant publiquement comme couple — peuvent hériter comme des époux. Bénéficiaires : l'assurance vie payable à un bénéficiaire désigné est généralement versée directement hors succession (payable à la succession/aux héritiers, elle y tombe); mais les désignations CELI (dépôt/fiducie) et REER ne sont généralement pas reconnues au Québec (exceptions limitées, ex. contrats de rente), donc ces actifs tombent habituellement dans la succession selon le testament, le report fiscal au conjoint passant par la planification testamentaire et les déclarations.",
+     "licence": "Rédaction, vérification, liquidation et déclarations relèvent d'un notaire/avocat du Québec et d'un fiscaliste. Le représentant peut vérifier les bénéficiaires de polices et inciter à une révision, sans rédiger de testament ni garantir l'effet des désignations de comptes enregistrés au Québec.",
+     "business": "Beaucoup croient que le bénéficiaire CELI/REER inscrit à la banque fonctionne comme ailleurs — au Québec, c'est l'erreur centrale. Examinez ensemble : forme et lieu du testament, liquidateur, bénéficiaires, statut conjugal/union parentale, tutelle et fiducie pour mineurs.",
+     "action": "Demandez testament et liste complète des polices/comptes pour un audit des bénéficiaires; référez à un notaire sans testament notarié ou après changement familial (naissance, mariage, divorce, achat), et confirmez les bénéficiaires."
+    }
+   },
+   "history": [
+    {
+     "date": "2025-10-20",
+     "status": "in_force",
+     "source": {
+      "name": "Gouvernement du Québec — Succession with a will",
+      "url": "https://www.quebec.ca/en/justice-et-etat-civil/testament-succession/succession/settlement/succession-will"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "亲笔/见证遗嘱身后须验证，公证遗嘱无须验证；清算人按遗嘱意愿清算。"
+      },
+      "en": {
+       "policy": "Holograph/witnessed wills must be probated after death; notarial wills need not be. The liquidator settles per the will."
+      },
+      "fr": {
+       "policy": "Testaments olographe/devant témoins à vérifier après décès; testament notarié exempté. Le liquidateur règle selon le testament."
+      }
+     }
+    },
+    {
+     "date": "2025-10-07",
+     "status": "in_force",
+     "source": {
+      "name": "Gouvernement du Québec — Wills (updated 2025-10-07)",
+      "url": "https://www.quebec.ca/en/justice-and-civil-status/wills-estate/wills"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "魁省政府遗嘱页2025-10-07更新：三种遗嘱形式，18岁以上有行为能力者可立遗嘱。"
+      },
+      "en": {
+       "policy": "Quebec wills page updated 2025-10-07: three will forms; persons 18+ with capacity may make a will."
+      },
+      "fr": {
+       "policy": "Page testaments mise à jour le 2025-10-07 : trois formes; toute personne de 18 ans+ capable peut tester."
+      }
+     }
+    },
+    {
+     "date": "2025-06-30",
+     "status": "in_force",
+     "source": {
+      "name": "Gouvernement du Québec — Parental union",
+      "url": "https://www.quebec.ca/en/family-and-support-for-individuals/marriage-civil-union-de-facto-union/parental-union/about"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025-06-30父母联盟生效：此后共同生育/收养孩子的事实配偶自动进入该制度，含财产与继承权利。"
+      },
+      "en": {
+       "policy": "Parental union in force 2025-06-30: de facto spouses becoming parents of a common child from that date are automatically in the regime, with property and succession rights."
+      },
+      "fr": {
+       "policy": "Union parentale en vigueur le 2025-06-30 : les conjoints de fait devenant parents d'un enfant commun dès cette date y entrent automatiquement, avec droits patrimoniaux et successoraux."
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — What happens when a TFSA holder dies (Quebec designation)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/tax-free-savings-account/death-of-holder/what-happens.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CRA说明：魁省不承认TFSA继任持有人及存款/信托型TFSA指定受益人（年金合同除外）。"
+      },
+      "en": {
+       "policy": "CRA: Quebec does not recognize TFSA successor holders or designated beneficiaries for deposit/trust TFSAs (annuity contracts excepted)."
+      },
+      "fr": {
+       "policy": "ARC : le Québec ne reconnaît ni titulaire successeur CELI ni bénéficiaire désigné CELI dépôt/fiducie (contrats de rente exceptés)."
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Deceased annuitant: matured RRSPs (Quebec designation)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/completing-slips-summaries/t4rsp-t4rif-information-returns/death-annuitant/matured-rrsps.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CRA说明：魁省RRSP合同或遗嘱中的受益人指定除有限情况外无效，配偶承继须符合遗嘱与申报条件。"
+      },
+      "en": {
+       "policy": "CRA: in Quebec an RRSP beneficiary designation in the contract or will is not valid except in limited circumstances; spousal succession requires will/filing conditions."
+      },
+      "fr": {
+       "policy": "ARC : au Québec, la désignation de bénéficiaire REER au contrat ou au testament est invalide sauf cas limités; la succession au conjoint exige conditions testamentaires et déclaratives."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "eligible-dividends-grip-lrip",
+   "category": "business-tax",
+   "accounts": [],
+   "effective": "2022-04-07",
+   "published": "2024-10-07",
+   "status": "in_force",
+   "source": {
+    "name": "CRA — Eligible dividends (GRIP/LRIP)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/eligible-dividends.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "公司分红：eligible / non-eligible 与 GRIP / LRIP",
+     "change": "加拿大居民公司指定为eligible的分红来自已按一般公司税率纳税的收入，个人申报按138%计入应税额（gross-up 38%），联邦分红税抵免为gross-up的6/11；non-eligible（other than eligible）多来自享小企业扣除的低税收入，按115%计入（gross-up 15%），联邦抵免为gross-up的9/13，个人实际税通常更高。CCPC只能在其GRIP（一般税率收入池，Schedule 53，年末计算）额度内指定eligible分红；非CCPC一般可指定eligible，但须先以普通分红清零LRIP（低税率收入池，Schedule 54）。超额指定eligible分红征收20% Part III.1税。2022-04-07起的实质CCPC（substantive CCPC）投资收入计入LRIP，不得以eligible分红分配享增强抵免。",
+     "licence": "分红指定、GRIP/LRIP计算与薪酬/分红组合须由公司会计师/税务顾问决定并在T2/T5申报；保险/基金代表只能做现金流与保障规划转介，不能承诺个人税率或代定分红类型。",
+     "business": "企业主客户谈退休提款、公司持有投资/保险时，先问GRIP余额与收入来源（主动生意 vs 投资收入），不要只比较分红与工资的表面税率；魁省个人抵免另计。",
+     "action": "分红前请会计师书面确认GRIP/LRIP余额、指定通知与T5框位（eligible看Box 24/25），并留存Schedule 53/54/55。"
+    },
+    "en": {
+     "title": "Corporate dividends: eligible vs non-eligible, GRIP and LRIP",
+     "change": "Dividends designated eligible by a Canadian-resident corporation come from income taxed at the general corporate rate: individuals include 138% (38% gross-up) with a federal dividend tax credit of 6/11 of the gross-up. Non-eligible (other than eligible) dividends typically come from low-taxed small-business-deduction income: 115% inclusion (15% gross-up), federal credit 9/13 of the gross-up, usually higher personal tax. A CCPC may designate eligible dividends only up to its GRIP (general rate income pool, Schedule 53, calculated at year-end); a non-CCPC may generally designate eligible dividends but must first reduce its LRIP (low rate income pool, Schedule 54) to zero with ordinary dividends. Excessive eligible designations attract 20% Part III.1 tax. Investment income of substantive CCPCs (from 2022-04-07) is added to LRIP so it cannot be paid as eligible dividends with the enhanced credit.",
+     "licence": "Dividend designation, GRIP/LRIP calculations and salary/dividend mix belong to the corporation's accountant/tax adviser via T2/T5 filings. Insurance/fund representatives may discuss cash flow and protection and refer out; they must not promise personal tax rates or choose the dividend type.",
+     "business": "With business owners, ask about GRIP balance and income source (active business vs investment income) before comparing dividend vs salary headline rates, including for retirement withdrawals and corporate-held investments/insurance. Quebec personal credits are additional.",
+     "action": "Before paying, have the accountant confirm GRIP/LRIP balances, designation notice and T5 boxes (eligible: Boxes 24/25) in writing, and retain Schedules 53/54/55."
+    },
+    "fr": {
+     "title": "Dividendes de société : déterminés / non déterminés, GRIP et LRIP",
+     "change": "Les dividendes déterminés d'une société résidente du Canada proviennent d'un revenu imposé au taux général : inclusion à 138 % (majoration 38 %), crédit fédéral de 6/11 de la majoration. Les dividendes non déterminés proviennent surtout du revenu à faible taux (déduction pour petite entreprise) : inclusion à 115 % (majoration 15 %), crédit fédéral de 9/13 de la majoration, impôt personnel habituellement plus élevé. Une SPCC ne peut désigner de dividendes déterminés que jusqu'à son GRIP (compte de revenu à taux général, annexe 53, calculé en fin d'année); une non-SPCC le peut généralement, mais doit d'abord ramener son LRIP (compte de revenu à faible taux, annexe 54) à zéro par des dividendes ordinaires. L'excès de désignation est taxé à 20 % (partie III.1). Le revenu de placement des SPCC en substance (dès le 2022-04-07) s'ajoute au LRIP et ne peut sortir en dividende déterminé avec crédit bonifié.",
+     "licence": "Désignation, calculs GRIP/LRIP et choix salaire/dividende relèvent du comptable/fiscaliste de la société (T2/T5). Le représentant peut discuter flux et protection et référer, sans promettre de taux personnel ni choisir le type de dividende.",
+     "business": "Avec un propriétaire d'entreprise, demandez le solde GRIP et la source du revenu (entreprise active ou placement) avant de comparer dividende et salaire, y compris retraits de retraite et placements/assurance détenus en société. Crédits québécois en sus.",
+     "action": "Avant de verser, faites confirmer par écrit soldes GRIP/LRIP, avis de désignation et cases T5 (déterminés : cases 24/25); conservez les annexes 53/54/55."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-06-12",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Lines 12000 and 12010 (taxable dividends)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/about-your-tax-return/tax-return/completing-a-tax-return/personal-income/line-12000-taxable-amount-dividends-eligible-other-than-eligible-taxable-canadian-corporations.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "个人申报：eligible按138%、non-eligible按115%计入12000行，non-eligible另报12010行。"
+      },
+      "en": {
+       "policy": "Individual filing: eligible at 138%, non-eligible at 115% on line 12000, non-eligible also on line 12010."
+      },
+      "fr": {
+       "policy": "Déclaration personnelle : déterminés à 138 %, non déterminés à 115 % ligne 12000, ces derniers aussi ligne 12010."
+      }
+     }
+    },
+    {
+     "date": "2024-10-07",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Income Tax Folio S3-F2-C2 (updated 2024-10-07)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c2-taxable-dividends-corporations-resident-canada.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CRA Folio更新：eligible gross-up 38%、联邦抵免6/11；non-eligible 15%、9/13。"
+      },
+      "en": {
+       "policy": "CRA Folio update: eligible gross-up 38%, federal credit 6/11; non-eligible 15%, 9/13."
+      },
+      "fr": {
+       "policy": "Mise à jour du folio ARC : déterminés majoration 38 %, crédit 6/11; non déterminés 15 %, 9/13."
+      }
+     }
+    },
+    {
+     "date": "2022-04-07",
+     "status": "in_force",
+     "source": {
+      "name": "Budget 2022 — Tax Measures: Supplementary Information (substantive CCPCs)",
+      "url": "https://www.budget.canada.ca/2022/report-rapport/tm-mf-en.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年预算提出实质CCPC：投资收入按CCPC方式纳税并计入LRIP，不得享eligible增强抵免。"
+      },
+      "en": {
+       "policy": "Budget 2022 substantive CCPCs: investment income taxed like a CCPC and added to LRIP, no enhanced eligible credit."
+      },
+      "fr": {
+       "policy": "Budget 2022, SPCC en substance : revenu de placement imposé comme SPCC et ajouté au LRIP, sans crédit bonifié."
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Schedule 54, Low Rate Income Pool (LRIP) Calculation (2021)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/t2sch54/t2sch54-21e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "Schedule 54（2021版）：非CCPC以LRIP计算可指定eligible分红的限制。"
+      },
+      "en": {
+       "policy": "Schedule 54 (2021): non-CCPCs use LRIP to limit eligible dividend designations."
+      },
+      "fr": {
+       "policy": "Annexe 54 (2021) : les non-SPCC utilisent le LRIP pour limiter les dividendes déterminés."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "cross-border-nonresident-fatca-fbar",
+   "category": "personal-tax",
+   "accounts": [
+    "TFSA",
+    "RRSP",
+    "Non-registered"
+   ],
+   "deadline": "2027-04-15",
+   "published": "2025-12-08",
+   "status": "in_force",
+   "source": {
+    "name": "CRA — Enhanced financial account information reporting (FATCA/CRS)",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/enhanced-financial-account-information-reporting.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "跨境税务提示：非居民预提、FATCA/CRS 交换与美国 FBAR",
+     "change": "加拿大对付给非居民的股息、利息（部分豁免除外）、租金、特许权费、年金等一般征25% Part XIII预提税，税收协定可降低，付款方以NR4申报；离开加拿大、成为非居民或持加拿大资产的非居民须另核离境税、申报与协定。金融机构按FATCA政府间协议（IGA）与CRS向CRA报告美国人士/非居民账户，CRA与美国等辖区自动交换；开户时须如实申报税务居民身份与美国公民/居民状态。美国人士（公民/居民等）若境外金融账户合计在年内任一时点超过US$10,000，须向FinCEN电子申报FBAR（FinCEN Form 114），一般4月15日到期、自动延至10月15日；这与美国税表Form 8938是两套义务。加拿大居民持成本逾$100,000的指定境外财产一般须报T1135。",
+     "licence": "跨境税务身份、协定适用、FBAR/8938/T1135申报须转介跨境税务专业人士；代表不得协助隐瞒美国身份、税务居民地或账户，不得以保险/基金产品规避申报。",
+     "business": "新移民、双重国籍、子女赴美、退休南迁、持美国券商/银行账户客户，先做身份与账户清单再谈产品；TFSA在美国税务下一般无免税待遇等具体后果须由跨境顾问确认，不要凭加拿大口径推断。",
+     "action": "面谈时记录：国籍/绿卡、税务居民地、境外账户最高合计余额、加拿大资产与收入类型；有美国关联或非居民付款时，先转介再开户/交易。"
+    },
+    "en": {
+     "title": "Cross-border tax flags: non-resident withholding, FATCA/CRS exchange and U.S. FBAR",
+     "change": "Canada generally imposes 25% Part XIII withholding on dividends, interest (subject to exemptions), rents, royalties and annuities paid to non-residents, reducible by treaty, reported by payers on NR4 slips; departing residents and non-residents holding Canadian assets must also check departure tax, filings and treaties. Financial institutions report U.S.-person/non-resident accounts to CRA under the FATCA intergovernmental agreement and CRS, and CRA exchanges automatically with the U.S. and other jurisdictions; tax residence and U.S. citizenship/residence must be declared truthfully at account opening. U.S. persons whose foreign financial accounts exceed US$10,000 in aggregate at any time in the year must e-file an FBAR (FinCEN Form 114), generally due April 15 with automatic extension to October 15—separate from Form 8938 on the U.S. return. Canadian residents holding specified foreign property costing over $100,000 generally file T1135.",
+     "licence": "Tax residence, treaty claims and FBAR/8938/T1135 filings must be referred to a cross-border tax professional. Representatives must not help conceal U.S. status, tax residence or accounts, or use insurance/fund products to avoid reporting.",
+     "business": "For newcomers, dual citizens, children moving to the U.S., snowbirds and clients with U.S. brokerage/bank accounts, inventory status and accounts before products. U.S. tax treatment (e.g., TFSAs generally get no U.S. tax-free treatment) must be confirmed by a cross-border adviser, not inferred from Canadian rules.",
+     "action": "Record citizenship/green card, tax residence, peak aggregate foreign-account balances, and Canadian asset/income types; where there is a U.S. connection or non-resident payment, refer out before opening accounts or transacting."
+    },
+    "fr": {
+     "title": "Fiscalité transfrontalière : retenue non-résident, échange FATCA/CRS et FBAR américain",
+     "change": "Le Canada prélève généralement 25 % (partie XIII) sur dividendes, intérêts (sous réserve d'exemptions), loyers, redevances et rentes versés à des non-résidents, réductible par traité, déclarés sur feuillets NR4; départ du Canada et actifs canadiens de non-résidents exigent aussi vérification de l'impôt de départ, des déclarations et des traités. Les institutions déclarent à l'ARC les comptes de personnes américaines/non-résidents sous l'accord FATCA et la NCD, avec échange automatique notamment avec les États-Unis; résidence fiscale et citoyenneté/résidence américaine doivent être déclarées honnêtement à l'ouverture. Une personne américaine dont les comptes financiers étrangers dépassent 10 000 $ US au total à tout moment dans l'année doit produire électroniquement un FBAR (formulaire FinCEN 114), généralement le 15 avril avec prolongation automatique au 15 octobre — distinct du formulaire 8938. Un résident canadien détenant des biens étrangers déterminés de plus de 100 000 $ produit généralement le T1135.",
+     "licence": "Résidence fiscale, traités et déclarations FBAR/8938/T1135 relèvent d'un fiscaliste transfrontalier. Le représentant ne doit pas aider à cacher statut américain, résidence ou comptes, ni utiliser l'assurance/fonds pour éviter la déclaration.",
+     "business": "Nouveaux arrivants, double citoyenneté, enfants partant aux États-Unis, retraités saisonniers, comptes américains : inventoriez statut et comptes avant les produits. Le traitement américain (ex. CELI généralement sans exonération aux États-Unis) doit être confirmé par un conseiller transfrontalier.",
+     "action": "Notez citoyenneté/carte verte, résidence fiscale, soldes étrangers maximaux agrégés, actifs/revenus canadiens; en cas de lien américain ou paiement à non-résident, référez avant ouverture ou transaction."
+    }
+   },
+   "history": [
+    {
+     "date": "2025-12-08",
+     "status": "in_force",
+     "source": {
+      "name": "FinCEN — FBAR filing requirement notice FIN-2025-NTC3",
+      "url": "https://bsaefiling.fincen.gov/news/FBAR-FBAR-Filing-Requirement-for-Certain-Financial-Professionals.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "FinCEN重申一般FBAR到期日为次年4月15日、自动延6个月至10月15日（特定签字权人士另有延展）。"
+      },
+      "en": {
+       "policy": "FinCEN reiterated general FBAR due date April 15 following year-end, automatic 6-month extension to October 15 (separate extension for certain signature-authority filers)."
+      },
+      "fr": {
+       "policy": "FinCEN rappelle l'échéance générale FBAR le 15 avril suivant, prolongation automatique de 6 mois au 15 octobre (prolongation distincte pour certains signataires)."
+      }
+     }
+    },
+    {
+     "date": "2024-11-20",
+     "status": "in_force",
+     "source": {
+      "name": "FinCEN — FBAR filing extension notice FIN-2024-NTC7",
+      "url": "https://bsaefiling.fincen.gov/news/FBAR-Filing-Extension-for-Certain-Financial-Professionals-508C.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年通知延展特定签字权FBAR，并重申其他申报人到期日为2025-04-15、自动延至10月15日。"
+      },
+      "en": {
+       "policy": "2024 notice extended certain signature-authority FBARs and reiterated other filers due 2025-04-15, automatic extension to Oct 15."
+      },
+      "fr": {
+       "policy": "Avis 2024 : prolongation pour certains signataires et rappel d'échéance 2025-04-15 pour les autres, prolongation automatique au 15 octobre."
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — NR601 Non-Resident Ownership Certificate (2024)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/nr601/nr601-24e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "非居民股息等预提一般25%，协定可降低；NR4体系申报。"
+      },
+      "en": {
+       "policy": "Non-resident withholding generally 25% on dividends etc., treaty may reduce; reported under NR4 system."
+      },
+      "fr": {
+       "policy": "Retenue non-résident généralement 25 % sur dividendes etc., traité pouvant réduire; déclaration NR4."
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — Form T1135 Foreign Income Verification Statement",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/information-been-moved/foreign-reporting/foreign-income-verification-statement.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "加拿大居民指定境外财产成本逾$100,000须报T1135；$100,000–$250,000可用简化Part A。"
+      },
+      "en": {
+       "policy": "Canadian residents with specified foreign property costing over $100,000 file T1135; simplified Part A for $100,000–$250,000."
+      },
+      "fr": {
+       "policy": "Résidents canadiens détenant des biens étrangers déterminés de plus de 100 000 $ : T1135; partie A simplifiée de 100 000 $ à 250 000 $."
+      }
+     }
+    },
+    {
+     "date": "2021-12-09",
+     "status": "in_force",
+     "source": {
+      "name": "FinCEN — FBAR Notice 2021-1",
+      "url": "https://www.fincen.gov/system/files/2021-12/508_FBAR_Sign_Auth_Extension-Notice_2021s.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年通知：其他申报人FBAR到期日2022-04-15，自动延至10月15日。"
+      },
+      "en": {
+       "policy": "2021 notice: other filers' FBAR due 2022-04-15, automatic extension to October 15."
+      },
+      "fr": {
+       "policy": "Avis 2021 : FBAR des autres déclarants dû le 2022-04-15, prolongation automatique au 15 octobre."
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "quebec-life-needs-analysis-illustration",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "effective": null,
+   "published": "2026-12-20",
+   "status": "in_force",
+   "source": {
+    "name": "AMF — Five steps before buying life insurance",
+    "url": "https://lautorite.qc.ca/en/general-public/insurance/life-insurance/five-steps-before-buying-insurance"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省寿险销售：先做需求分析，illustration须分清保证与非保证",
+     "change": "魁省人身保险代表在填投保单前、或推介带投资成分的人身保险产品（含分离基金IVIC）前，必须与投保人一起分析需求：现有保单及特征、保险公司、投资目标、风险承受、金融知识、收入、财务状况、受养人数及个人家庭义务；资料须记入有日期文件，副本最迟在保单交付日给投保人。换单时还须完成并讲解替换通知，优先保留原单、除非能证明替换符合客户最佳利益。Illustration按CLHIA G6指引须清楚标明哪些数值/特征有保证、哪些没有，并说明非保证值在什么情况下会变、对保单有何影响。",
+     "licence": "这是执业义务而非销售技巧：需求分析缺失、文件无日期或替换理由无法以真实可核实事实支撑，都可能构成违规并受Chambre纪律审查。",
+     "business": "把需求分析做成可展示的诊断：现有保障、缺口、预算、可负担保费与替换利弊一次讲清，illustration只作情景演示、不作收益承诺。",
+     "action": "每单留存有日期的需求分析、客户副本交付证明、替换通知（如适用）及illustration版本；推介分红/万能险时当面圈出保证与非保证栏。"
+    },
+    "en": {
+     "title": "Quebec life sales: needs analysis first; illustrations must separate guaranteed from non-guaranteed",
+     "change": "Before completing a proposal or offering an insurance-of-persons product with an investment component (including an IVIC), a Quebec representative must analyze needs with the purchaser: existing policies and features, insurers, investment objectives, risk tolerance, financial knowledge, income, financial situation, dependants and family obligations. The information must be recorded in a dated document, with a copy to the purchaser no later than policy delivery. On replacement, the replacement notice must be completed and explained; keeping the existing contract is preferred unless replacement is demonstrably in the client's best interest. Under CLHIA Guideline G6, illustrations must clearly disclose which values/features are guaranteed or not, and how non-guaranteed values may vary and affect the policy.",
+     "licence": "This is a practice obligation, not a sales technique: a missing analysis, an undated document, or replacement reasons not based on true, verifiable facts can be a breach subject to Chambre discipline.",
+     "business": "Present the analysis as a diagnosis: existing coverage, gap, budget, affordable premium and replacement pros/cons in one pass; use illustrations as scenarios, never as return promises.",
+     "action": "File the dated needs analysis, proof the client copy was given, the replacement notice if any, and the illustration version; walk through guaranteed vs non-guaranteed columns in person for participating/universal life."
+    },
+    "fr": {
+     "title": "Vente d'assurance vie au Québec : analyse des besoins d'abord; illustrations garanties vs non garanties",
+     "change": "Avant de remplir une proposition ou d'offrir un produit d'assurance de personnes avec volet d'investissement (y compris un contrat individuel à capital variable), le représentant québécois doit analyser les besoins avec le preneur : polices en vigueur et caractéristiques, assureurs, objectifs de placement, tolérance au risque, connaissances financières, revenus, situation financière, personnes à charge et obligations familiales. Les renseignements sont consignés dans un document daté, dont copie est remise au preneur au plus tard à la livraison de la police. En cas de remplacement, le préavis doit être rempli et expliqué; le maintien du contrat actuel est prioritaire sauf si le remplacement est manifestement dans l'intérêt du client. Selon la ligne directrice G6 de l'ACCAP, les illustrations doivent indiquer clairement ce qui est garanti ou non, et comment les valeurs non garanties peuvent varier et affecter la police.",
+     "licence": "C'est une obligation d'exercice, pas une technique de vente : analyse manquante, document non daté ou motifs de remplacement non fondés sur des faits vérifiables peuvent constituer un manquement disciplinaire devant la Chambre.",
+     "business": "Présenter l'analyse comme un diagnostic : couverture actuelle, écart, budget, prime abordable et avantages/inconvénients du remplacement; l'illustration reste un scénario, jamais une promesse de rendement.",
+     "action": "Conserver l'analyse datée, la preuve de remise au client, le préavis le cas échéant et la version de l'illustration; passer en revue les colonnes garanties et non garanties pour la participation et l'universelle."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-07-04",
+     "status": "in_force",
+     "source": {
+      "name": "AMF — Recognition of the Chambre de l'assurance",
+      "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/recognition-of-the-chambre-de-lassurance-amf-announces-effective-date-for-recognition-order-and-amendments-for-ciro"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "Chambre de l'assurance认可令2026-07-04生效，人身保险代表纪律与执业监督归新Chambre"
+      },
+      "en": {
+       "policy": "Chambre de l'assurance recognition effective 2026-07-04; discipline and practice oversight of insurance-of-persons representatives sit with the new Chambre"
+      },
+      "fr": {
+       "policy": "Reconnaissance de la Chambre de l'assurance effective le 2026-07-04; discipline et surveillance des représentants en assurance de personnes sous la nouvelle Chambre"
+      }
+     }
+    },
+    {
+     "date": "2025-03-01",
+     "status": "announced",
+     "source": {
+      "name": "Chambre de la sécurité financière — Notice of replacement tool (March 2025)",
+      "url": "https://www.chambresf.com/files/2025-03/outil-preavis-en-vf.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年3月CSF替换通知工具：有疑问时按替换程序办并使用通知表"
+      },
+      "en": {
+       "policy": "March 2025 CSF replacement-notice tool: when in doubt, follow the replacement procedure and use the notice"
+      },
+      "fr": {
+       "policy": "Outil CSF de mars 2025 sur le préavis de remplacement : en cas de doute, suivre la procédure et utiliser le préavis"
+      }
+     }
+    },
+    {
+     "date": "2024-06-27",
+     "status": "announced",
+     "source": {
+      "name": "CCIR — Fair Treatment of Customers report",
+      "url": "https://www.ccir-ccrra.org/Documents/View/3906"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CCIR 2024-06-27公平待客报告：重申保险公司与中介须以客户利益为中心并留痕"
+      },
+      "en": {
+       "policy": "CCIR fair-treatment report 2024-06-27: insurers and intermediaries must centre client interests and document outcomes"
+      },
+      "fr": {
+       "policy": "Rapport CCIR du 2024-06-27 sur le traitement équitable : intérêts du client au centre et résultats documentés"
+      }
+     }
+    },
+    {
+     "date": "2022-08-16",
+     "status": "in_force",
+     "source": {
+      "name": "AMF — Notice of Replacement of Insurance of Persons Contract",
+      "url": "https://lautorite.qc.ca/fileadmin/lautorite/formulaires/professionnels/assureurs/preavis-remplacement-contrat-assurance-personnes_an.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "AMF替换通知表2022-08-16更新：先读需求分析，再比新旧单利弊"
+      },
+      "en": {
+       "policy": "AMF replacement notice updated 2022-08-16: read the needs analysis first, then compare old vs new contract"
+      },
+      "fr": {
+       "policy": "Préavis de remplacement AMF mis à jour le 2022-08-16 : lire d'abord l'analyse des besoins, puis comparer les contrats"
+      }
+     }
+    },
+    {
+     "date": "2021-01-11",
+     "status": "announced",
+     "source": {
+      "name": "Chambre de la sécurité financière — The FNA: your advisor's diagnostic tool",
+      "url": "https://www.chambresf.com/en/news/article/fna-your-advisors-diagnostic-tool"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CSF 2021-01-11说明FNA是顾问诊断工具，资料书面记录并定期更新"
+      },
+      "en": {
+       "policy": "CSF 2021-01-11: the FNA is the advisor's diagnostic tool; information is recorded in writing and updated regularly"
+      },
+      "fr": {
+       "policy": "CSF 2021-01-11 : l'ABF est l'outil diagnostique du conseiller; renseignements consignés par écrit et mis à jour"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "participating-universal-life-disclosure",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "effective": null,
+   "published": "2026-12-20",
+   "status": "in_force",
+   "source": {
+    "name": "CLHIA Guideline G6 — Illustrations",
+    "url": "https://www.clhia.ca/en-CA/Industry/clhia-guidelines/g06-illustrations"
+   },
+   "i18n": {
+    "zh": {
+     "title": "分红险/万能寿险披露：红利与累积基金都不保证",
+     "change": "分红终身寿险基本保额通常有保证，但保单红利不保证，保险公司可减少甚至不派红利；红利不同于公司股东股息，持有人不分享公司全部利润。万能寿险的保费（存入累积基金的金额）不等于保险成本，保险公司从基金扣除保险成本与费用，另有3.3%税款从存入金额扣除（保险公司可承担全部或部分）；基金不足时须补缴，否则保单可能失效。Illustration须按CLHIA G6分清保证/非保证并说明非保证值如何变动；OSFI E-16要求分红账户管理与向持有人披露更透明一致。",
+     "licence": "代表须完整客观解释产品类型、优缺点，不得给不准确或不完整信息；把红利演示或基金累积说成保证收益属于误导陈述风险。",
+     "business": "销售时用两栏讲法：左边保证项（基本保额、保证现金价值如有），右边非保证项（红利、累积基金、未来保险成本），并做低情景压力测试。",
+     "action": "每份illustration标注演示假设与非保证声明，留存客户确认；每年年结时复核红利派发与万能险基金是否足以覆盖上升的保险成本。"
+    },
+    "en": {
+     "title": "Participating / universal life disclosure: dividends and the accumulating fund are not guaranteed",
+     "change": "In participating whole life the basic amount is generally guaranteed, but policy dividends are not guaranteed and the insurer may reduce or not pay them; they are not shareholder dividends and holders do not share in total company profits. In universal life, premium (amount deposited) is not the cost of insurance: the insurer deducts insurance costs and fees from the accumulating fund, and a 3.3% tax is deducted from amounts paid in (the insurer may assume some or all); if the fund is insufficient, more must be paid or the policy can lapse. Illustrations must follow CLHIA G6 (guaranteed vs non-guaranteed, and how non-guaranteed values may vary); OSFI Guideline E-16 expects more transparent, consistent participating-account management and policyholder disclosure.",
+     "licence": "Representatives must explain product type, advantages and disadvantages fully and objectively; presenting dividend illustrations or fund accumulation as guaranteed returns is a misrepresentation risk.",
+     "business": "Use a two-column pitch: guaranteed items on the left (basic amount, guaranteed cash value if any), non-guaranteed on the right (dividends, fund, future insurance costs), plus a downside scenario.",
+     "action": "Mark illustration assumptions and non-guarantee wording, keep client acknowledgement, and review annually whether dividends paid and the UL fund still cover rising insurance costs."
+    },
+    "fr": {
+     "title": "Divulgation participation / universelle : dividendes et fonds d'accumulation non garantis",
+     "change": "En assurance vie entière avec participation, le montant de base est généralement garanti, mais les dividendes ne le sont pas et l'assureur peut les réduire ou ne pas les verser; ce ne sont pas des dividendes d'actionnaires et le titulaire ne partage pas l'ensemble des profits. En assurance universelle, la prime (montant déposé) n'est pas le coût d'assurance : l'assureur déduit coûts et frais du fonds d'accumulation, et une taxe de 3,3 % est prélevée sur les montants versés (l'assureur peut l'assumer en tout ou partie); si le fonds est insuffisant, il faut payer davantage sinon la police peut tomber en déchéance. Les illustrations suivent la ligne directrice G6 de l'ACCAP (garanti vs non garanti et variation possible); la ligne directrice E-16 du BSIF vise une gestion et une divulgation plus transparentes et uniformes des comptes avec participation.",
+     "licence": "Le représentant doit expliquer complètement et objectivement le type de produit, ses avantages et inconvénients; présenter les dividendes illustrés ou l'accumulation comme garantis expose à une fausse représentation.",
+     "business": "Présenter en deux colonnes : éléments garantis à gauche (montant de base, valeur de rachat garantie s'il y a lieu), non garantis à droite (dividendes, fonds, coûts futurs), avec un scénario défavorable.",
+     "action": "Indiquer les hypothèses et la mention de non-garantie sur chaque illustration, conserver la confirmation du client et revoir chaque année dividendes versés et suffisance du fonds universel face aux coûts croissants."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-12-20",
+     "status": "in_force",
+     "source": {
+      "name": "AMF — Participating and non-participating whole life insurance",
+      "url": "https://lautorite.qc.ca/en/general-public/insurance/life-insurance/main-types-of-life-insurance/participating-and-non-participating-whole-life-insurance"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "现行AMF说明（2026-12-20核验）：分红不保证，保险公司可减少或不派"
+      },
+      "en": {
+       "policy": "Current AMF guidance (verified 2026-12-20): participating dividends are not guaranteed; the insurer may reduce or not pay them"
+      },
+      "fr": {
+       "policy": "Guide AMF actuel (vérifié le 2026-12-20) : dividendes de participation non garantis; l'assureur peut les réduire ou ne pas les verser"
+      }
+     }
+    },
+    {
+     "date": "2025-05-22",
+     "status": "in_force",
+     "source": {
+      "name": "OSFI — LICAT 2025 Chapter 9: Participating and Adjustable Products",
+      "url": "http://www.osfi-bsif.gc.ca/en/guidance/guidance-library/life-insurance-capital-adequacy-test-2025-chapter-9-participating-adjustable-products"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "OSFI LICAT 2025第9章：分红政策须公开说明红利不保证并随实际经验调整，红利表至少每年复核"
+      },
+      "en": {
+       "policy": "OSFI LICAT 2025 Ch. 9: dividend policy must publicly state dividends are not guaranteed and adjust to experience; scale reviewed at least annually"
+      },
+      "fr": {
+       "policy": "BSIF LICAT 2025 ch. 9 : la politique de dividendes doit indiquer publiquement qu'ils ne sont pas garantis et s'ajustent à l'expérience; barème revu au moins chaque année"
+      }
+     }
+    },
+    {
+     "date": "2024-06-27",
+     "status": "announced",
+     "source": {
+      "name": "CCIR — Fair Treatment of Customers report",
+      "url": "https://www.ccir-ccrra.org/Documents/View/3906"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CCIR 2024公平待客报告：披露与透明度是治理与文化审查重点"
+      },
+      "en": {
+       "policy": "CCIR 2024 fair-treatment report: disclosure and transparency are governance and culture review priorities"
+      },
+      "fr": {
+       "policy": "Rapport CCIR 2024 : divulgation et transparence au coeur des examens de gouvernance et de culture"
+      }
+     }
+    },
+    {
+     "date": "2023-01-18",
+     "status": "in_force",
+     "source": {
+      "name": "OSFI Guideline E-16 — Participating account management and disclosure (2023)",
+      "url": "https://www.osfi-bsif.gc.ca/en/print/pdf/node/605"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "OSFI E-16更新版2023-01-18生效，实施截止2023-12-31：分红披露更透明一致"
+      },
+      "en": {
+       "policy": "Updated OSFI E-16 effective 2023-01-18, implementation by 2023-12-31: more transparent, consistent participating disclosure"
+      },
+      "fr": {
+       "policy": "E-16 du BSIF mise à jour effective le 2023-01-18, mise en oeuvre au 2023-12-31 : divulgation plus transparente et uniforme"
+      }
+     }
+    },
+    {
+     "date": "2022-11-01",
+     "status": "in_force",
+     "source": {
+      "name": "AMF — Sound Commercial Practices Guideline (November 2022)",
+      "url": "https://lautorite.qc.ca/fileadmin/lautorite/reglementation/lignes-directrices-assurance/ligne-directrice-saines-pratiques-commerciales_an.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "AMF 2022年11月健全商业惯例指引：售前售时售后信息须准确清楚充分"
+      },
+      "en": {
+       "policy": "AMF Sound Commercial Practices Guideline, November 2022: information before, at and after sale must be accurate, clear and sufficient"
+      },
+      "fr": {
+       "policy": "Ligne directrice AMF de novembre 2022 sur les saines pratiques commerciales : information exacte, claire et suffisante avant, pendant et après la vente"
+      }
+     }
+    },
+    {
+     "date": "2021-04-01",
+     "status": "in_force",
+     "source": {
+      "name": "AMF — Governance Guideline (April 2021)",
+      "url": "https://lautorite.qc.ca/fileadmin/lautorite/reglementation/lignes-directrices-toutes-institutions/ligne-directrice-gouvernance_an.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "AMF 2021年4月治理指引：披露与透明度列为治理框架要素"
+      },
+      "en": {
+       "policy": "AMF Governance Guideline, April 2021: disclosure and transparency are governance-framework elements"
+      },
+      "fr": {
+       "policy": "Ligne directrice AMF d'avril 2021 sur la gouvernance : divulgation et transparence dans le cadre de gouvernance"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ciro-mutual-fund-ce-quebec-2027",
+   "category": "fund-regulation",
+   "accounts": [],
+   "effective": "2026-07-04",
+   "deadline": "2027-11-30",
+   "published": "2026-12-20",
+   "status": "in_force",
+   "source": {
+    "name": "CIRO — Continuing Education for Mutual Fund Dealer Representatives in Québec",
+    "url": "https://www.ciro.ca/firms/quebec-mutual-fund-dealers/continuing-education-mutual-fund-dealer-representatives-quebec"
+   },
+   "i18n": {
+    "zh": {
+     "title": "基金继续教育CIRO CE：魁省2027-11-30前要求与申报不变",
+     "change": "2026-07-04起CIRO负责魁省共同基金代表（MFDR）的CE，但本周期至2027-11-30要求、周期与申报方式不变：共30 PDU（通识10+合规道德10+基金专项10），每两个周期合规类须含3 PDU Chambre必修课（现为Déonto Plus），1 PDU=1小时，继续用Chambre平台申报并保留证书。魁省外MFD代表为30学分（业务操守8、其中道德1–2；专业发展20；CIRO指定合规2）。同时在魁省及其他省注册者须同时满足两套要求、双平台申报，并完成Déonto Plus与CIRO合规网课。",
+     "licence": "未达标周期末会收到不合规通知，已完成未申报的PDU须在通知后20天内补报；CE不合规可影响注册维护。",
+     "business": "双牌照顾问把保险PDU与基金PDU共用合规/通识部分排课，一次学习多处计分，但专项与必修课分开盯。",
+     "action": "现在核对Chambre平台PDU余额与Déonto Plus状态，缺口排进2027年上半年；跨省注册者同时查CERTS。"
+    },
+    "en": {
+     "title": "Mutual fund CE under CIRO: Quebec requirements and reporting unchanged to 2027-11-30",
+     "change": "From 2026-07-04 CIRO is responsible for Quebec mutual fund dealer representatives' CE, but requirements, cycle and reporting are unchanged through 2027-11-30: 30 PDU total (10 general + 10 compliance/ethics + 10 mutual-fund-specific), with 3 PDU of Chambre-developed compliance training every two periods (currently Déonto Plus), 1 PDU = 1 hour, reported on the Chambre platform with certificates retained. MFD representatives outside Quebec take 30 credits (8 business conduct incl. 1–2 ethics, 20 professional development, 2 CIRO-designated compliance). Those registered in Quebec and another province must meet both regimes, report on both platforms, and complete both Déonto Plus and CIRO compliance webcasts.",
+     "licence": "At cycle-end a non-compliance notice issues; PDUs completed but unreported must be submitted within 20 days of the notice. CE non-compliance can affect registration maintenance.",
+     "business": "Dual-licensed advisors can share compliance/general credits between insurance and fund CE, but must track specialty and mandatory courses separately.",
+     "action": "Check your Chambre-platform PDU balance and Déonto Plus status now and schedule any gap in early 2027; multi-province registrants also check CERTS."
+    },
+    "fr": {
+     "title": "Formation continue fonds communs sous l'OCRI : exigences et déclaration inchangées au Québec jusqu'au 2027-11-30",
+     "change": "Depuis le 2026-07-04, l'OCRI est responsable de la formation continue des représentants en épargne collective du Québec, mais exigences, cycle et déclaration demeurent inchangés jusqu'au 2027-11-30 : 30 UFC au total (10 générales + 10 conformité/déontologie + 10 spécialisées en fonds communs), dont 3 UFC de formation de la Chambre en conformité aux deux périodes (actuellement Déonto Plus), 1 UFC = 1 heure, déclaration sur la plateforme de la Chambre et certificats conservés. Hors Québec, les représentants en épargne collective font 30 crédits (8 conduite des affaires dont 1–2 en éthique, 20 perfectionnement professionnel, 2 conformité désignés par l'OCRI). Les inscrits au Québec et dans une autre province doivent satisfaire les deux régimes, déclarer sur les deux plateformes et suivre Déonto Plus et les webinaires de conformité de l'OCRI.",
+     "licence": "En fin de cycle, un avis de non-conformité est émis; les UFC complétées mais non déclarées doivent l'être dans les 20 jours. La non-conformité peut affecter le maintien de l'inscription.",
+     "business": "Les conseillers à double permis partagent les crédits conformité/généraux entre assurance et fonds, mais suivent séparément spécialités et cours obligatoires.",
+     "action": "Vérifier dès maintenant le solde d'UFC et Déonto Plus sur la plateforme de la Chambre et planifier le manque au début de 2027; les multi-provinces vérifient aussi CERTS."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-07-04",
+     "status": "in_force",
+     "source": {
+      "name": "CIRO — Mutual Fund Dealer (MFD) Continuing Education Program",
+      "url": "https://www.ciro.ca/registered-individuals/continuing-education/mutual-fund-dealer-mfd-continuing-education-ce-program"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026-07-04起CIRO接管魁省MFDR的CE责任，魁省外MFD为8+20+2学分"
+      },
+      "en": {
+       "policy": "From 2026-07-04 CIRO assumes Quebec MFDR CE responsibility; MFD CE outside Quebec is 8+20+2 credits"
+      },
+      "fr": {
+       "policy": "Depuis le 2026-07-04, l'OCRI assume la formation continue des représentants québécois; hors Québec, 8+20+2 crédits"
+      }
+     }
+    },
+    {
+     "date": "2025-03-13",
+     "status": "announced",
+     "source": {
+      "name": "Chambre de l'assurance (CSF) — Déonto Plus launch",
+      "url": "https://www.chambresf.com/en/news/press-releases/csf-presents-its-new-mandatory-compliance-training-course"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "新必修课Déonto Plus（3 PDU），上一周期未完成者须2027-11-30前完成"
+      },
+      "en": {
+       "policy": "New Déonto Plus mandatory course (3 PDU); those who missed it last cycle must complete it by 2027-11-30"
+      },
+      "fr": {
+       "policy": "Nouveau cours obligatoire Déonto Plus (3 UFC); à compléter avant le 2027-11-30 si manqué au cycle précédent"
+      }
+     }
+    },
+    {
+     "date": "2024-12-19",
+     "status": "proposed",
+     "source": {
+      "name": "CIRO — Amendments to harmonize CE Programs, Phase 1",
+      "url": "https://www.ciro.ca/newsroom/publications/amendments-harmonize-ciro-continuing-education-programs-phase-1"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CIRO 2024-12-19公布CE统一第一阶段提案，后决定与第二阶段同日实施"
+      },
+      "en": {
+       "policy": "CIRO published Phase 1 CE harmonization proposals 2024-12-19, later deciding on a single implementation date with Phase 2"
+      },
+      "fr": {
+       "policy": "L'OCRI publie la phase 1 d'harmonisation le 2024-12-19, puis vise une date unique avec la phase 2"
+      }
+     }
+    },
+    {
+     "date": "2023-11-30",
+     "status": "in_force",
+     "source": {
+      "name": "CIRO — Participants subject to MFD and CSF CE Programs",
+      "url": "https://www.ciro.ca/newsroom/publications/participants-subject-ciros-mutual-fund-dealer-mfd-and-csfs-continuing-education-ce-programs"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "首个MFD CE周期2023-11-30结束，CIRO与CSF交换完成数据减重复申报"
+      },
+      "en": {
+       "policy": "First MFD CE cycle ended 2023-11-30; CIRO and CSF exchange completion data to reduce duplicate reporting"
+      },
+      "fr": {
+       "policy": "Premier cycle de formation MFD terminé le 2023-11-30; échange de données OCRI-CSF pour réduire les doubles déclarations"
+      }
+     }
+    },
+    {
+     "date": "2021-12-01",
+     "status": "in_force",
+     "source": {
+      "name": "CIRO — MFD CE Requirements FAQs",
+      "url": "https://www.ciro.ca/registered-individuals/continuing-education/mutual-fund-dealer-mfd-continuing-education-ce-program/mutual-fund-dealer-mfd-continuing-education-ce-requirements-frequently-asked-questions-faqs"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "MFD CE要求2021-12-01生效：每2年周期30学分，与CSF周期对齐"
+      },
+      "en": {
+       "policy": "MFD CE requirements effective 2021-12-01: 30 credits per two-year cycle, aligned with the CSF cycle"
+      },
+      "fr": {
+       "policy": "Exigences de formation MFD en vigueur le 2021-12-01 : 30 crédits par cycle de deux ans, aligné sur le cycle CSF"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "quebec-certificate-renewal-chambre-contribution-2027",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "effective": "2027-01-01",
+   "deadline": "2027-02-22",
+   "published": "2026-11-19",
+   "status": "announced",
+   "source": {
+    "name": "AMF — Annual contribution",
+    "url": "https://lautorite.qc.ca/en/professionals/representatives/obligations/annual-contribution"
+   },
+   "i18n": {
+    "zh": {
+     "title": "保险执照续期/AMF注册维护：2027统一Chambre会费随续期缴纳",
+     "change": "代表证书须每年续期以保持执业权，AMF在到期前60天发通知，续期表与付款须在到期前15天送达AMF以免延误；到期日按姓氏首字母定（如A/B为1月31日、V–Z为11月30日）。2027年每领域/类别续期费$120，Chambre de l'assurance年费$480.60（含税）。2027-01-01新统一会费规则生效，人身保险/团体保险/理财规划代表的会费改为随证书续期缴纳（不再固定1月）；2027年另有过渡会费按2027-01-01至证书到期日比例计算，AMF于2027-01-23发账单、收到后30天内付清。",
+     "licence": "未缴Chambre会费、PDU不达标或无挂靠机构且到期前未解决，证书将不获续期；独立代表还须维护注册并在停续时撤销注册。",
+     "business": "把续期日、过渡会费账单与PDU余额放进同一个年度合规日历，避免执业中断影响客户服务与佣金。",
+     "action": "确认自己的姓氏到期日与2027过渡金额，2027-01-23后查E-Services账单并在30天内付款；续期提前15天提交。"
+    },
+    "en": {
+     "title": "Insurance licence renewal / AMF registration maintenance: unified Chambre contribution payable at renewal in 2027",
+     "change": "Certificates must be renewed annually to keep the right to practise; AMF sends notice 60 days before expiry and the renewal form with payment should reach AMF 15 days before expiry to avoid delays. Expiry depends on surname initial (e.g. A/B January 31, V–Z November 30). For 2027 the renewal fee is $120 per sector/sector class and the Chambre de l'assurance annual contribution is $480.60 including taxes. The new unified contribution rule takes effect 2027-01-01: for insurance-of-persons, group insurance and financial planning representatives the contribution is now payable at certificate renewal instead of on a fixed January date; a 2027 transitional contribution is prorated from 2027-01-01 to certificate expiry, invoiced 2027-01-23 and payable within 30 days of receipt.",
+     "licence": "Unpaid Chambre contribution, PDU shortfall or no firm attachment unresolved by expiry means the certificate will not be renewed; independent representatives must also maintain registration and withdraw it if not renewing.",
+     "business": "Put renewal date, transitional invoice and PDU balance in one annual compliance calendar to avoid a practice interruption affecting clients and commissions.",
+     "action": "Confirm your surname expiry date and 2027 transitional amount, check E-Services after 2027-01-23 and pay within 30 days; submit renewal 15 days early."
+    },
+    "fr": {
+     "title": "Renouvellement du permis d'assurance / maintien d'inscription AMF : cotisation unifiée de la Chambre payable au renouvellement en 2027",
+     "change": "Le certificat doit être renouvelé chaque année pour conserver le droit d'exercice; l'AMF avise 60 jours avant l'échéance et le formulaire avec paiement devrait lui parvenir 15 jours avant pour éviter les retards. L'échéance dépend de l'initiale du nom (p. ex. A/B le 31 janvier, V–Z le 30 novembre). Pour 2027, les droits de renouvellement sont de 120 $ par discipline ou catégorie et la cotisation annuelle à la Chambre de l'assurance de 480,60 $ taxes incluses. La nouvelle règle de cotisation unifiée entre en vigueur le 2027-01-01 : pour l'assurance de personnes, l'assurance collective et la planification financière, la cotisation se paie désormais au renouvellement plutôt qu'à date fixe en janvier; une cotisation transitoire 2027 est calculée au prorata du 2027-01-01 à l'échéance du certificat, facturée le 2027-01-23 et payable dans les 30 jours.",
+     "licence": "Cotisation impayée, UFC insuffisantes ou absence de rattachement non résolus à l'échéance : le certificat ne sera pas renouvelé; le représentant autonome doit aussi maintenir son inscription et la retirer s'il ne renouvelle pas.",
+     "business": "Regrouper date de renouvellement, facture transitoire et solde d'UFC dans un calendrier annuel de conformité pour éviter toute interruption d'exercice.",
+     "action": "Confirmer votre échéance selon le nom et le montant transitoire 2027, vérifier les services en ligne après le 2027-01-23 et payer dans les 30 jours; renouveler 15 jours à l'avance."
+    }
+   },
+   "history": [
+    {
+     "date": "2027-01-01",
+     "status": "announced",
+     "source": {
+      "name": "Chambre de l'assurance — Rule on the Contribution (2027)",
+      "url": "https://www.chambreassurance.ca/sites/default/files/2026-11/Regle_cotisation_2027_ANG_FINAL_V2.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2027会费规则2027-01-01生效，取代2026-01-01生效的旧规则"
+      },
+      "en": {
+       "policy": "2027 contribution rule effective 2027-01-01, replacing the rule in force since 2026-01-01"
+      },
+      "fr": {
+       "policy": "Règle de cotisation 2027 en vigueur le 2027-01-01, remplaçant celle du 2026-01-01"
+      }
+     }
+    },
+    {
+     "date": "2026-12-04",
+     "status": "announced",
+     "source": {
+      "name": "AMF — Renewal of Certificate form, independent representative (January 2027)",
+      "url": "https://lautorite.qc.ca/fileadmin/lautorite/indexation/final/dci_renouvellement-certificat-representant-autonome-an.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "AMF 2027续期表：每领域$120，Chambre年费$418加税共$480.60"
+      },
+      "en": {
+       "policy": "AMF 2027 renewal form: $120 per sector; Chambre contribution $418 plus taxes, $480.60 total"
+      },
+      "fr": {
+       "policy": "Formulaire AMF 2027 : 120 $ par discipline; cotisation Chambre 418 $ plus taxes, total 480,60 $"
+      }
+     }
+    },
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "AMF — Fees and costs payable to the AMF",
+      "url": "https://lautorite.qc.ca/en/professionals/regulations-and-obligations/distribution-of-financial-products-and-services/fees-and-costs-payable-to-the-amf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年每领域续期费$116（按CPI上调2.4%），CSF年费$402加税共$462.20"
+      },
+      "en": {
+       "policy": "2026 renewal fee $116 per sector (2.4% CPI adjustment); CSF contribution $402 plus taxes, $462.20"
+      },
+      "fr": {
+       "policy": "2026 : droits de renouvellement 116 $ par discipline (indexation 2,4 %); cotisation CSF 402 $ plus taxes, 462,20 $"
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "LégisQuébec — Regulation respecting fees and contributions payable (2024)",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/document/rc/D-9.2,%20r.%209/20240101?langCont=en"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年每领域证书续期费$111"
+      },
+      "en": {
+       "policy": "2024 certificate renewal fee $111 per sector or sector class"
+      },
+      "fr": {
+       "policy": "2024 : droits annuels de renouvellement de 111 $ par discipline ou catégorie"
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "LégisQuébec — Règlement sur les droits, cotisations et frais exigibles (2023)",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/document/rc/D-9.2,%20r.%209%20/20230101"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年每领域证书续期费$107"
+      },
+      "en": {
+       "policy": "2023 certificate renewal fee $107 per sector or sector class"
+      },
+      "fr": {
+       "policy": "2023 : droits annuels de renouvellement de 107 $ par discipline ou catégorie"
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "LégisQuébec — Règlement sur les droits, cotisations et frais exigibles (2022)",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/document/rc/D-9.2,%20r.%209%20/20220101"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年每领域证书续期费$100"
+      },
+      "en": {
+       "policy": "2022 certificate renewal fee $100 per sector or sector class"
+      },
+      "fr": {
+       "policy": "2022 : droits annuels de renouvellement de 100 $ par discipline ou catégorie"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "quebec-complaint-processing-60-days",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "effective": "2025-07-01",
+   "published": "2025-06-30",
+   "status": "in_force",
+   "source": {
+    "name": "AMF — Coming into force of the Regulation respecting complaint processing and dispute resolution in the financial sector",
+    "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/coming-into-force-of-the-regulation-respecting-complaint-processing-and-dispute-resolution-in-the-financial-sector"
+   },
+   "i18n": {
+    "zh": {
+     "title": "客户投诉处理AMF/CIRO新规：魁省60天最终答复",
+     "change": "《金融业投诉处理与争议解决条例》2024-02-15公布、2025-07-01生效，统一魁省投诉处理：投诉指客户对产品/服务表达不满且明示或暗示期望采取行动；登记后10天内发确认收悉，最终答复最迟收到后第60天，特殊或不可控情况最多延至90天；20天内可满意解决的可用简化程序；接受的解决提议须30天内落实。企业每年3月1日至5月1日向AMF提交上一年度投诉报告。CIRO经销商成员获临时豁免部分AMF要求，条件是遵守CIRO投诉规则，至CIRO规则整合生效或2029-12-31孰早为止；魁省居民向OBSI投诉前机构答复期为60天（特殊情况90天）。",
+     "licence": "顾问收到投诉须立即转交所属机构投诉流程并留痕，不得私下拖延或以内部上诉阻挡客户去AMF/OBSI；违规可面临行政处罚。",
+     "business": "把投诉当留客机会：10天确认、60天答复的时限写进客户服务SOP，常见不满（费用、转移延迟）提前用书面说明预防。",
+     "action": "检查所属机构投诉政策摘要与登记流程，确认自己知道转交路径与时限；所有客户不满沟通当天记录并上报。"
+    },
+    "en": {
+     "title": "Client complaint handling AMF/CIRO rules: 60-day final response in Quebec",
+     "change": "The Regulation respecting complaint processing and dispute resolution in the financial sector, published 2024-02-15 and in force 2025-07-01, harmonizes Quebec complaint handling: a complaint is a client's reproach or dissatisfaction about a product/service with an explicit or implicit expectation of action; acknowledgement within 10 days of registration, final response by day 60 after receipt (up to 90 in exceptional or beyond-control circumstances), a streamlined process if resolved to satisfaction within 20 days, and accepted offers implemented within 30 days. Businesses file an annual complaints report with AMF between March 1 and May 1 for the prior year. CIRO dealer members have a temporary exemption from certain AMF requirements conditional on complying with CIRO complaint rules, until CIRO rule-consolidation changes take effect or 2029-12-31, whichever is earlier; for Quebec residents the firm response period before OBSI is 60 days (90 in exceptional circumstances).",
+     "licence": "Advisors must escalate complaints to their firm's process immediately and document them; do not delay privately or use internal appeals to block AMF/OBSI access. Non-compliance can draw administrative penalties.",
+     "business": "Treat complaints as retention: build the 10-day acknowledgement and 60-day response into service SOPs and pre-empt common grievances (fees, transfer delays) with written explanations.",
+     "action": "Check your firm's complaint policy summary and register process and confirm your escalation path and timelines; log and report every client dissatisfaction the same day."
+    },
+    "fr": {
+     "title": "Traitement des plaintes AMF/OCRI : réponse finale en 60 jours au Québec",
+     "change": "Le Règlement sur le traitement des plaintes et le règlement des différends dans le secteur financier, publié le 2024-02-15 et en vigueur le 2025-07-01, harmonise le traitement au Québec : une plainte est un reproche ou une insatisfaction d'un client au sujet d'un produit/service avec attente explicite ou implicite d'action; accusé de réception dans les 10 jours de l'inscription au registre, réponse finale au plus tard le 60e jour suivant la réception (jusqu'à 90 jours en circonstances exceptionnelles ou hors contrôle), processus simplifié si réglée à satisfaction en 20 jours, offres acceptées mises en oeuvre en 30 jours. Rapport annuel des plaintes à l'AMF entre le 1er mars et le 1er mai pour l'année précédente. Les courtiers membres de l'OCRI bénéficient d'une exemption temporaire de certaines exigences AMF à condition de respecter les règles OCRI, jusqu'à l'entrée en vigueur des changements de consolidation ou le 2029-12-31, selon la première éventualité; pour les résidents du Québec, le délai de réponse avant l'OSBI est de 60 jours (90 en circonstances exceptionnelles).",
+     "licence": "Le conseiller transmet immédiatement toute plainte au processus de son cabinet et la documente; ne pas retarder en privé ni bloquer l'accès à l'AMF/OSBI par un appel interne. Des sanctions administratives sont possibles.",
+     "business": "Faire des plaintes un levier de rétention : intégrer accusé en 10 jours et réponse en 60 jours aux procédures et prévenir les griefs fréquents (frais, délais de transfert) par des explications écrites.",
+     "action": "Vérifier le sommaire de politique de plaintes et le registre de votre cabinet, confirmer voie d'escalade et délais; consigner et signaler toute insatisfaction le jour même."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-10-01",
+     "status": "proposed",
+     "source": {
+      "name": "CIRO — Proposed Guidance: Retail Client Complaint Handling (GN-3700-27-002)",
+      "url": "https://www.ciro.ca/sites/default/files/2026-10/Appendix-7-Proposed-Guidance-Retail-Complaint-Handling-EN.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CIRO 2026年10月提案指引：零售投诉60天答复，复杂或不可控延至90天"
+      },
+      "en": {
+       "policy": "CIRO proposed guidance, October 2026: retail complaints answered in 60 days, 90 if complex or beyond control"
+      },
+      "fr": {
+       "policy": "Projet de guide OCRI, octobre 2026 : réponse en 60 jours, 90 si complexe ou hors contrôle"
+      }
+     }
+    },
+    {
+     "date": "2025-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "LégisQuébec — Regulation respecting complaint processing and dispute resolution in the financial sector",
+      "url": "https://www.legisquebec.gouv.qc.ca/fr/document/rc/A-8.2,%20r.%202?langCont=en"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "条例2025-07-01生效：最终答复最迟第60天，特殊情况最多90天"
+      },
+      "en": {
+       "policy": "Regulation in force 2025-07-01: final response by day 60, maximum 90 in exceptional circumstances"
+      },
+      "fr": {
+       "policy": "Règlement en vigueur le 2025-07-01 : réponse finale au plus tard le 60e jour, maximum 90 en circonstances exceptionnelles"
+      }
+     }
+    },
+    {
+     "date": "2025-06-30",
+     "status": "announced",
+     "source": {
+      "name": "AMF — FAQ on temporary exemption for CIRO dealer members",
+      "url": "https://lautorite.qc.ca/fileadmin/lautorite/professionnels/obligations/OCRI_CIRO-FAQ-RTPRD_en.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "AMF 2025-06-30 FAQ：CIRO成员临时豁免条件与适用要求说明"
+      },
+      "en": {
+       "policy": "AMF FAQ 2025-06-30: conditions and applicable requirements for the CIRO dealer-member temporary exemption"
+      },
+      "fr": {
+       "policy": "FAQ AMF du 2025-06-30 : conditions et exigences de l'exemption temporaire des courtiers OCRI"
+      }
+     }
+    },
+    {
+     "date": "2025-01-27",
+     "status": "announced",
+     "source": {
+      "name": "CIRO — Quebec complaint regulation: dealer member exemptions",
+      "url": "https://www.ciro.ca/newsroom/publications/quebec-regulation-respecting-complaint-processing-and-dispute-resolution-financial-sector-ciro"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "AMF概括令2025-PDG-0010：CIRO成员部分豁免，仍须60/90天答复"
+      },
+      "en": {
+       "policy": "AMF Blanket Order 2025-PDG-0010: partial exemption for CIRO members; 60/90-day response still applies"
+      },
+      "fr": {
+       "policy": "Ordonnance générale AMF 2025-PDG-0010 : exemption partielle des membres OCRI; réponse 60/90 jours maintenue"
+      }
+     }
+    },
+    {
+     "date": "2024-02-15",
+     "status": "announced",
+     "source": {
+      "name": "AMF — Regulations (complaint processing regulation history)",
+      "url": "https://lautorite.qc.ca/en/professionals/regulations-and-obligations/distribution-of-financial-products-and-services/regulations"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "条例定稿2024-02-15公布，2025-07-01生效"
+      },
+      "en": {
+       "policy": "Final regulation published 2024-02-15, in force 2025-07-01"
+      },
+      "fr": {
+       "policy": "Règlement final publié le 2024-02-15, en vigueur le 2025-07-01"
+      }
+     }
+    },
+    {
+     "date": "2021-09-09",
+     "status": "consultation",
+     "source": {
+      "name": "AMF — Consultation notice: draft complaint processing regulation",
+      "url": "https://lautorite.qc.ca/fileadmin/lautorite/consultations/Fin-2021-11/2021sept09-avis-regl-traitement-plaintes-differends-cons-en.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021-09-09首版草案咨询，拟统一投诉政策、登记与10天通知"
+      },
+      "en": {
+       "policy": "First draft consultation 2021-09-09: harmonized complaint policy, register and 10-day notice proposed"
+      },
+      "fr": {
+       "policy": "Première consultation le 2021-09-09 : politique, registre et avis en 10 jours harmonisés proposés"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "advisor-social-media-finfluencer-compliance",
+   "category": "fund-regulation",
+   "accounts": [],
+   "effective": null,
+   "published": "2025-12-11",
+   "status": "in_force",
+   "source": {
+    "name": "CSA / CIRO Staff Notice 31-369 — Guidance on finfluencer activity",
+    "url": "https://www.securities-administrators.ca/wp-content/uploads/2025/12/CSA-Finfluencer-Staff-Notice_ENG.pdf"
+   },
+   "i18n": {
+    "zh": {
+     "title": "顾问社交媒体/营销合规：发帖即受监管，利益须置顶披露",
+     "change": "CSA/CIRO 2025-12-11联合指引31-369：社交媒体内容若构成投资建议或促成交易，可能触发注册要求；一般建议豁免只适用于非定制建议且须清楚及时披露所提证券的财务/其他利益，笼统声明不够，披露须在内容开头显著位置说明证券、报酬性质与付款方；免责声明不能消除注册义务。已注册顾问发帖同时受机构广告/销售资料审查与留存规则、AMF代表头衔与宣传规则约束：信息须真实可核实不误导，不得承诺无法实现的结果，不得宣传自己无权提供的产品；付费推广或转介安排须按证券法披露，AI生成内容由发布者负责。",
+     "licence": "违规可面临罚款、没收利润乃至行业禁入；AMF 2025年6月已联系魁省网红要求整改或删除内容，顾问账号同样在监测范围内。",
+     "business": "把社媒定位为教育获客：讲概念、风险与流程，不点名推荐具体证券、不晒收益承诺，付费/利益关系置顶标注，私信转入合规渠道再谈个案。",
+     "action": "发布前过机构审查、留存原文与披露截图；检查主页头衔与注册类别一致，删除保证收益、限时催促类表述。"
+    },
+    "en": {
+     "title": "Advisor social media / marketing compliance: posts are regulated; disclose interests up front",
+     "change": "Joint CSA/CIRO Staff Notice 31-369 (2025-12-11): social-media content that is investment advice or furthers a trade can trigger registration; the general-advice exemption covers only non-tailored advice and requires clear, timely disclosure of financial or other interests in securities mentioned — a generic statement is insufficient, disclosure must be prominent at the start and specify the security, nature of compensation and payer; a disclaimer does not remove registration obligations. Registered advisors are also bound by firm advertising/sales-literature review and retention rules and AMF title/representation rules: information must be true, verifiable and not misleading, with no promises of unattainable results and no promotion of products the advisor cannot offer; paid promotion and referral arrangements must be disclosed under securities law, and the publisher is responsible for AI-generated content.",
+     "licence": "Breaches can mean fines, disgorgement or an industry ban; in June 2025 AMF contacted Quebec influencers to raise awareness, caution them or have content removed — advisor accounts are monitored too.",
+     "business": "Position social media as education-led prospecting: concepts, risks and process, no named-security recommendations or return promises, paid/interest relationships labelled up front, and move individual cases to compliant channels.",
+     "action": "Get firm review before posting and retain the post and disclosure; check profile titles match registration categories and remove guaranteed-return or pressure language."
+    },
+    "fr": {
+     "title": "Conformité médias sociaux / marketing du conseiller : publier est réglementé, intérêts divulgués d'emblée",
+     "change": "Avis conjoint ACVM/OCRI 31-369 (2025-12-11) : un contenu qui constitue un conseil en placement ou favorise une opération peut déclencher l'inscription; la dispense de conseil général ne vise que le conseil non personnalisé et exige une divulgation claire et en temps utile des intérêts financiers ou autres dans les titres mentionnés — une mention générique ne suffit pas, la divulgation doit être bien en vue au début et préciser le titre, la nature de la rémunération et le payeur; un avis de non-responsabilité n'élimine pas l'obligation d'inscription. Le conseiller inscrit est aussi lié par la révision et la conservation de la publicité par son cabinet et par les règles AMF de titres et représentations : information vraie, vérifiable et non trompeuse, aucune promesse de résultats inatteignables, aucun produit qu'il ne peut offrir; promotion payée et ententes de recommandation divulguées selon les lois sur les valeurs mobilières, et l'auteur répond du contenu généré par IA.",
+     "licence": "Manquements : amendes, remise des profits, voire interdiction d'exercice; en juin 2025, l'AMF a contacté des influenceurs québécois pour sensibiliser, avertir ou faire retirer du contenu — les comptes de conseillers sont aussi surveillés.",
+     "business": "Positionner les médias sociaux en éducation et prospection : concepts, risques et processus, aucune recommandation de titre nommé ni promesse de rendement, relations payées/d'intérêt étiquetées d'emblée, cas individuels dirigés vers les canaux conformes.",
+     "action": "Faire réviser par le cabinet avant publication et conserver publication et divulgation; vérifier que les titres du profil correspondent aux catégories d'inscription et retirer rendements garantis et pression."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-10-29",
+     "status": "announced",
+     "source": {
+      "name": "AMF — Financial Literacy Month: AI and finfluencers",
+      "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/financial-literacy-month-understanding-your-finances-in-the-era-of-artificial-intelligence-and-finfluencers"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "AMF 2026-10-29：21%魁省人称网红建议可影响其决定，18–24岁达50%"
+      },
+      "en": {
+       "policy": "AMF 2026-10-29: 21% of Quebecers say influencer advice could guide decisions, 50% among ages 18–24"
+      },
+      "fr": {
+       "policy": "AMF 2026-10-29 : 21 % des Québécois disent que les influenceurs peuvent guider leurs décisions, 50 % chez les 18–24 ans"
+      }
+     }
+    },
+    {
+     "date": "2025-12-11",
+     "status": "announced",
+     "source": {
+      "name": "AMF — CSA and CIRO provide guidance for finfluencers",
+      "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/csa-and-ciro-provide-guidance-for-finfluencers-and-firms-on-how-to-work-with-them-and-protect-investors"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CSA/CIRO网红指引2025-12-11发布，AMF同步转载"
+      },
+      "en": {
+       "policy": "CSA/CIRO finfluencer guidance released 2025-12-11, republished by AMF"
+      },
+      "fr": {
+       "policy": "Guide ACVM/OCRI sur les influenceurs publié le 2025-12-11, repris par l'AMF"
+      }
+     }
+    },
+    {
+     "date": "2025-06-06",
+     "status": "announced",
+     "source": {
+      "name": "AMF — Finfluencers under surveillance: global week of action",
+      "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/finfluencers-under-surveillance-amf-joins-forces-with-regulators-across-the-globe"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "AMF 2025年6月2–6日参与全球行动，联系魁省网红整改或删除内容"
+      },
+      "en": {
+       "policy": "AMF joined the June 2–6, 2025 global action and contacted Quebec influencers to caution or remove content"
+      },
+      "fr": {
+       "policy": "L'AMF participe à l'action mondiale des 2–6 juin 2025 et contacte des influenceurs québécois"
+      }
+     }
+    },
+    {
+     "date": "2024-03-01",
+     "status": "announced",
+     "source": {
+      "name": "CSA — 2024 Investor Index",
+      "url": "https://www.securities-administrators.ca/news/2024-investor-index-reveals-canadas-shifting-investment-landscape/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CSA 2024年3月调查：53%投资者用社交媒体获取投资信息"
+      },
+      "en": {
+       "policy": "CSA March 2024 survey: 53% of investors use social media for investment information"
+      },
+      "fr": {
+       "policy": "Sondage ACVM de mars 2024 : 53 % des investisseurs utilisent les médias sociaux pour s'informer"
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "AMF — Representations Guide (2022 Edition)",
+      "url": "https://lautorite.qc.ca/fileadmin/lautorite/professionnels/obligations/guide-representations-an.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "AMF 2022版宣传指南：代表头衔、广告与招揽客户规则"
+      },
+      "en": {
+       "policy": "AMF Representations Guide, 2022 edition: representative titles, advertising and client solicitation rules"
+      },
+      "fr": {
+       "policy": "Guide AMF 2022 sur les représentations : titres, publicité et sollicitation de clientèle"
+      }
+     }
+    },
+    {
+     "date": "2021-10-14",
+     "status": "in_force",
+     "source": {
+      "name": "CIRO GN-3600-21-002 — Review of Advertisements, Sales Literature and Correspondence",
+      "url": "https://www.ciro.ca/newsroom/publications/review-advertisements-sales-literature-and-correspondence"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "CIRO指引GN-3600-21-002：广告规则适用于LinkedIn/Facebook/YouTube等所有社媒"
+      },
+      "en": {
+       "policy": "CIRO GN-3600-21-002: advertising rules apply to all social media including LinkedIn, Facebook and YouTube"
+      },
+      "fr": {
+       "policy": "Guide OCRI GN-3600-21-002 : les règles publicitaires s'appliquent à tous les médias sociaux, dont LinkedIn, Facebook et YouTube"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "gst-qst-5-9975-small-supplier-30000",
+   "category": "business-tax",
+   "accounts": [
+    "GST/HST",
+    "QST"
+   ],
+   "effective": "2026-01-01",
+   "published": "2026-03-01",
+   "status": "in_force",
+   "source": {
+    "name": "Revenu Québec IN-203-V (2026)",
+    "url": "https://www.revenuquebec.ca/documents/en/publications/in/IN-203-V(2026-03).pdf"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省GST 5% + QST 9.975%，小企业注册门槛 $30,000",
+     "change": "魁省交易按售价收5% GST与9.975% QST，合计14.975%，由Revenu Québec一并管理。全球应税供应（含零税率、含关联方）在任一季度或前四个季度超过$30,000即不再是小供应商，须注册并代收；未超可自愿注册（一般至少保持一年）。出租车等例外即使未超门槛也须注册。HST省份税率不同：安省13%，新斯科舍2025-04-01起14%，纽宾士域/纽芬兰/爱德华王子岛15%。",
+     "licence": "不改变保险/基金执照要求；超出注册范围的税务建议应转介会计师或税务专业人士。",
+     "business": "自雇客户、副业和短租业主最容易跨过$30,000门槛；FNA/企业主访谈时提醒其按季度滚动监测、保留进项抵免凭证，并区分免税金融服务与应税咨询收入。",
+     "action": "提醒年应税销售额接近$30,000的客户提前向Revenu Québec注册GST/QST，发票分列两税；跨省销售按供应地税率。"
+    },
+    "en": {
+     "title": "Quebec GST 5% + QST 9.975%; $30,000 small-business registration threshold",
+     "change": "Quebec sales bear 5% GST and 9.975% QST on the sale price (14.975% combined), both administered by Revenu Québec. Worldwide taxable supplies (including zero-rated and associates) over $30,000 in any quarter or the previous four quarters end small-supplier status and require registration and collection; below that, voluntary registration is possible (generally for at least one year). Exceptions such as taxi businesses must register regardless. HST differs by province: Ontario 13%, Nova Scotia 14% since 2025-04-01, New Brunswick/Newfoundland and Labrador/PEI 15%.",
+     "licence": "No change to insurance/fund licensing; refer tax advice beyond registration scope to an accountant or tax professional.",
+     "business": "Self-employed, side-business and short-term-rental clients most easily cross $30,000; in FNA/business-owner meetings, flag quarterly rolling monitoring, input-credit records, and the exempt financial-services vs taxable advice distinction.",
+     "action": "Warn clients nearing $30,000 of taxable sales to register for GST/QST with Revenu Québec in advance, show both taxes separately, and apply place-of-supply rates interprovincially."
+    },
+    "fr": {
+     "title": "TPS 5 % + TVQ 9,975 % au Québec; seuil d'inscription de 30 000 $",
+     "change": "Au Québec, 5 % de TPS et 9,975 % de TVQ s'appliquent au prix de vente (14,975 % au total), administrées par Revenu Québec. Des fournitures taxables mondiales (taux zéro et associées incluses) de plus de 30 000 $ dans un trimestre ou les quatre trimestres précédents mettent fin au statut de petit fournisseur : inscription et perception obligatoires; en deçà, inscription volontaire possible (généralement au moins un an). Exceptions comme les taxis : inscription obligatoire. TVH selon la province : Ontario 13 %, Nouvelle-Écosse 14 % depuis le 2025-04-01, Nouveau-Brunswick/Terre-Neuve-et-Labrador/Î.-P.-É. 15 %.",
+     "licence": "Aucun changement de permis assurance/fonds; référer les conseils fiscaux hors inscription à un comptable ou fiscaliste.",
+     "business": "Travailleurs autonomes, activités parallèles et location à court terme franchissent le plus facilement 30 000 $; en rencontre FNA/entrepreneur, signaler le suivi trimestriel, les crédits sur intrants et la distinction services financiers exonérés / conseils taxables.",
+     "action": "Aviser les clients approchant 30 000 $ de ventes taxables de s'inscrire TPS/TVQ auprès de Revenu Québec, détailler les deux taxes et appliquer le lieu de fourniture entre provinces."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec IN-203-V (2026)",
+      "url": "https://www.revenuquebec.ca/documents/en/publications/in/IN-203-V(2026-03).pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年魁省GST 5% + QST 9.975%（合计14.975%）；小供应商门槛$30,000"
+      },
+      "en": {
+       "policy": "2026: Quebec GST 5% + QST 9.975% (14.975% combined); $30,000 small-supplier threshold"
+      },
+      "fr": {
+       "policy": "2026 : TPS 5 % + TVQ 9,975 % au Québec (14,975 % au total); seuil de petit fournisseur de 30 000 $"
+      }
+     }
+    },
+    {
+     "date": "2025-04-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA GST/HST calculator (rates)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/gst-hst-businesses/charge-collect-which-rate/calculator.html?663d1f65_page=2&1a4e3877_page=2&4afa040f_page=4&dbe437e9_page=3&wbdisable=true"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年魁省GST 5% + QST 9.975%（合计14.975%）；小供应商门槛$30,000；同日新斯科舍HST由15%降至14%"
+      },
+      "en": {
+       "policy": "2025: Quebec GST 5% + QST 9.975% (14.975% combined); $30,000 small-supplier threshold; Nova Scotia HST fell from 15% to 14% the same day"
+      },
+      "fr": {
+       "policy": "2025 : TPS 5 % + TVQ 9,975 % au Québec (14,975 % au total); seuil de petit fournisseur de 30 000 $; la TVH de la Nouvelle-Écosse passe de 15 % à 14 % le même jour"
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec IN-218-V (2024)",
+      "url": "https://www.revenuquebec.ca:443/documents/en/publications/in/IN-218-V%282024-10%29.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年魁省GST 5% + QST 9.975%（合计14.975%）；小供应商门槛$30,000"
+      },
+      "en": {
+       "policy": "2024: Quebec GST 5% + QST 9.975% (14.975% combined); $30,000 small-supplier threshold"
+      },
+      "fr": {
+       "policy": "2024 : TPS 5 % + TVQ 9,975 % au Québec (14,975 % au total); seuil de petit fournisseur de 30 000 $"
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA GI-196 (Feb 2023)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-196/gst-hst-commercial-ride-sharing-services.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年魁省GST 5% + QST 9.975%（合计14.975%）；小供应商门槛$30,000"
+      },
+      "en": {
+       "policy": "2023: Quebec GST 5% + QST 9.975% (14.975% combined); $30,000 small-supplier threshold"
+      },
+      "fr": {
+       "policy": "2023 : TPS 5 % + TVQ 9,975 % au Québec (14,975 % au total); seuil de petit fournisseur de 30 000 $"
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA GI-198 (May 2022)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/publications/gi-198/osteopathic-service-providers.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年魁省GST 5% + QST 9.975%（合计14.975%）；小供应商门槛$30,000"
+      },
+      "en": {
+       "policy": "2022: Quebec GST 5% + QST 9.975% (14.975% combined); $30,000 small-supplier threshold"
+      },
+      "fr": {
+       "policy": "2022 : TPS 5 % + TVQ 9,975 % au Québec (14,975 % au total); seuil de petit fournisseur de 30 000 $"
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec — short-term accommodations registration",
+      "url": "https://www.revenuquebec.ca/en/citizens/your-situation/short-term-accommodations/registration-gst-and-qst-short-term-accommodations/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年魁省GST 5% + QST 9.975%（合计14.975%）；小供应商门槛$30,000"
+      },
+      "en": {
+       "policy": "2021: Quebec GST 5% + QST 9.975% (14.975% combined); $30,000 small-supplier threshold"
+      },
+      "fr": {
+       "policy": "2021 : TPS 5 % + TVQ 9,975 % au Québec (14,975 % au total); seuil de petit fournisseur de 30 000 $"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "quebec-solidarity-work-premium-2026",
+   "category": "government-benefits",
+   "accounts": [],
+   "effective": "2026-07-01",
+   "published": "2025-11-01",
+   "status": "in_force",
+   "source": {
+    "name": "Revenu Québec — work premium amounts",
+    "url": "https://www.revenuquebec.ca/en/citizens/tax-credits/work-premium-tax-credits/tax-credit-amounts/"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省团结抵免（2026-07起）与工作激励（2026年最高 $4,057）",
+     "change": "团结抵免为可退还抵免，三部分：QST、住房、北部村庄。2026-07至2027-06（按2025-12-31状况、2025年TP-1附表D）：QST $363/成人、独居另加$172；住房$746（单人/单亲）/$906（夫妇）+$158/孩；北部$2,134/成人+$461/孩；家庭收入超$43,195后按6%递减（仅QST部分为3%），无配偶无孩者$64,545起为零。须直接存款；年额≥$800按月、$241–$799按季、≤$240每年7月一次。工作激励（附表P）2026最高：独居$1,207.33、无孩夫妇$1,882.45、单亲$3,122.40、有孩夫妇$4,057.00；首$2,400（单成人）/$3,600（夫妇）工作收入不计。",
+     "licence": "不改变保险/基金执照要求；超出注册范围的税务建议应转介会计师或税务专业人士。",
+     "business": "低中收入、新移民和租房客户常漏报附表D（漏报只拿QST基本额）；预算/FNA时把团结抵免与工作激励计入现金流，并提醒RL-31单据与直接存款。",
+     "action": "报税季提醒客户填TP-1附表D（团结抵免）和附表P（工作激励），租客备RL-31，并开通Revenu Québec直接存款。"
+    },
+    "en": {
+     "title": "Quebec solidarity credit (from Jul 2026) and work premium (2026 max $4,057)",
+     "change": "The refundable solidarity credit has QST, housing and northern-village components. Jul 2026–Jun 2027 (situation on 2025-12-31, Schedule D with the 2025 TP-1): QST $363/adult + $172 living alone; housing $746 (single/single-parent)/$906 (couple) + $158/child; northern $2,134/adult + $461/child; reduced by 6% of family income over $43,195 (3% if QST-only), reaching zero at $64,545 for a person without spouse or children. Direct deposit required; paid monthly if $800+, quarterly if $241–$799, once in July if $240 or less. 2026 work premium (Schedule P) maxima: $1,207.33 alone, $1,882.45 couple without children, $3,122.40 single parent, $4,057.00 couple with child; first $2,400 (one adult)/$3,600 (couple) of work income excluded.",
+     "licence": "No change to insurance/fund licensing; refer tax advice beyond registration scope to an accountant or tax professional.",
+     "business": "Low/moderate-income, newcomer and renter clients often miss Schedule D (without it only the basic QST amount is paid); include solidarity credit and work premium in budget/FNA cash flow and flag the RL-31 slip and direct deposit.",
+     "action": "At tax time, remind clients to file TP-1 Schedule D (solidarity) and Schedule P (work premium), keep the RL-31 if renting, and set up Revenu Québec direct deposit."
+    },
+    "fr": {
+     "title": "Crédit pour solidarité (dès juill. 2026) et prime au travail (max. 2026 : 4 057 $)",
+     "change": "Crédit remboursable en trois volets : TVQ, logement, village nordique. Juill. 2026–juin 2027 (situation au 2025-12-31, annexe D du TP-1 2025) : TVQ 363 $/adulte + 172 $ seul; logement 746 $ (seul/monoparental)/906 $ (couple) + 158 $/enfant; nordique 2 134 $/adulte + 461 $/enfant; réduction de 6 % du revenu familial au-delà de 43 195 $ (3 % si TVQ seulement), zéro à 64 545 $ sans conjoint ni enfant. Dépôt direct requis; mensuel si 800 $+, trimestriel si 241–799 $, annuel en juillet si 240 $ ou moins. Prime au travail 2026 (annexe P), maximums : 1 207,33 $ seul, 1 882,45 $ couple sans enfant, 3 122,40 $ monoparental, 4 057,00 $ couple avec enfant; premiers 2 400 $ (un adulte)/3 600 $ (couple) de revenu de travail exclus.",
+     "licence": "Aucun changement de permis assurance/fonds; référer les conseils fiscaux hors inscription à un comptable ou fiscaliste.",
+     "business": "Clients à revenu faible/modeste, nouveaux arrivants et locataires omettent souvent l'annexe D (sans elle, seul le montant TVQ de base est versé); inclure solidarité et prime au travail au budget/FNA, signaler le RL-31 et le dépôt direct.",
+     "action": "À la saison des impôts, rappeler l'annexe D (solidarité) et l'annexe P (prime au travail), le RL-31 pour locataires et le dépôt direct Revenu Québec."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "Finances Québec, Parameters 2026",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/parametres/AUTEN_IncomeTax2026.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026-07至2027-06团结抵免：QST部分$363/成人、独居另加$172，住房$746（单人/单亲）/$906（夫妇）+$158/孩，家庭收入超$43,195起递减；2026工作激励最高$1,207.33（独居）至$4,057.00（有孩夫妇）"
+      },
+      "en": {
+       "policy": "Jul 2026–Jun 2027 solidarity credit: QST $363/adult + $172 living alone, housing $746 (single/single-parent)/$906 (couple) + $158/child, reduced above $43,195 family income; 2026 work premium max $1,207.33 (alone) to $4,057.00 (couple with child)"
+      },
+      "fr": {
+       "policy": "Juill. 2026–juin 2027, solidarité : TVQ 363 $/adulte + 172 $ seul, logement 746 $ (seul/monoparental)/906 $ (couple) + 158 $/enfant, réduction au-delà de 43 195 $; prime au travail 2026 max. 1 207,33 $ (seul) à 4 057,00 $ (couple avec enfant)"
+      }
+     }
+    },
+    {
+     "date": "2025-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "Finances Québec, Parameters 2025",
+      "url": "https://cdn-contenu.quebec.ca/cdn-contenu/adm/min/finances/publications-adm/Budget/2425/AUTEN_IncomeTax2025.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025-07至2026-06团结抵免：QST部分$356、独居另加$169，住房$731/$888+$155/孩，递减门槛$42,325；2025工作激励最高$1,185.52（独居）至$3,983.50（有孩夫妇）"
+      },
+      "en": {
+       "policy": "Jul 2025–Jun 2026 solidarity credit: QST $356 + $169 living alone, housing $731/$888 + $155/child, reduction threshold $42,325; 2025 work premium max $1,185.52 (alone) to $3,983.50 (couple with child)"
+      },
+      "fr": {
+       "policy": "Juill. 2025–juin 2026, solidarité : TVQ 356 $ + 169 $ seul, logement 731 $/888 $ + 155 $/enfant, seuil de réduction 42 325 $; prime au travail 2025 max. 1 185,52 $ (seul) à 3 983,50 $ (couple avec enfant)"
+      }
+     }
+    },
+    {
+     "date": "2024-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec — solidarity tax credit",
+      "url": "https://www.revenuquebec.ca/en/citizens/income-tax-return/completing-your-income-tax-return/line-by-line-help/solidarity-tax-credit/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024-07至2025-06团结抵免住房部分$711（单人/单亲）/$863（夫妇）+$151/孩，递减门槛$41,150"
+      },
+      "en": {
+       "policy": "Jul 2024–Jun 2025 solidarity housing component $711 (single/single-parent)/$863 (couple) + $151/child; reduction threshold $41,150"
+      },
+      "fr": {
+       "policy": "Juill. 2024–juin 2025, logement solidarité 711 $ (seul/monoparental)/863 $ (couple) + 151 $/enfant; seuil de réduction 41 150 $"
+      }
+     }
+    },
+    {
+     "date": "2023-11-07",
+     "status": "in_force",
+     "source": {
+      "name": "Finances Québec — Fall 2023 update press release",
+      "url": "https://www.finances.gouv.qc.ca/Budget_and_update/maj/documents/COMEN_MAJ_20231107.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "魁省宣布2024-01-01起个人税制与社会补助指数化5.08%，含团结抵免最高额上调；2023-07起住房部分指数化曾加倍至12.88%"
+      },
+      "en": {
+       "policy": "Quebec announced 5.08% indexation of personal tax/social benefits from 2024-01-01, including solidarity-credit maxima; housing-component indexation had doubled to 12.88% from Jul 2023"
+      },
+      "fr": {
+       "policy": "Indexation de 5,08 % annoncée dès le 2024-01-01 (impôt des particuliers/prestations), maximums solidarité inclus; logement indexé à 12,88 % dès juill. 2023"
+      }
+     }
+    },
+    {
+     "date": "2022-03-17",
+     "status": "in_force",
+     "source": {
+      "name": "Finances Québec, Information Bulletin 2022-2",
+      "url": "https://www.finances.gouv.qc.ca/documents/Bulletins/fr/BULFR_2022-2-f-b.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "与团结抵免挂钩的一次性生活成本特别补助，报税期限由2021-12-31延至2022-06-30"
+      },
+      "en": {
+       "policy": "One-time cost-of-living amount tied to solidarity-credit eligibility; filing deadline extended from 2021-12-31 to 2022-06-30"
+      },
+      "fr": {
+       "policy": "Prestation exceptionnelle liée au crédit pour solidarité; délai de déclaration reporté du 2021-12-31 au 2022-06-30"
+      }
+     }
+    },
+    {
+     "date": "2021-11-25",
+     "status": "in_force",
+     "source": {
+      "name": "Finances Québec, Information Bulletin 2021-8",
+      "url": "http://www.finances.gouv.qc.ca/Budget_et_mise_a_jour/maj/2021/documents/BULFR_2021-8-f-b.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "推出与2021-07至2022-06团结抵免资格挂钩的生活成本特别补助"
+      },
+      "en": {
+       "policy": "Exceptional cost-of-living amount introduced, tied to solidarity-credit eligibility for Jul 2021–Jun 2022"
+      },
+      "fr": {
+       "policy": "Prestation exceptionnelle pour le coût de la vie instaurée, liée à l'admissibilité solidarité juill. 2021–juin 2022"
+      }
+     }
+    }
+   ],
+   "deadline": "2029-12-31"
+  },
+  {
+   "id": "federal-basic-personal-amount-2026-16452",
+   "category": "personal-tax",
+   "accounts": [],
+   "effective": "2026-01-01",
+   "published": "2025-11-01",
+   "status": "in_force",
+   "source": {
+    "name": "CRA indexation adjustment",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "2026年联邦基本个人免税额最高 $16,452",
+     "change": "2026年联邦BPA最高$16,452（2025年$16,129，指数化+2.0%），为不可退还抵免，按最低联邦税率14%计值约$2,303。净收入不超过$181,440（29%税阶起点）享最高额；$181,440–$258,482间逐步递减；达$258,482（33%税阶起点）及以上为最低$14,829。魁省另有省级BPA，勿与联邦混淆。",
+     "licence": "不改变保险/基金执照要求；超出注册范围的税务建议应转介会计师或税务专业人士。",
+     "business": "做退休提款、RRSP抵扣时机和收入拆分测算时，BPA决定低收入配偶/退休客户的免税空间；注意高收入客户增强部分会被递减。",
+     "action": "测算2026年提款/抵扣时用$16,452（高收入用递减后金额），并与魁省BPA分开计算。"
+    },
+    "en": {
+     "title": "2026 federal basic personal amount up to $16,452",
+     "change": "The 2026 federal BPA maximum is $16,452 (2025: $16,129; +2.0% indexation), a non-refundable credit worth about $2,303 at the 14% lowest federal rate. Full amount at net income up to $181,440 (start of the 29% bracket), phased out between $181,440 and $258,482, minimum $14,829 at $258,482 (start of the 33% bracket) and above. Quebec has a separate provincial BPA — do not confuse the two.",
+     "licence": "No change to insurance/fund licensing; refer tax advice beyond registration scope to an accountant or tax professional.",
+     "business": "BPA drives tax-free room for lower-income spouses/retirees in withdrawal, RRSP-deduction timing and income-splitting analysis; note the enhanced portion phases out at high income.",
+     "action": "Use $16,452 for 2026 withdrawal/deduction modelling (phased amount at high income) and calculate Quebec's BPA separately."
+    },
+    "fr": {
+     "title": "Montant personnel de base fédéral 2026 jusqu'à 16 452 $",
+     "change": "Maximum fédéral 2026 : 16 452 $ (2025 : 16 129 $; indexation +2,0 %), crédit non remboursable valant environ 2 303 $ au taux fédéral minimal de 14 %. Montant plein jusqu'à 181 440 $ de revenu net (début du palier de 29 %), réduction entre 181 440 $ et 258 482 $, minimum 14 829 $ à 258 482 $ (début du palier de 33 %) et plus. Le Québec a son propre montant de base provincial — ne pas confondre.",
+     "licence": "Aucun changement de permis assurance/fonds; référer les conseils fiscaux hors inscription à un comptable ou fiscaliste.",
+     "business": "Le montant de base détermine l'espace libre d'impôt du conjoint/retraité à faible revenu (retraits, moment de la déduction REER, fractionnement); la portion bonifiée diminue à revenu élevé.",
+     "action": "Utiliser 16 452 $ pour les calculs 2026 (montant réduit à revenu élevé) et calculer séparément le montant québécois."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA indexation adjustment",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年联邦BPA最高$16,452，高收入最低$14,829"
+      },
+      "en": {
+       "policy": "2026 federal BPA maximum $16,452, minimum $14,829 at high income"
+      },
+      "fr": {
+       "policy": "2026 : montant personnel de base fédéral maximal 16452 $  minimum 14 829 $ à revenu élevé"
+      }
+     }
+    },
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — government employees outside Canada (BPA history)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/international-non-residents/individuals-leaving-entering-canada-non-residents/government-employees-outside-canada.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年联邦BPA最高$16,129，高收入最低$14,538"
+      },
+      "en": {
+       "policy": "2025 federal BPA maximum $16,129, minimum $14,538 at high income"
+      },
+      "fr": {
+       "policy": "2025 : montant personnel de base fédéral maximal 16129 $  minimum 14 538 $ à revenu élevé"
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA RDSP tax payable (BPA/DA thresholds)",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-disability-savings-plan-rdsp/tax-payable.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年联邦BPA最高$15,705，高收入最低$14,156"
+      },
+      "en": {
+       "policy": "2024 federal BPA maximum $15,705, minimum $14,156 at high income"
+      },
+      "fr": {
+       "policy": "2024 : montant personnel de base fédéral maximal 15705 $  minimum 14 156 $ à revenu élevé"
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — basic personal amount",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/federal-government-budgets/basic-personal-amount.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年联邦BPA最高$15,000，高收入最低$13,520"
+      },
+      "en": {
+       "policy": "2023 federal BPA maximum $15,000, minimum $13,520 at high income"
+      },
+      "fr": {
+       "policy": "2023 : montant personnel de base fédéral maximal 15000 $  minimum 13 520 $ à revenu élevé"
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA Individual Income Tax Return Statistics 2022",
+      "url": "https://www.canada.ca/en/revenue-agency/programs/about-canada-revenue-agency-cra/income-statistics-gst-hst-statistics/t1-final-statistics/2022-tax-year.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年联邦BPA最高$14,398"
+      },
+      "en": {
+       "policy": "2022 federal BPA maximum $14,398"
+      },
+      "fr": {
+       "policy": "2022 : montant personnel de base fédéral maximal 14398 $"
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA T4032-QC January 2021",
+      "url": "https://www.canada.ca/en/revenue-agency/services/forms-publications/payroll/t4032-payroll-deductions-tables-previous-years/t4032qc-january-2021/t4032qc-january-general-information.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年联邦BPA最高$13,808，高收入最低$12,421"
+      },
+      "en": {
+       "policy": "2021 federal BPA maximum $13,808, minimum $12,421 at high income"
+      },
+      "fr": {
+       "policy": "2021 : montant personnel de base fédéral maximal 13808 $  minimum 12 421 $ à revenu élevé"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "disability-tax-credit-2026-10341",
+   "category": "personal-tax",
+   "accounts": [
+    "RDSP"
+   ],
+   "effective": "2026-01-01",
+   "published": "2025-11-01",
+   "status": "in_force",
+   "source": {
+    "name": "CRA — claiming the DTC",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/claiming-dtc.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "2026年残疾税收抵免DTC金额 $10,341（18岁以下另加最高 $6,032）",
+     "change": "DTC为不可退还抵免：2026年联邦残疾金额$10,341，按14%计约减联邦税$1,448；年末未满18岁另有最高$6,032补充（受托儿/陪护费用门槛影响）。须医疗专业人士在T2201表证明严重且长期（持续至少12个月）损伤：单项基本日常活动显著受限、多项合并效应，或维持生命治疗；CRA批准后在31600行申报，未用部分可转给支持的配偶/亲属，并可追溯最多10年。DTC资格同时是开RDSP、申领儿童残疾福利等的前提。",
+     "licence": "不改变保险/基金执照要求；超出注册范围的税务建议应转介会计师或税务专业人士。",
+     "business": "有残疾家庭成员的客户应优先核DTC：它解锁RDSP供款与补助/债券、儿童残疾福利；保险/重疾访谈中可作转介切入点，但资格由医疗证明与CRA决定，不可承诺通过。",
+     "action": "询问客户家庭是否有长期损伤未申请T2201；已批准者核对31600行与RDSP资格，未申报年份考虑追溯调整。"
+    },
+    "en": {
+     "title": "2026 disability tax credit amount $10,341 (under-18 supplement up to $6,032)",
+     "change": "The DTC is non-refundable: the 2026 federal disability amount is $10,341, worth about $1,448 at 14%; a supplement up to $6,032 applies if under 18 at year-end (subject to child/attendant-care thresholds). A medical practitioner must certify on Form T2201 a severe and prolonged impairment (continuous, at least 12 months): marked restriction in one basic activity, cumulative effect of several, or life-sustaining therapy. After CRA approval, claim on line 31600; unused amounts may transfer to a supporting spouse/relative and can be claimed back up to 10 years. DTC eligibility also gates RDSP opening and the child disability benefit.",
+     "licence": "No change to insurance/fund licensing; refer tax advice beyond registration scope to an accountant or tax professional.",
+     "business": "Prioritize DTC checks for families with a disability: it unlocks RDSP contributions/grants/bonds and the child disability benefit; a referral touchpoint in insurance/critical-illness meetings, but eligibility rests on medical certification and CRA — never promise approval.",
+     "action": "Ask whether any family member with a prolonged impairment has not applied via T2201; for approved clients verify line 31600 and RDSP eligibility, and consider retroactive adjustments."
+    },
+    "fr": {
+     "title": "Crédit d'impôt pour personnes handicapées 2026 : 10 341 $ (supplément moins de 18 ans jusqu'à 6 032 $)",
+     "change": "Crédit non remboursable : montant fédéral 2026 de 10 341 $, environ 1 448 $ à 14 %; supplément jusqu'à 6 032 $ si moins de 18 ans en fin d'année (seuils de frais de garde/soins). Un praticien certifie au formulaire T2201 une déficience grave et prolongée (continue, au moins 12 mois) : restriction marquée d'une activité de base, effet cumulatif, ou thérapie de maintien en vie. Après approbation de l'ARC, ligne 31600; portion inutilisée transférable au conjoint/proche aidant, rétroactif jusqu'à 10 ans. L'admissibilité conditionne aussi le REEI et la prestation pour enfants handicapés.",
+     "licence": "Aucun changement de permis assurance/fonds; référer les conseils fiscaux hors inscription à un comptable ou fiscaliste.",
+     "business": "Vérifier en priorité pour les familles concernées : débloque REEI (cotisations/subventions/bons) et prestation pour enfants handicapés; point d'entrée en assurance/maladies graves, mais admissibilité = certification médicale + ARC, sans promesse.",
+     "action": "Demander si un membre avec déficience prolongée n'a pas fait le T2201; si approuvé, vérifier la ligne 31600, le REEI et les années rétroactives."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA indexation adjustment",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/frequently-asked-questions-individuals/adjustment-personal-income-tax-benefit-amounts.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年联邦残疾金额$10,341，18岁以下补充最高$6,032"
+      },
+      "en": {
+       "policy": "2026 federal disability amount $10,341, under-18 supplement up to $6,032"
+      },
+      "fr": {
+       "policy": "2026 : montant pour invalidité fédéral 10341 $, supplément moins de 18 ans jusqu'à 6032 $"
+      }
+     }
+    },
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA — claiming the DTC",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/segments/tax-credits-deductions-persons-disabilities/disability-tax-credit/claiming-dtc.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年联邦残疾金额$10,138，18岁以下补充最高$5,914"
+      },
+      "en": {
+       "policy": "2025 federal disability amount $10,138, under-18 supplement up to $5,914"
+      },
+      "fr": {
+       "policy": "2025 : montant pour invalidité fédéral 10138 $, supplément moins de 18 ans jusqu'à 5914 $"
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA Guide RC4064 Rev. 12/2024",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/rc4064/rc4064-12-24e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年联邦残疾金额$9,872，18岁以下补充最高$5,758"
+      },
+      "en": {
+       "policy": "2024 federal disability amount $9,872, under-18 supplement up to $5,758"
+      },
+      "fr": {
+       "policy": "2024 : montant pour invalidité fédéral 9872 $, supplément moins de 18 ans jusqu'à 5758 $"
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA Guide RC4064 Rev. 23",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pub/rc4064/rc4064-23e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年联邦残疾金额$9,428，18岁以下补充最高$5,500"
+      },
+      "en": {
+       "policy": "2023 federal disability amount $9,428, under-18 supplement up to $5,500"
+      },
+      "fr": {
+       "policy": "2023 : montant pour invalidité fédéral 9428 $, supplément moins de 18 ans jusqu'à 5500 $"
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA Federal Worksheet T1-2022",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5000-d1/5000-d1-22e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年联邦残疾金额$8,870，18岁以下补充最高$5,174"
+      },
+      "en": {
+       "policy": "2022 federal disability amount $8,870, under-18 supplement up to $5,174"
+      },
+      "fr": {
+       "policy": "2022 : montant pour invalidité fédéral 8870 $, supplément moins de 18 ans jusqu'à 5174 $"
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA Federal Worksheet T1-2021 (5013-D1)",
+      "url": "https://www.canada.ca/content/dam/cra-arc/formspubs/pbg/5013-d1/5013-d1-fill-21e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年联邦残疾金额$8,662，18岁以下补充最高$5,053"
+      },
+      "en": {
+       "policy": "2021 federal disability amount $8,662, under-18 supplement up to $5,053"
+      },
+      "fr": {
+       "policy": "2021 : montant pour invalidité fédéral 8662 $, supplément moins de 18 ans jusqu'à 5053 $"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "quebec-welcome-tax-new-housing-rebate-2026",
+   "category": "government-benefits",
+   "accounts": [
+    "FHSA"
+   ],
+   "effective": "2026-01-01",
+   "published": "2026-01-01",
+   "status": "in_force",
+   "source": {
+    "name": "LégisQuébec — Act respecting duties on transfers of immovables",
+    "url": "http://legisquebec.gouv.qc.ca/en/ShowDoc/cs/D-15.1"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省Welcome tax 2026年档位与首套新房GST退税最高 $50,000",
+     "change": "转让税（welcome tax）由市镇按计税基础（成交价/约定价/市价三者最高）征收，2026年基础档：首$62,900收0.5%、$62,900–$315,000收1%、超$315,000收1.5%；市镇可对超$500,000部分设更高档（蒙特利尔2026年$552,300起2%、最高档超$3,113,000收4%），账单发出后30天内一次付清。新房另付GST 5%+QST 9.975%：首套买家2025-03-19后签约可退最高100% GST、上限$50,000（≤$1,000,000全额、$1,500,000起为零，含原新房GST退税），QST不跟进；原新房退税最高36% GST（$6,300）/50% QST（$9,975），房价门槛低得多。退税申请一般须在取得所有权后2年内提交。",
+     "licence": "不改变保险/基金执照要求；超出注册范围的税务建议应转介会计师或税务专业人士。",
+     "business": "首套客户现金流测算须同时算welcome tax、新房两税与退税时点，并与FHSA/HBP取款衔接；二手房一般无GST/QST但仍有welcome tax，别让客户漏预留。",
+     "action": "给买家客户预估welcome tax（按所在市镇档位）并预留30天付款；新房核首套GST退税资格与2年申请期限，QST单独算。"
+    },
+    "en": {
+     "title": "Quebec welcome tax 2026 brackets and first-time new-home GST rebate up to $50,000",
+     "change": "Transfer duties (welcome tax) are collected by municipalities on the tax base (greatest of consideration paid, stipulated consideration, market value). 2026 base scale: 0.5% on the first $62,900, 1% on $62,900–$315,000, 1.5% above $315,000; municipalities may set higher rates above $500,000 (Montreal 2026: 2% from $552,300, top 4% above $3,113,000), payable in one instalment within 30 days of billing. New homes also bear GST 5% + QST 9.975%: first-time buyers with agreements after 2025-03-19 can recover up to 100% of GST, max $50,000 (full at ≤$1,000,000, nil at $1,500,000, including the existing new-housing GST rebate); QST is not harmonized. The existing rebate is up to 36% of GST ($6,300)/50% of QST ($9,975) with much lower price thresholds. Rebate claims are generally due within two years of acquiring ownership.",
+     "licence": "No change to insurance/fund licensing; refer tax advice beyond registration scope to an accountant or tax professional.",
+     "business": "First-home cash-flow plans must combine welcome tax, new-home sales taxes and rebate timing with FHSA/HBP withdrawals; resale homes generally have no GST/QST but still bear welcome tax — ensure clients reserve for it.",
+     "action": "Estimate welcome tax by municipality and reserve for 30-day payment; for new homes check first-time GST rebate eligibility and the two-year claim deadline, and calculate QST separately."
+    },
+    "fr": {
+     "title": "Droits de mutation 2026 et remboursement TPS première habitation neuve jusqu'à 50 000 $",
+     "change": "Droits de mutation perçus par la municipalité sur la base d'imposition (plus élevé : contrepartie versée, stipulée, valeur marchande). Barème de base 2026 : 0,5 % sur les premiers 62 900 $, 1 % de 62 900 $ à 315 000 $, 1,5 % au-delà; taux municipaux plus élevés possibles au-delà de 500 000 $ (Montréal 2026 : 2 % dès 552 300 $, maximum 4 % au-delà de 3 113 000 $), payable en un versement dans les 30 jours de la facturation. Habitation neuve : TPS 5 % + TVQ 9,975 %; premier acheteur, entente après le 2025-03-19, remboursement jusqu'à 100 % de la TPS, max. 50 000 $ (plein à ≤1 000 000 $, nul à 1 500 000 $, inclut l'ancien remboursement TPS); TVQ non harmonisée. Ancien remboursement : jusqu'à 36 % TPS (6 300 $)/50 % TVQ (9 975 $), seuils bien plus bas. Demande généralement dans les deux ans de l'acquisition.",
+     "licence": "Aucun changement de permis assurance/fonds; référer les conseils fiscaux hors inscription à un comptable ou fiscaliste.",
+     "business": "Plan de trésorerie premier achat : droits de mutation, taxes sur le neuf et moment du remboursement, avec CELIAPP/RAP; revente généralement sans TPS/TVQ mais avec droits de mutation — prévoir la réserve.",
+     "action": "Estimer les droits selon la municipalité et réserver le paiement à 30 jours; pour le neuf, vérifier le remboursement TPS premier acheteur et le délai de deux ans, TVQ à part."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Ville de Montréal — transfer duties calculation",
+      "url": "https://montreal.ca/en/articles/how-property-transfer-duties-are-calculated-9279"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年魁省转让税（welcome tax）基础档：首$62,900收0.5%、$62,900–$315,000收1%、超$315,000收1.5%（蒙特利尔更高档至4%）"
+      },
+      "en": {
+       "policy": "2026 Quebec transfer duties (welcome tax) base scale: 0.5% on first $62,900, 1% on $62,900–$315,000, 1.5% above $315,000 (Montreal higher brackets to 4%)"
+      },
+      "fr": {
+       "policy": "2026, droits de mutation : 0,5 % sur les premiers 62 900 $, 1 % de 62 900 $ à 315 000 $, 1,5 % au-delà (Montréal jusqu'à 4 %)"
+      }
+     }
+    },
+    {
+     "date": "2025-03-20",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec — first-time home buyers' GST rebate",
+      "url": "https://www.revenuquebec.ca/en/citizens/consumption-taxes/consumption-tax-rebates/owners-of-new-or-substantially-renovated-housing/first-time-home-buyers-gst-rebate/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "首套新房GST退税：2025-03-19后签约，最高退100% GST、上限$50,000（房价≤$1,000,000全额，$1,500,000起为零）；魁省QST不跟进"
+      },
+      "en": {
+       "policy": "First-time new-home GST rebate: agreements after 2025-03-19, up to 100% of GST, max $50,000 (full at ≤$1,000,000, nil at $1,500,000); Quebec does not harmonize QST"
+      },
+      "fr": {
+       "policy": "Remboursement TPS première habitation neuve : ententes après le 2025-03-19, jusqu'à 100 % de la TPS, max. 50 000 $ (plein à ≤1 000 000 $, nul à 1 500 000 $); TVQ non harmonisée"
+      }
+     }
+    },
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Ville de Côte Saint-Luc — transfer duties",
+      "url": "https://cotesaintluc.org/en/taxes/duties-on-transfer-of-an-immovable/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年转让税基础档门槛$61,500 / $307,800（0.5%/1%/1.5%）"
+      },
+      "en": {
+       "policy": "2025 transfer-duty base thresholds $61,500 / $307,800 (0.5%/1%/1.5%)"
+      },
+      "fr": {
+       "policy": "2025, seuils des droits de mutation 61 500 $ / 307 800 $ (0,5 %/1 %/1,5 %)"
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Town of Mount Royal — transfer duties",
+      "url": "https://www.ville.mont-royal.qc.ca/en/my-town/administration-and-finances/duties-on-real-estate-transfers"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年转让税基础档门槛$58,900 / $294,600（0.5%/1%/1.5%）"
+      },
+      "en": {
+       "policy": "2024 transfer-duty base thresholds $58,900 / $294,600 (0.5%/1%/1.5%)"
+      },
+      "fr": {
+       "policy": "2024, seuils des droits de mutation 58 900 $ / 294 600 $ (0,5 %/1 %/1,5 %)"
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Ville de Baie-D'Urfé — finance (2023 transfer tax)",
+      "url": "https://www.baie-durfe.qc.ca/en/municipal-life/administration-and-finances/finance"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年转让税基础档门槛$55,200 / $276,200（0.5%/1%/1.5%）"
+      },
+      "en": {
+       "policy": "2023 transfer-duty base thresholds $55,200 / $276,200 (0.5%/1%/1.5%)"
+      },
+      "fr": {
+       "policy": "2023, seuils des droits de mutation 55 200 $ / 276 200 $ (0,5 %/1 %/1,5 %)"
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "LégisQuébec, Act respecting duties on transfers of immovables (2021 version)",
+      "url": "https://www.legisquebec.gouv.qc.ca/en/document/cs/D-15.1/20211105"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年转让税基础档门槛$52,800 / $264,000，2022年指数化上调约0.8352%至$53,200 / $266,200"
+      },
+      "en": {
+       "policy": "2021 transfer-duty base thresholds $52,800 / $264,000; indexed about 0.8352% for 2022 to $53,200 / $266,200"
+      },
+      "fr": {
+       "policy": "2021, seuils 52 800 $ / 264 000 $; indexation d'environ 0,8352 % pour 2022 : 53 200 $ / 266 200 $"
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec FP-2190.P-V (new housing rebate form)",
+      "url": "https://www.revenuquebec.ca/documents/en/formulaires/fp/FP-2190.P-V%282022-11%29.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "新房GST/QST退税（长期规则）：最高36% GST（上限$6,300）与50% QST（上限$9,975），房价超$350,000（GST）/$200,000（QST）递减，达$450,000/$300,000为零"
+      },
+      "en": {
+       "policy": "New-housing GST/QST rebate (long-standing): up to 36% of GST (max $6,300) and 50% of QST (max $9,975), phased out above $350,000 (GST)/$200,000 (QST), nil at $450,000/$300,000"
+      },
+      "fr": {
+       "policy": "Remboursement TPS/TVQ habitation neuve : jusqu'à 36 % TPS (max. 6 300 $) et 50 % TVQ (max. 9 975 $), réduction au-delà de 350 000 $ (TPS)/200 000 $ (TVQ), nul à 450 000 $/300 000 $"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "id": "ei-qpip-quebec-employer-2026",
+   "category": "government-benefits",
+   "accounts": [
+    "EI",
+    "QPIP"
+   ],
+   "effective": "2026-01-01",
+   "published": "2025-09-12",
+   "status": "in_force",
+   "source": {
+    "name": "ESDC — 2026 EI premium rate",
+    "url": "https://www.canada.ca/en/employment-social-development/news/2025/09/canada-employment-insurance-commission-sets-the-2026-employment-insurance-premium-rate.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "2026年魁省EI与QPIP雇主供款：EI雇主最高 $1,253.98，QPIP费率下调",
+     "change": "2026年EI最高可保收入$68,900（2025年$65,700）。魁省因有QPIP，EI雇员费率$1.30/$100、雇主$1.82/$100（雇员的1.4倍），雇员最高$895.70、雇主最高$1,253.98/人；魁省外雇员$1.63、雇主$2.28，最高$1,123.07/$1,572.30。QPIP 2026年最高可保收入升至$103,000（2025年$98,000），但费率下调：雇员0.494%→0.430%（最高$442.90）、雇主0.692%→0.602%（最高$620.06）；自雇人士QPIP费率0.764%、最高$786.92。",
+     "licence": "不改变保险/基金执照要求；超出注册范围的税务建议应转介会计师或税务专业人士。",
+     "business": "企业主客户做薪酬预算须把EI（雇主1.4倍）与QPIP雇主部分分开算；自雇客户同时承担两边QPIP，现金流预留常被低估。育儿家庭则用QPIP福利衔接保险缺口。",
+     "action": "2026年1月起按新上限更新工资系统：魁省EI雇主最高$1,253.98、QPIP雇主最高$620.06；自雇客户预留QPIP最高$786.92。"
+    },
+    "en": {
+     "title": "2026 Quebec EI and QPIP employer premiums: EI employer max $1,253.98, QPIP rates cut",
+     "change": "2026 EI maximum insurable earnings are $68,900 (2025: $65,700). In Quebec, because of QPIP, EI is $1.30/$100 for employees and $1.82/$100 for employers (1.4× the employee rate), maxima $895.70 employee / $1,253.98 employer per employee; outside Quebec $1.63/$2.28, maxima $1,123.07/$1,572.30. QPIP 2026 maximum insurable income rises to $103,000 (2025: $98,000) but rates fall: employee 0.494%→0.430% (max $442.90), employer 0.692%→0.602% (max $620.06); self-employed QPIP rate 0.764%, max $786.92.",
+     "licence": "No change to insurance/fund licensing; refer tax advice beyond registration scope to an accountant or tax professional.",
+     "business": "Business-owner payroll budgets must separate EI (employer 1.4×) from the QPIP employer share; self-employed clients bear both QPIP sides and often under-reserve. For new parents, bridge QPIP benefits with insurance gaps.",
+     "action": "Update payroll from January 2026: Quebec EI employer max $1,253.98, QPIP employer max $620.06; self-employed clients reserve up to $786.92 for QPIP."
+    },
+    "fr": {
+     "title": "Cotisations employeur AE et RQAP 2026 au Québec : AE max. 1 253,98 $, taux RQAP réduits",
+     "change": "Maximum assurable AE 2026 : 68 900 $ (2025 : 65 700 $). Au Québec, vu le RQAP, AE employé 1,30 $/100 $, employeur 1,82 $/100 $ (1,4× le taux employé), maximums 895,70 $ / 1 253,98 $ par employé; hors Québec 1,63 $/2,28 $, maximums 1 123,07 $/1 572,30 $. RQAP 2026 : maximum assurable 103 000 $ (2025 : 98 000 $) mais taux réduits : employé 0,494 %→0,430 % (max. 442,90 $), employeur 0,692 %→0,602 % (max. 620,06 $); travailleur autonome 0,764 %, max. 786,92 $.",
+     "licence": "Aucun changement de permis assurance/fonds; référer les conseils fiscaux hors inscription à un comptable ou fiscaliste.",
+     "business": "Budget salarial d'entreprise : séparer AE (employeur 1,4×) et part employeur RQAP; autonomes paient les deux parts RQAP et sous-réservent souvent. Nouveaux parents : arrimer prestations RQAP et lacunes d'assurance.",
+     "action": "Mettre à jour la paie dès janvier 2026 : AE employeur Québec max. 1 253,98 $, RQAP employeur max. 620,06 $; autonomes, réserver jusqu'à 786,92 $ de RQAP."
+    }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "ESDC — 2026 EI premium rate",
+      "url": "https://www.canada.ca/en/employment-social-development/news/2025/09/canada-employment-insurance-commission-sets-the-2026-employment-insurance-premium-rate.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2026年魁省EI：最高可保收入$68,900，雇员1.30%、雇主最高$1,253.98；QPIP最高可保$103,000，雇员0.430%/雇主0.602%，雇主最高$620.06"
+      },
+      "en": {
+       "policy": "2026 Quebec EI: max insurable $68,900, employee 1.30%, employer max $1,253.98; QPIP max insurable $103,000, employee 0.430%/employer 0.602%, employer max $620.06"
+      },
+      "fr": {
+       "policy": "2026 AE Québec : maximum assurable 68900 $, employé 1,30 %, employeur max. 1 253.98 $; RQAP maximum 103000 $, employé 0,430 %/employeur 0,602 %, employeur max. 620.06 $"
+      }
+     }
+    },
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA T4032-QC July 2025",
+      "url": "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/tx/bsnss/tpcs/pyrll/t4032/2025/t4032-qc-7-25e.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2025年魁省EI：最高可保收入$65,700，雇员1.31%、雇主最高$1,204.94；QPIP最高可保$98,000，雇员0.494%/雇主0.692%，雇主最高$678.16"
+      },
+      "en": {
+       "policy": "2025 Quebec EI: max insurable $65,700, employee 1.31%, employer max $1,204.94; QPIP max insurable $98,000, employee 0.494%/employer 0.692%, employer max $678.16"
+      },
+      "fr": {
+       "policy": "2025 AE Québec : maximum assurable 65700 $, employé 1,31 %, employeur max. 1 204.94 $; RQAP maximum 98000 $, employé 0,494 %/employeur 0,692 %, employeur max. 678.16 $"
+      }
+     }
+    },
+    {
+     "date": "2024-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA T4032-QC January 2024",
+      "url": "https://www.canada.ca/content/dam/cra-arc/migration/cra-arc/tx/bsnss/tpcs/pyrll/t4032/2024/t4032-qc-1-24eng.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2024年魁省EI：最高可保收入$63,200，雇员1.32%、雇主最高$1,167.94；QPIP最高可保$94,000，雇员0.494%/雇主0.692%，雇主最高$650.48"
+      },
+      "en": {
+       "policy": "2024 Quebec EI: max insurable $63,200, employee 1.32%, employer max $1,167.94; QPIP max insurable $94,000, employee 0.494%/employer 0.692%, employer max $650.48"
+      },
+      "fr": {
+       "policy": "2024 AE Québec : maximum assurable 63200 $, employé 1,32 %, employeur max. 1 167.94 $; RQAP maximum 94000 $, employé 0,494 %/employeur 0,692 %, employeur max. 650.48 $"
+      }
+     }
+    },
+    {
+     "date": "2023-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA EI premium rates and maximums",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/payroll/payroll-deductions-contributions/employment-insurance-ei/ei-premium-rates-maximums.html"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2023年魁省EI：最高可保收入$61,500，雇员1.27%、雇主最高$1,093.47；QPIP最高可保$91,000，雇员0.494%/雇主0.692%，雇主最高$629.72"
+      },
+      "en": {
+       "policy": "2023 Quebec EI: max insurable $61,500, employee 1.27%, employer max $1,093.47; QPIP max insurable $91,000, employee 0.494%/employer 0.692%, employer max $629.72"
+      },
+      "fr": {
+       "policy": "2023 AE Québec : maximum assurable 61500 $, employé 1,27 %, employeur max. 1 093.47 $; RQAP maximum 91000 $, employé 0,494 %/employeur 0,692 %, employeur max. 629.72 $"
+      }
+     }
+    },
+    {
+     "date": "2022-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec — QPIP",
+      "url": "https://www.revenuquebec.ca/en/citizens/your-situation/parents-and-future-parents/quebec-parental-insurance-plan/"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2022年魁省EI：最高可保收入$60,300，雇员1.20%、雇主最高$1,013.04；QPIP最高可保$88,000，雇员0.494%/雇主0.692%，雇主最高$608.96"
+      },
+      "en": {
+       "policy": "2022 Quebec EI: max insurable $60,300, employee 1.20%, employer max $1,013.04; QPIP max insurable $88,000, employee 0.494%/employer 0.692%, employer max $608.96"
+      },
+      "fr": {
+       "policy": "2022 AE Québec : maximum assurable 60300 $, employé 1,20 %, employeur max. 1 013.04 $; RQAP maximum 88000 $, employé 0,494 %/employeur 0,692 %, employeur max. 608.96 $"
+      }
+     }
+    },
+    {
+     "date": "2021-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec TP-1015.TA-V (2026) QPIP table",
+      "url": "https://www.revenuquebec.ca/documents/en/formulaires/tp/TP-1015.TA-V%282026-01%29.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "policy": "2021年魁省EI：最高可保收入$56,300，雇员1.18%、雇主最高$930.08；QPIP最高可保$83,500，雇员0.494%/雇主0.692%，雇主最高$577.82"
+      },
+      "en": {
+       "policy": "2021 Quebec EI: max insurable $56,300, employee 1.18%, employer max $930.08; QPIP max insurable $83,500, employee 0.494%/employer 0.692%, employer max $577.82"
+      },
+      "fr": {
+       "policy": "2021 AE Québec : maximum assurable 56300 $, employé 1,18 %, employeur max. 930.08 $; RQAP maximum 83500 $, employé 0,494 %/employeur 0,692 %, employeur max. 577.82 $"
+      }
+     }
+    }
+   ]
   }
  ],
  "updated": "2026-12-20"
