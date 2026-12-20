@@ -13,7 +13,7 @@ test("27 verified policies, all categories, official links, trilingual", () => {
     assert.ok(["in_force","announced","consultation","proposed"].includes(p.status), p.status);
     for (const lang of ["zh", "en", "fr"]) for (const k of ["title", "change", "licence", "business", "action"]) assert.ok(p.i18n[lang][k], `${p.id} ${lang} ${k}`);
   }
-  for (const p of data.policies) { assert.ok(p.history?.length, p.id); for (const h of p.history) { assert.match(h.date, /^\d{4}-\d{2}-\d{2}$/); assert.match(h.source.url, /^https?:\/\//); for (const lang of ["zh","en","fr"]) assert.ok(h.i18n[lang].before && h.i18n[lang].after, p.id); } }
+  for (const p of data.policies) { assert.ok(p.history?.length, p.id); const links = p.history.map((h) => h.source.url); assert.equal(new Set(links).size, links.length, `${p.id} history nodes must each link their own official source`); for (const h of p.history) { assert.match(h.date, /^\d{4}-\d{2}-\d{2}$/); assert.match(h.source.url, /^https?:\/\//); for (const lang of ["zh","en","fr"]) assert.ok(h.i18n[lang].before && h.i18n[lang].after, p.id); } }
   for (const c of CATS) assert.ok(data.policies.some((p) => p.category === c), c);
   assert.ok(JSON.stringify(data).includes("7,500") && JSON.stringify(data).includes("30,225") && JSON.stringify(data).includes("2027-01-08"));
 });
