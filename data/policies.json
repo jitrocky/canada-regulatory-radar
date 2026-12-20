@@ -35,7 +35,31 @@
     "name": "CRA",
     "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/whats-new.html"
    },
-   "status": "announced"
+   "status": "announced",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "announced",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/whats-new.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "TFSA $7,000 (2024–2026)",
+       "after": "2027 TFSA $7,500"
+      },
+      "en": {
+       "before": "TFSA $7,000 (2024–2026)",
+       "after": "2027 TFSA $7,500"
+      },
+      "fr": {
+       "before": "TFSA $7,000 (2024–2026)",
+       "after": "2027 TFSA $7,500"
+      }
+     }
+    }
+   ]
   },
   {
    "accounts": [
@@ -72,7 +96,31 @@
     "name": "CRA RESP Bulletin No. 1R3",
     "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/resp-bulletin-1.html"
    },
-   "status": "announced"
+   "status": "announced",
+   "history": [
+    {
+     "date": "2026-12-01",
+     "status": "announced",
+     "source": {
+      "name": "CRA RESP Bulletin No. 1R3",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/resp-bulletin-1.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "EAP threshold (prior year)",
+       "after": "2027 EAP threshold $30,225"
+      },
+      "en": {
+       "before": "EAP threshold (prior year)",
+       "after": "2027 EAP threshold $30,225"
+      },
+      "fr": {
+       "before": "EAP threshold (prior year)",
+       "after": "2027 EAP threshold $30,225"
+      }
+     }
+    }
+   ]
   },
   {
    "accounts": [
@@ -111,7 +159,31 @@
     "name": "Budget 2026 — Tax measures: Supplementary information",
     "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html"
    },
-   "status": "consultation"
+   "status": "consultation",
+   "history": [
+    {
+     "date": "2026-11-05",
+     "status": "consultation",
+     "source": {
+      "name": "Budget 2026 — Tax measures: Supplementary information",
+      "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "RRSP → RRIF at 71 (current law)",
+       "after": "Proposal: RRSP for life, consultation to 2027-01-08"
+      },
+      "en": {
+       "before": "RRSP → RRIF at 71 (current law)",
+       "after": "Proposal: RRSP for life, consultation to 2027-01-08"
+      },
+      "fr": {
+       "before": "RRSP → RRIF at 71 (current law)",
+       "after": "Proposal: RRSP for life, consultation to 2027-01-08"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "chambre-assurance-recognition-2026",
@@ -146,7 +218,53 @@
      "business": "Réponse claire sur votre encadrement; mettre à jour les anciennes mentions CSF.",
      "action": "Remplacer CSF par Chambre de l'assurance dans vos documents et vérifier vos dossiers de formation."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2025-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "AMF",
+      "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/recognition-of-the-chambre-de-lassurance-amf-announces-effective-date-for-recognition-order-and-amendments-for-ciro"
+     },
+     "i18n": {
+      "zh": {
+       "before": "CSF + ChAD",
+       "after": "Law 16 ch.1 in force"
+      },
+      "en": {
+       "before": "CSF + ChAD",
+       "after": "Law 16 ch.1 in force"
+      },
+      "fr": {
+       "before": "CSF + ChAD",
+       "after": "Law 16 ch.1 in force"
+      }
+     }
+    },
+    {
+     "date": "2026-07-04",
+     "status": "in_force",
+     "source": {
+      "name": "AMF",
+      "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/recognition-of-the-chambre-de-lassurance-amf-announces-effective-date-for-recognition-order-and-amendments-for-ciro"
+     },
+     "i18n": {
+      "zh": {
+       "before": "CSF + ChAD",
+       "after": "Chambre de l'assurance"
+      },
+      "en": {
+       "before": "CSF + ChAD",
+       "after": "Chambre de l'assurance"
+      },
+      "fr": {
+       "before": "CSF + ChAD",
+       "after": "Chambre de l'assurance"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "quebec-insurance-ce-30-pdu",
@@ -181,7 +299,31 @@
      "business": "Planifier tôt évite la course de fin de cycle.",
      "action": "Vérifiez votre solde d'UFC et planifiez le manque au début de 2027."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2025-12-01",
+     "status": "in_force",
+     "source": {
+      "name": "Chambre de l'assurance",
+      "url": "https://www.chambresf.com/en/members-industry/members-chambre/guide-compulsory-professional-development"
+     },
+     "i18n": {
+      "zh": {
+       "before": "Prior 2-year cycle",
+       "after": "Cycle to 2027-11-30: 30 PDU"
+      },
+      "en": {
+       "before": "Prior 2-year cycle",
+       "after": "Cycle to 2027-11-30: 30 PDU"
+      },
+      "fr": {
+       "before": "Prior 2-year cycle",
+       "after": "Cycle to 2027-11-30: 30 PDU"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "ccir-cisro-ivic-guidance-2025",
@@ -216,7 +358,31 @@
      "business": "Normes de vente convergentes avec les fonds communs; expliquer le coût des garanties.",
      "action": "Revoir votre processus de vente de fonds distincts."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2025-11-19",
+     "status": "in_force",
+     "source": {
+      "name": "CCIR / CISRO",
+      "url": "https://www.ccir-ccrra.org/Documents/View/4005"
+     },
+     "i18n": {
+      "zh": {
+       "before": "No harmonized IVIC guidance",
+       "after": "CCIR/CISRO IVIC guidance"
+      },
+      "en": {
+       "before": "No harmonized IVIC guidance",
+       "after": "CCIR/CISRO IVIC guidance"
+      },
+      "fr": {
+       "before": "No harmonized IVIC guidance",
+       "after": "CCIR/CISRO IVIC guidance"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "ciro-quebec-mutual-fund-2026",
@@ -251,7 +417,31 @@
      "business": "Double permis : AMF/Chambre pour l'assurance, OCRI pour les fonds.",
      "action": "Confirmer la migration de vos crédits de formation."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-07-04",
+     "status": "in_force",
+     "source": {
+      "name": "CIRO",
+      "url": "http://www.ciro.ca/firms/quebec-mutual-fund-dealers"
+     },
+     "i18n": {
+      "zh": {
+       "before": "Chambre + AMF",
+       "after": "CIRO (CE, complaints, enforcement)"
+      },
+      "en": {
+       "before": "Chambre + AMF",
+       "after": "CIRO (CE, complaints, enforcement)"
+      },
+      "fr": {
+       "before": "Chambre + AMF",
+       "after": "CIRO (CE, complaints, enforcement)"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "total-cost-reporting-2026",
@@ -286,7 +476,53 @@
      "business": "Les clients verront leur coût annuel en dollars; expliquer de façon proactive.",
      "action": "Préparer vos explications avant l'envoi début 2027."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2023-04-20",
+     "status": "announced",
+     "source": {
+      "name": "CSA / CCIR",
+      "url": "https://nssc.novascotia.ca/sites/default/files/docs/2023-04-20%20CSA-CCIR%20News%20Release-Total%20Cost%20Reporting-230417.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "before": "CRM2 cost disclosure",
+       "after": "TCR final amendments"
+      },
+      "en": {
+       "before": "CRM2 cost disclosure",
+       "after": "TCR final amendments"
+      },
+      "fr": {
+       "before": "CRM2 cost disclosure",
+       "after": "TCR final amendments"
+      }
+     }
+    },
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CSA / CCIR",
+      "url": "https://nssc.novascotia.ca/sites/default/files/docs/2023-04-20%20CSA-CCIR%20News%20Release-Total%20Cost%20Reporting-230417.pdf"
+     },
+     "i18n": {
+      "zh": {
+       "before": "% disclosure",
+       "after": "% + $ total cost reporting"
+      },
+      "en": {
+       "before": "% disclosure",
+       "after": "% + $ total cost reporting"
+      },
+      "fr": {
+       "before": "% disclosure",
+       "after": "% + $ total cost reporting"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "fintrac-beneficial-ownership-25",
@@ -321,7 +557,31 @@
      "business": "Demander la liste des propriétaires dès le départ.",
      "action": "Ajouter les déclarations de propriété effective aux dossiers d'entreprise."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2025-10-01",
+     "status": "in_force",
+     "source": {
+      "name": "FINTRAC",
+      "url": "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/bor-eng"
+     },
+     "i18n": {
+      "zh": {
+       "before": "25% beneficial ownership",
+       "after": " + Corporations Canada check, 30-day report"
+      },
+      "en": {
+       "before": "25% beneficial ownership",
+       "after": " + Corporations Canada check, 30-day report"
+      },
+      "fr": {
+       "before": "25% beneficial ownership",
+       "after": " + Corporations Canada check, 30-day report"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "fhsa-8000-40000",
@@ -358,7 +618,31 @@
      "business": "Ouvrir avant la fin d'année protège les droits de 8 000 $ de l'année.",
      "action": "Rappeler aux clients admissibles d'ouvrir avant le 2026-12-31."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-02-02",
+     "status": "in_force",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "FHSA in force",
+       "after": "$8,000/yr, $40,000 lifetime (CRA page)"
+      },
+      "en": {
+       "before": "FHSA in force",
+       "after": "$8,000/yr, $40,000 lifetime (CRA page)"
+      },
+      "fr": {
+       "before": "FHSA in force",
+       "after": "$8,000/yr, $40,000 lifetime (CRA page)"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "rrsp-2026-limit-33810",
@@ -395,7 +679,31 @@
      "business": "Revue des droits en janvier et cotisations avant mars.",
      "action": "Vérifier les droits REER sur l'avis de cotisation."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2025 RRSP limit $32,490",
+       "after": "2026 RRSP limit $33,810"
+      },
+      "en": {
+       "before": "2025 RRSP limit $32,490",
+       "after": "2026 RRSP limit $33,810"
+      },
+      "fr": {
+       "before": "2025 RRSP limit $32,490",
+       "after": "2026 RRSP limit $33,810"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "rdsp-grant-bond-limits",
@@ -432,7 +740,31 @@
      "business": "Beaucoup ignorent que le bon est versé sans cotiser.",
      "action": "Repérer les familles admissibles sans REEI."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "ESDC",
+      "url": "https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2025 income thresholds",
+       "after": "2026: grant full ≤$117,045, bond full ≤$38,237"
+      },
+      "en": {
+       "before": "2025 income thresholds",
+       "after": "2026: grant full ≤$117,045, bond full ≤$38,237"
+      },
+      "fr": {
+       "before": "2025 income thresholds",
+       "after": "2026: grant full ≤$117,045, bond full ≤$38,237"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "resp-cesg-qesi-30pct",
@@ -469,7 +801,31 @@
      "business": "Une subvention de 30 % parle aux parents.",
      "action": "Vérifier la participation IQEE des promoteurs actuels."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2007-02-21",
+     "status": "in_force",
+     "source": {
+      "name": "CRA / Revenu Québec",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "CESG 20% only",
+       "after": "CESG 20% + QESI 10%"
+      },
+      "en": {
+       "before": "CESG 20% only",
+       "after": "CESG 20% + QESI 10%"
+      },
+      "fr": {
+       "before": "CESG 20% only",
+       "after": "CESG 20% + QESI 10%"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "quebec-lif-55-no-cap-2025",
@@ -506,7 +862,31 @@
      "business": "Plus de flexibilité dès 55 ans; revoir les plans de revenu.",
      "action": "Revoir la stratégie de retrait des clients FRV de 55 ans et plus."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2025-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Retraite Québec",
+      "url": "https://www.retraitequebec.gouv.qc.ca/en/flash-retirement/flash-retirement-capsule-41"
+     },
+     "i18n": {
+      "zh": {
+       "before": "LIF max withdrawal at all ages",
+       "after": "No LIF cap from age 55"
+      },
+      "en": {
+       "before": "LIF max withdrawal at all ages",
+       "after": "No LIF cap from age 55"
+      },
+      "fr": {
+       "before": "LIF max withdrawal at all ages",
+       "after": "No LIF cap from age 55"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "federal-tax-2026-brackets",
@@ -541,7 +921,31 @@
      "business": "Le taux marginal guide REER contre CELI.",
      "action": "Revoir le moment des déductions REER."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2025 indexed brackets",
+       "after": "2026: 14% to $58,523, BPA max $16,452"
+      },
+      "en": {
+       "before": "2025 indexed brackets",
+       "after": "2026: 14% to $58,523, BPA max $16,452"
+      },
+      "fr": {
+       "before": "2025 indexed brackets",
+       "after": "2026: 14% to $58,523, BPA max $16,452"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "quebec-tax-2026-brackets-qpp",
@@ -576,7 +980,31 @@
      "business": "Le taux marginal combiné fédéral-Québec est central à Montréal.",
      "action": "Calculer le taux combiné avant l'ordre des cotisations."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Revenu Québec",
+      "url": "https://www.revenuquebec.ca/en/citizens/your-situation/new-residents/the-quebec-tax-system/income-tax-rates/"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2025 indexed brackets",
+       "after": "2026: 14% to $54,345, QPP 6.30%"
+      },
+      "en": {
+       "before": "2025 indexed brackets",
+       "after": "2026: 14% to $54,345, QPP 6.30%"
+      },
+      "fr": {
+       "before": "2025 indexed brackets",
+       "after": "2026: 14% to $54,345, QPP 6.30%"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "capital-gains-inclusion-half",
@@ -613,7 +1041,53 @@
      "business": "Décisions de vente hors enregistré à 50 %.",
      "action": "Mettre à jour les documents mentionnant les deux tiers."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2024-06-25",
+     "status": "proposed",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/rental-income/capital-cost-allowance-rental-property/determining-capital-cost-property-special-situations.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "50% inclusion",
+       "after": "Proposed 2/3 inclusion (never in force)"
+      },
+      "en": {
+       "before": "50% inclusion",
+       "after": "Proposed 2/3 inclusion (never in force)"
+      },
+      "fr": {
+       "before": "50% inclusion",
+       "after": "Proposed 2/3 inclusion (never in force)"
+      }
+     }
+    },
+    {
+     "date": "2025-03-21",
+     "status": "in_force",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/rental-income/capital-cost-allowance-rental-property/determining-capital-cost-property-special-situations.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "Proposed 2/3",
+       "after": "50% inclusion maintained"
+      },
+      "en": {
+       "before": "Proposed 2/3",
+       "after": "50% inclusion maintained"
+      },
+      "fr": {
+       "before": "Proposed 2/3",
+       "after": "50% inclusion maintained"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "small-business-deduction-9pct",
@@ -648,7 +1122,31 @@
      "business": "Avantage réel, mais le revenu passif peut l'éroder.",
      "action": "Vérifier le revenu passif des clients entreprises."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-10-21",
+     "status": "in_force",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html?0a456439_page=1&c291ae1f_page=3"
+     },
+     "i18n": {
+      "zh": {
+       "before": "SBD 19% / $500,000 limit",
+       "after": "9% federal net rate confirmed"
+      },
+      "en": {
+       "before": "SBD 19% / $500,000 limit",
+       "after": "9% federal net rate confirmed"
+      },
+      "fr": {
+       "before": "SBD 19% / $500,000 limit",
+       "after": "9% federal net rate confirmed"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "corporate-life-insurance-cda",
@@ -683,7 +1181,31 @@
      "business": "Outil central de succession pour propriétaires d'entreprise.",
      "action": "Vérifier les soldes CDC et PBR des polices."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-12-20",
+     "status": "in_force",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "CDA rules (ITA 89(1), 83(2))",
+       "after": "Current CRA folio guidance"
+      },
+      "en": {
+       "before": "CDA rules (ITA 89(1), 83(2))",
+       "after": "Current CRA folio guidance"
+      },
+      "fr": {
+       "before": "CDA rules (ITA 89(1), 83(2))",
+       "after": "Current CRA folio guidance"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "lcge-2026-1275000",
@@ -720,7 +1242,53 @@
      "business": "Planifier l'admissibilité des actions des années avant la vente.",
      "action": "Commencer les revues d'admissibilité tôt."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2024-06-25",
+     "status": "announced",
+     "source": {
+      "name": "Finance Canada",
+      "url": "https://www.canada.ca/en/department-finance/services/publications/federal-tax-expenditures/2026/part-2.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "LCGE (prior limit)",
+       "after": "$1,250,000"
+      },
+      "en": {
+       "before": "LCGE (prior limit)",
+       "after": "$1,250,000"
+      },
+      "fr": {
+       "before": "LCGE (prior limit)",
+       "after": "$1,250,000"
+      }
+     }
+    },
+    {
+     "date": "2026-03-26",
+     "status": "in_force",
+     "source": {
+      "name": "Finance Canada",
+      "url": "https://www.canada.ca/en/department-finance/services/publications/federal-tax-expenditures/2026/part-2.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "$1,250,000",
+       "after": "2026 indexed $1,275,000"
+      },
+      "en": {
+       "before": "$1,250,000",
+       "after": "2026 indexed $1,275,000"
+      },
+      "fr": {
+       "before": "$1,250,000",
+       "after": "2026 indexed $1,275,000"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "ccb-2026-27-maximums",
@@ -757,7 +1325,31 @@
      "business": "L'ACE peut alimenter le REEE automatiquement.",
      "action": "Rappeler de produire la déclaration à temps."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2025–26 CCB amounts",
+       "after": "$8,157 / $6,883 maximums"
+      },
+      "en": {
+       "before": "2025–26 CCB amounts",
+       "after": "$8,157 / $6,883 maximums"
+      },
+      "fr": {
+       "before": "2025–26 CCB amounts",
+       "after": "$8,157 / $6,883 maximums"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "quebec-family-allowance-2026",
@@ -794,7 +1386,31 @@
      "business": "Avec l'ACE, peut financer le REEE.",
      "action": "Rappeler de produire la déclaration du Québec."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Retraite Québec",
+      "url": "https://www.retraitequebec.gouv.qc.ca/en/citizens/children/family-allowance"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2025 amounts",
+       "after": "2026 max $3,068/child"
+      },
+      "en": {
+       "before": "2025 amounts",
+       "after": "2026 max $3,068/child"
+      },
+      "fr": {
+       "before": "2025 amounts",
+       "after": "2026 max $3,068/child"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "oas-gis-2026-q4-recovery",
@@ -832,7 +1448,53 @@
      "business": "Les retraits FERR peuvent déclencher la récupération; le CELI non.",
      "action": "Structurer le revenu de retraite autour du seuil."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-07-01",
+     "status": "in_force",
+     "source": {
+      "name": "ESDC / Service Canada",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "Prior recovery threshold",
+       "after": "Recovery from $93,454 (15%)"
+      },
+      "en": {
+       "before": "Prior recovery threshold",
+       "after": "Recovery from $93,454 (15%)"
+      },
+      "fr": {
+       "before": "Prior recovery threshold",
+       "after": "Recovery from $93,454 (15%)"
+      }
+     }
+    },
+    {
+     "date": "2026-10-01",
+     "status": "in_force",
+     "source": {
+      "name": "ESDC / Service Canada",
+      "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "Q3 2026 amounts",
+       "after": "OAS max $762.50 / $838.75"
+      },
+      "en": {
+       "before": "Q3 2026 amounts",
+       "after": "OAS max $762.50 / $838.75"
+      },
+      "fr": {
+       "before": "Q3 2026 amounts",
+       "after": "OAS max $762.50 / $838.75"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "cpp-qpp-2026-parameters",
@@ -869,7 +1531,31 @@
      "business": "Peu touchent le maximum; REER/CELI comblent l'écart.",
      "action": "Montrer l'estimation RPC/RRQ avant de chiffrer l'épargne."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "ESDC / Retraite Québec",
+      "url": "https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/quebec-pension-plan-figures"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2025 MPE $71,300",
+       "after": "2026 MPE $74,600, max at 65 $1,507.65"
+      },
+      "en": {
+       "before": "2025 MPE $71,300",
+       "after": "2026 MPE $74,600, max at 65 $1,507.65"
+      },
+      "fr": {
+       "before": "2025 MPE $71,300",
+       "after": "2026 MPE $74,600, max at 65 $1,507.65"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "qpp-additional-plan-3333",
@@ -906,7 +1592,31 @@
      "business": "Les jeunes gagnent plus que les quasi-retraités.",
      "action": "Estimer le gain réel selon l'âge."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2019-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "Retraite Québec",
+      "url": "https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/additional-plan"
+     },
+     "i18n": {
+      "zh": {
+       "before": "25% replacement",
+       "after": "Additional plan toward 33.33%"
+      },
+      "en": {
+       "before": "25% replacement",
+       "after": "Additional plan toward 33.33%"
+      },
+      "fr": {
+       "before": "25% replacement",
+       "after": "Additional plan toward 33.33%"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "financial-calendar-2026-27",
@@ -945,7 +1655,53 @@
      "action": "Alerter les clients CELIAPP/REEI pour le 31 décembre."
     }
    },
-   "deadline": "2026-12-31"
+   "deadline": "2026-12-31",
+   "history": [
+    {
+     "date": "2026-12-31",
+     "status": "announced",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2026 FHSA/RDSP year",
+       "after": "Deadline 2026-12-31"
+      },
+      "en": {
+       "before": "2026 FHSA/RDSP year",
+       "after": "Deadline 2026-12-31"
+      },
+      "fr": {
+       "before": "2026 FHSA/RDSP year",
+       "after": "Deadline 2026-12-31"
+      }
+     }
+    },
+    {
+     "date": "2027-03-01",
+     "status": "announced",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2026 RRSP year",
+       "after": "Deadline 2027-03-01"
+      },
+      "en": {
+       "before": "2026 RRSP year",
+       "after": "Deadline 2027-03-01"
+      },
+      "fr": {
+       "before": "2026 RRSP year",
+       "after": "Deadline 2027-03-01"
+      }
+     }
+    }
+   ]
   },
   {
    "id": "dpsp-rpp-limits-2026",
@@ -982,7 +1738,31 @@
      "business": "Les régimes d'employeur réduisent les droits REER; vérifier la case 52 du T4.",
      "action": "Revoir le facteur d'équivalence avant de cotiser au REER."
     }
-   }
+   },
+   "history": [
+    {
+     "date": "2026-01-01",
+     "status": "in_force",
+     "source": {
+      "name": "CRA",
+      "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html"
+     },
+     "i18n": {
+      "zh": {
+       "before": "2025 DPSP $16,905 / MP $33,810",
+       "after": "2026 DPSP $17,695 / MP $35,390"
+      },
+      "en": {
+       "before": "2025 DPSP $16,905 / MP $33,810",
+       "after": "2026 DPSP $17,695 / MP $35,390"
+      },
+      "fr": {
+       "before": "2025 DPSP $16,905 / MP $33,810",
+       "after": "2026 DPSP $17,695 / MP $35,390"
+      }
+     }
+    }
+   ]
   }
  ],
  "updated": "2026-12-20"
