@@ -1,1 +1,989 @@
-{"policies":[{"accounts":["TFSA"],"category":"registered-accounts","effective":"2027-01-01","i18n":{"en":{"action":"After 2027-01-01, have clients verify CRA room before contributing; do not use 2027 room in 2026.","business":"A natural January touchpoint to review TFSA room, automatic contributions and beneficiary designations; excess contributions remain taxable monthly.","change":"CRA announced on 2026-12-01 that the 2027 TFSA dollar limit will be $7,500, up from $7,000 in 2024–2026. New room is added on 2027-01-01.","licence":"No licence change; representatives must still recommend TFSA holdings within their registration.","title":"2027 TFSA dollar limit rises to $7,500"},"fr":{"action":"Après le 2027-01-01, vérifier les droits ARC avant de cotiser; ne pas utiliser les droits 2027 en 2026.","business":"Occasion en janvier de revoir les droits CELI, les cotisations automatiques et les bénéficiaires; les cotisations excédentaires restent imposables chaque mois.","change":"L'ARC a annoncé le 2026-12-01 que le plafond CELI 2027 sera de 7 500 $, contre 7 000 $ en 2024–2026. Les nouveaux droits s'ajoutent le 2027-01-01.","licence":"Aucun changement de permis; les représentants restent limités à leur inscription.","title":"Plafond CELI 2027 porté à 7 500 $"},"zh":{"action":"2027-01-01后提醒客户核对CRA空间再供款；不要在2026年提前使用2027额度。","business":"年初是给客户复核TFSA空间、自动供款和受益人安排的天然触点；超额供款仍按月征税。","change":"CRA于2026-12-01宣布：2027年TFSA dollar limit为$7,500，高于2024–2026年的$7,000。新增额度2027-01-01才计入供款空间。","licence":"不改变执照要求；基金/保险代表仍须在注册范围内推荐TFSA内产品。","title":"2027年TFSA年度额度升至 $7,500"}},"id":"tfsa-2027-limit-7500","published":"2026-12-01","source":{"name":"CRA","url":"https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/whats-new.html"},"status":"announced"},{"accounts":["RESP"],"category":"registered-accounts","effective":"2027-01-01","i18n":{"en":{"action":"Keep tuition and living-expense records; confirm with the promoter before planning annual EAPs near or above $30,225.","business":"Families with a child starting post-secondary in 2027 can plan EAP timing and keep expense records to avoid delays on large withdrawals.","change":"CRA updated RESP Bulletin No. 1R3: the 2027 annual EAP threshold is $30,225. It is an administrative review threshold, not a withdrawal cap; above it the promoter must assess reasonableness of expenses. First-13-weeks limits ($8,000 full-time / $4,000 part-time) are unchanged.","licence":"No licence change; RESP sales still require proper registration, and in Quebec check QESI participation.","title":"2027 RESP educational assistance payment (EAP) annual threshold: $30,225"},"fr":{"action":"Conserver les reçus; confirmer avec le promoteur avant des PAE annuels près ou au-delà de 30 225 $.","business":"Les familles dont l'enfant commence des études postsecondaires en 2027 peuvent planifier les PAE et conserver les pièces justificatives.","change":"L'ARC a mis à jour le bulletin REEE n° 1R3 : le seuil annuel des paiements d'aide aux études (PAE) pour 2027 est de 30 225 $. C'est un seuil d'examen administratif, pas un plafond de retrait; au-delà, le promoteur doit évaluer le caractère raisonnable des dépenses. Les limites des 13 premières semaines (8 000 $ temps plein / 4 000 $ temps partiel) sont inchangées.","licence":"Aucun changement de permis; la vente de REEE exige toujours l'inscription appropriée et, au Québec, la participation à l'IQEE.","title":"Seuil annuel des PAE du REEE 2027 : 30 225 $"},"zh":{"action":"提醒客户保留学费/住宿等凭证；计划单年EAP接近或超过$30,225时提前与promoter确认。","business":"有孩子2027年入学的家庭可提前规划EAP提取节奏与费用凭证，避免大额提取被要求补材料。","change":"CRA更新RESP Bulletin No. 1R3：2027年EAP年度门槛为$30,225。这是行政审查门槛，不是提款上限；超过门槛时promoter须判断费用是否合理。前13周全日制$8,000/非全日制$4,000上限不变。","licence":"不改变执照要求；涉及RESP销售仍须相应注册，魁省另注意QESI参与机构。","title":"2027年RESP教育援助金(EAP)年度门槛 $30,225"}},"id":"resp-eap-threshold-2027-30225","published":"2026-12-01","source":{"name":"CRA RESP Bulletin No. 1R3","url":"https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/resp-bulletin-1.html"},"status":"announced"},{"accounts":["RRSP","RRIF"],"category":"retirement","deadline":"2027-01-08","effective":null,"i18n":{"en":{"action":"Serve age-71 clients under current rules; monitor consultation results and legislation before updating retirement-income scripts.","business":"Clients turning 71 must still convert under today's rules; do not delay RRIF or annuity decisions based on the proposal.","change":"Budget 2026 states the intention to merge core RRSP and RRIF features into a single \"RRSP for life\", removing the age-71 RRIF conversion while keeping minimum withdrawals after 71; successor-holder details are under consultation, with written submissions due 2027-01-08. Not yet law; no start date.","licence":"No current licence or sales-rule change; product and paperwork processes may change if legislated.","title":"RRSP/RRIF merger (\"RRSP for life\") consultation open until 2027-01-08"},"fr":{"action":"Appliquer les règles actuelles aux clients de 71 ans; suivre la consultation et le projet de loi avant de mettre à jour les discours de revenu de retraite.","business":"Les clients de 71 ans doivent toujours convertir selon les règles actuelles; ne pas retarder les décisions FERR ou rente en raison de la proposition.","change":"Le budget 2026 annonce l'intention de fusionner les principales caractéristiques du REER et du FERR en un « REER à vie », éliminant la conversion à 71 ans tout en maintenant les retraits minimums après 71 ans; les détails sur le titulaire successeur sont en consultation, mémoires écrits jusqu'au 2027-01-08. Pas encore une loi; aucune date d'entrée en vigueur.","licence":"Aucun changement actuel de permis ou de règles de vente; les processus pourraient changer si la mesure est adoptée.","title":"Fusion REER/FERR (« REER à vie ») : consultation jusqu'au 2027-01-08"},"zh":{"action":"按现行规则服务71岁客户；关注征求意见结果与后续立法，再更新退休收入话术。","business":"临近71岁客户仍须按现行规则转换；不要以提案为由推迟RRIF转换或年金决策。","change":"2026联邦预算提出意向：合并RRSP与RRIF核心功能为单一“RRSP for life”，取消71岁转RRIF要求，71岁后最低提取保留；配偶successor holder等细节征求意见，书面意见截止2027-01-08。尚未立法，无生效日期。","licence":"现阶段不改变执照或销售规则；立法后产品与文件流程可能调整。","title":"RRSP/RRIF合并（RRSP for life）提案征求意见至2027-01-08"}},"id":"rrsp-rrif-merger-consultation-2027-01-08","published":"2026-11-05","source":{"name":"Budget 2026 — Tax measures: Supplementary information","url":"https://budget.canada.ca/2026/report-rapport/tm-mf-en.html"},"status":"consultation"}],"updated":"2026-12-20"}
+{
+ "policies": [
+  {
+   "accounts": [
+    "TFSA"
+   ],
+   "category": "registered-accounts",
+   "effective": "2027-01-01",
+   "i18n": {
+    "en": {
+     "action": "After 2027-01-01, have clients verify CRA room before contributing; do not use 2027 room in 2026.",
+     "business": "A natural January touchpoint to review TFSA room, automatic contributions and beneficiary designations; excess contributions remain taxable monthly.",
+     "change": "CRA announced on 2026-12-01 that the 2027 TFSA dollar limit will be $7,500, up from $7,000 in 2024–2026. New room is added on 2027-01-01.",
+     "licence": "No licence change; representatives must still recommend TFSA holdings within their registration.",
+     "title": "2027 TFSA dollar limit rises to $7,500"
+    },
+    "fr": {
+     "action": "Après le 2027-01-01, vérifier les droits ARC avant de cotiser; ne pas utiliser les droits 2027 en 2026.",
+     "business": "Occasion en janvier de revoir les droits CELI, les cotisations automatiques et les bénéficiaires; les cotisations excédentaires restent imposables chaque mois.",
+     "change": "L'ARC a annoncé le 2026-12-01 que le plafond CELI 2027 sera de 7 500 $, contre 7 000 $ en 2024–2026. Les nouveaux droits s'ajoutent le 2027-01-01.",
+     "licence": "Aucun changement de permis; les représentants restent limités à leur inscription.",
+     "title": "Plafond CELI 2027 porté à 7 500 $"
+    },
+    "zh": {
+     "action": "2027-01-01后提醒客户核对CRA空间再供款；不要在2026年提前使用2027额度。",
+     "business": "年初是给客户复核TFSA空间、自动供款和受益人安排的天然触点；超额供款仍按月征税。",
+     "change": "CRA于2026-12-01宣布：2027年TFSA dollar limit为$7,500，高于2024–2026年的$7,000。新增额度2027-01-01才计入供款空间。",
+     "licence": "不改变执照要求；基金/保险代表仍须在注册范围内推荐TFSA内产品。",
+     "title": "2027年TFSA年度额度升至 $7,500"
+    }
+   },
+   "id": "tfsa-2027-limit-7500",
+   "published": "2026-12-01",
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/whats-new.html"
+   },
+   "status": "announced"
+  },
+  {
+   "accounts": [
+    "RESP"
+   ],
+   "category": "registered-accounts",
+   "effective": "2027-01-01",
+   "i18n": {
+    "en": {
+     "action": "Keep tuition and living-expense records; confirm with the promoter before planning annual EAPs near or above $30,225.",
+     "business": "Families with a child starting post-secondary in 2027 can plan EAP timing and keep expense records to avoid delays on large withdrawals.",
+     "change": "CRA updated RESP Bulletin No. 1R3: the 2027 annual EAP threshold is $30,225. It is an administrative review threshold, not a withdrawal cap; above it the promoter must assess reasonableness of expenses. First-13-weeks limits ($8,000 full-time / $4,000 part-time) are unchanged.",
+     "licence": "No licence change; RESP sales still require proper registration, and in Quebec check QESI participation.",
+     "title": "2027 RESP educational assistance payment (EAP) annual threshold: $30,225"
+    },
+    "fr": {
+     "action": "Conserver les reçus; confirmer avec le promoteur avant des PAE annuels près ou au-delà de 30 225 $.",
+     "business": "Les familles dont l'enfant commence des études postsecondaires en 2027 peuvent planifier les PAE et conserver les pièces justificatives.",
+     "change": "L'ARC a mis à jour le bulletin REEE n° 1R3 : le seuil annuel des paiements d'aide aux études (PAE) pour 2027 est de 30 225 $. C'est un seuil d'examen administratif, pas un plafond de retrait; au-delà, le promoteur doit évaluer le caractère raisonnable des dépenses. Les limites des 13 premières semaines (8 000 $ temps plein / 4 000 $ temps partiel) sont inchangées.",
+     "licence": "Aucun changement de permis; la vente de REEE exige toujours l'inscription appropriée et, au Québec, la participation à l'IQEE.",
+     "title": "Seuil annuel des PAE du REEE 2027 : 30 225 $"
+    },
+    "zh": {
+     "action": "提醒客户保留学费/住宿等凭证；计划单年EAP接近或超过$30,225时提前与promoter确认。",
+     "business": "有孩子2027年入学的家庭可提前规划EAP提取节奏与费用凭证，避免大额提取被要求补材料。",
+     "change": "CRA更新RESP Bulletin No. 1R3：2027年EAP年度门槛为$30,225。这是行政审查门槛，不是提款上限；超过门槛时promoter须判断费用是否合理。前13周全日制$8,000/非全日制$4,000上限不变。",
+     "licence": "不改变执照要求；涉及RESP销售仍须相应注册，魁省另注意QESI参与机构。",
+     "title": "2027年RESP教育援助金(EAP)年度门槛 $30,225"
+    }
+   },
+   "id": "resp-eap-threshold-2027-30225",
+   "published": "2026-12-01",
+   "source": {
+    "name": "CRA RESP Bulletin No. 1R3",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/bulletins/resp-bulletin-1.html"
+   },
+   "status": "announced"
+  },
+  {
+   "accounts": [
+    "RRSP",
+    "RRIF"
+   ],
+   "category": "retirement",
+   "deadline": "2027-01-08",
+   "effective": null,
+   "i18n": {
+    "en": {
+     "action": "Serve age-71 clients under current rules; monitor consultation results and legislation before updating retirement-income scripts.",
+     "business": "Clients turning 71 must still convert under today's rules; do not delay RRIF or annuity decisions based on the proposal.",
+     "change": "Budget 2026 states the intention to merge core RRSP and RRIF features into a single \"RRSP for life\", removing the age-71 RRIF conversion while keeping minimum withdrawals after 71; successor-holder details are under consultation, with written submissions due 2027-01-08. Not yet law; no start date.",
+     "licence": "No current licence or sales-rule change; product and paperwork processes may change if legislated.",
+     "title": "RRSP/RRIF merger (\"RRSP for life\") consultation open until 2027-01-08"
+    },
+    "fr": {
+     "action": "Appliquer les règles actuelles aux clients de 71 ans; suivre la consultation et le projet de loi avant de mettre à jour les discours de revenu de retraite.",
+     "business": "Les clients de 71 ans doivent toujours convertir selon les règles actuelles; ne pas retarder les décisions FERR ou rente en raison de la proposition.",
+     "change": "Le budget 2026 annonce l'intention de fusionner les principales caractéristiques du REER et du FERR en un « REER à vie », éliminant la conversion à 71 ans tout en maintenant les retraits minimums après 71 ans; les détails sur le titulaire successeur sont en consultation, mémoires écrits jusqu'au 2027-01-08. Pas encore une loi; aucune date d'entrée en vigueur.",
+     "licence": "Aucun changement actuel de permis ou de règles de vente; les processus pourraient changer si la mesure est adoptée.",
+     "title": "Fusion REER/FERR (« REER à vie ») : consultation jusqu'au 2027-01-08"
+    },
+    "zh": {
+     "action": "按现行规则服务71岁客户；关注征求意见结果与后续立法，再更新退休收入话术。",
+     "business": "临近71岁客户仍须按现行规则转换；不要以提案为由推迟RRIF转换或年金决策。",
+     "change": "2026联邦预算提出意向：合并RRSP与RRIF核心功能为单一“RRSP for life”，取消71岁转RRIF要求，71岁后最低提取保留；配偶successor holder等细节征求意见，书面意见截止2027-01-08。尚未立法，无生效日期。",
+     "licence": "现阶段不改变执照或销售规则；立法后产品与文件流程可能调整。",
+     "title": "RRSP/RRIF合并（RRSP for life）提案征求意见至2027-01-08"
+    }
+   },
+   "id": "rrsp-rrif-merger-consultation-2027-01-08",
+   "published": "2026-11-05",
+   "source": {
+    "name": "Budget 2026 — Tax measures: Supplementary information",
+    "url": "https://budget.canada.ca/2026/report-rapport/tm-mf-en.html"
+   },
+   "status": "consultation"
+  },
+  {
+   "id": "chambre-assurance-recognition-2026",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2026-07-03",
+   "effective": "2026-07-04",
+   "source": {
+    "name": "AMF",
+    "url": "https://lautorite.qc.ca/en/general-public/media-centre/news/fiche-dactualites/recognition-of-the-chambre-de-lassurance-amf-announces-effective-date-for-recognition-order-and-amendments-for-ciro"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省Chambre de l'assurance认可令2026-07-04生效",
+     "change": "CSF与ChAD合并成立Chambre de l'assurance，负责继续教育、职业道德与纪律，覆盖寿险健康险、团体险、财务规划（道德纪律）、财产险代理经纪、理赔师6类从业者。同日共同基金代表监管转CIRO、奖学金计划代表转AMF。",
+     "licence": "保险代表的道德纪律与继续教育归新Chambre；基金代表另归CIRO，双执照要分清两套监管。",
+     "business": "客户问谁监管你时可一句话讲清；名片网站上的旧CSF表述要更新。",
+     "action": "检查对外资料把CSF更新为Chambre de l'assurance，并确认继续教育账户迁移无误。"
+    },
+    "en": {
+     "title": "Quebec Chambre de l'assurance recognition effective 2026-07-04",
+     "change": "CSF and ChAD merged into the Chambre de l'assurance, responsible for continuing education, ethics and discipline for six categories including life and health, group insurance and financial planning (ethics/discipline). Mutual fund representatives moved to CIRO the same day.",
+     "licence": "Insurance ethics/discipline and CE sit with the new Chambre; fund representatives sit with CIRO. Dual licensees must track both.",
+     "business": "A clear one-line answer when clients ask who regulates you; old CSF references need updating.",
+     "action": "Update client-facing materials from CSF to Chambre de l'assurance and confirm CE records migrated."
+    },
+    "fr": {
+     "title": "Reconnaissance de la Chambre de l'assurance le 2026-07-04",
+     "change": "La CSF et la ChAD ont fusionné pour former la Chambre de l'assurance, responsable de la formation continue, de la déontologie et de la discipline pour six catégories. Les représentants en fonds communs relèvent désormais de l'OCRI.",
+     "licence": "Déontologie et formation en assurance : nouvelle Chambre; fonds communs : OCRI. Double permis, double suivi.",
+     "business": "Réponse claire sur votre encadrement; mettre à jour les anciennes mentions CSF.",
+     "action": "Remplacer CSF par Chambre de l'assurance dans vos documents et vérifier vos dossiers de formation."
+    }
+   }
+  },
+  {
+   "id": "quebec-insurance-ce-30-pdu",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2026-12-20",
+   "effective": "2025-12-01",
+   "source": {
+    "name": "Chambre de l'assurance",
+    "url": "https://www.chambresf.com/en/members-industry/members-chambre/guide-compulsory-professional-development"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省人身保险代表继续教育：每2年30 PDU",
+     "change": "每2年周期（奇数年12月1日至两年后11月30日）单领域须30 PDU：通识10+合规道德10+专项10，多一领域多10专项。每4年合规类须含3 PDU Chambre必修课。证书保留至周期后24个月，审计30天内提供。",
+     "licence": "未修满视为不合规，AMF可能暂停证书；当前周期至2027-11-30。",
+     "business": "提前排课避免年底抢课；必修合规课别拖到最后。",
+     "action": "现在查PDU余额，缺口排进2027年上半年。"
+    },
+    "en": {
+     "title": "Quebec insurance CE: 30 PDU every two years",
+     "change": "Each two-year cycle (Dec 1 of an odd year to Nov 30 two years later) requires 30 PDU for one field: 10 general + 10 compliance/ethics + 10 specialty; each extra field adds 10. Every four years, 3 compliance PDU must be the Chambre mandatory course.",
+     "licence": "Falling short is non-compliance and AMF may suspend the certificate; current cycle ends 2027-11-30.",
+     "business": "Plan courses early instead of scrambling at cycle-end.",
+     "action": "Check your PDU balance now and schedule any gap in early 2027."
+    },
+    "fr": {
+     "title": "Formation continue en assurance au Québec : 30 UFC par 2 ans",
+     "change": "Chaque cycle de deux ans exige 30 UFC pour un domaine : 10 générales + 10 conformité/déontologie + 10 spécialisées; chaque domaine additionnel ajoute 10. Aux quatre ans, 3 UFC de conformité doivent provenir du cours obligatoire de la Chambre.",
+     "licence": "Un manque peut mener à une suspension par l'AMF; le cycle actuel se termine le 2027-11-30.",
+     "business": "Planifier tôt évite la course de fin de cycle.",
+     "action": "Vérifiez votre solde d'UFC et planifiez le manque au début de 2027."
+    }
+   }
+  },
+  {
+   "id": "ccir-cisro-ivic-guidance-2025",
+   "category": "insurance-regulation",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2025-11-19",
+   "effective": null,
+   "source": {
+    "name": "CCIR / CISRO",
+    "url": "https://www.ccir-ccrra.org/Documents/View/4005"
+   },
+   "i18n": {
+    "zh": {
+     "title": "CCIR/CISRO全国统一分离基金（IVIC）指引",
+     "change": "2025-11-19发布最终指引，规定保险公司与中介在分离基金设计、销售、服务上的全国一致预期，建立在公平待客与激励管理指引之上；各省按本地制度落实，无单一全国生效日。",
+     "licence": "卖分离基金要按IVIC指引做需求分析、披露保证与费用、持续服务。",
+     "business": "分离基金与共同基金的销售标准趋同，话术要讲清保证成本。",
+     "action": "复核分离基金销售流程与披露文件是否符合指引。"
+    },
+    "en": {
+     "title": "CCIR/CISRO harmonized segregated fund (IVIC) guidance",
+     "change": "Final guidance issued 2025-11-19 sets national expectations for insurers and intermediaries on IVIC design, sales and servicing, building on fair-treatment and incentive-management guidance; provinces implement locally.",
+     "licence": "Seg-fund sales must meet IVIC expectations on needs analysis, guarantee/cost disclosure and ongoing service.",
+     "business": "Seg funds and mutual funds face converging sales standards; explain guarantee costs clearly.",
+     "action": "Review your seg-fund sales process and disclosure against the guidance."
+    },
+    "fr": {
+     "title": "Lignes directrices harmonisées CCIR/OCRA sur les fonds distincts (CRIV)",
+     "change": "Publiées le 2025-11-19, elles fixent des attentes nationales sur la conception, la vente et le service des CRIV; mise en œuvre par province.",
+     "licence": "La vente de fonds distincts doit respecter l'analyse des besoins et la divulgation des garanties et frais.",
+     "business": "Normes de vente convergentes avec les fonds communs; expliquer le coût des garanties.",
+     "action": "Revoir votre processus de vente de fonds distincts."
+    }
+   }
+  },
+  {
+   "id": "ciro-quebec-mutual-fund-2026",
+   "category": "fund-regulation",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2026-07-03",
+   "effective": "2026-07-04",
+   "source": {
+    "name": "CIRO",
+    "url": "http://www.ciro.ca/firms/quebec-mutual-fund-dealers"
+   },
+   "i18n": {
+    "zh": {
+     "title": "CIRO接管魁省共同基金代表监管（2026-07-04）",
+     "change": "CIRO成为魁省共同基金经销商及代表单一监管联系点，负责继续教育、投诉处理、执法三项，职责自Chambre与AMF转入。",
+     "licence": "基金执照的CE、投诉、纪律归CIRO；CE学分问题先找所属经销商。",
+     "business": "双执照顾问现在面对AMF/Chambre（保险）+CIRO（基金）两套规则。",
+     "action": "确认经销商已把你的CE记录迁到CIRO体系。"
+    },
+    "en": {
+     "title": "CIRO takes over Quebec mutual fund representative oversight (2026-07-04)",
+     "change": "CIRO is now the single regulator for Quebec mutual fund dealers and representatives, covering continuing education, complaints and enforcement, transferred from the Chambre and AMF.",
+     "licence": "Fund-licence CE, complaints and discipline sit with CIRO; ask your dealer about CE credits.",
+     "business": "Dual licensees now answer to AMF/Chambre for insurance and CIRO for funds.",
+     "action": "Confirm your dealer migrated your CE records to CIRO."
+    },
+    "fr": {
+     "title": "L'OCRI supervise les représentants en fonds communs au Québec (2026-07-04)",
+     "change": "L'OCRI est le régulateur unique des courtiers et représentants en fonds communs au Québec : formation continue, plaintes et application.",
+     "licence": "Formation, plaintes et discipline des fonds : OCRI; voir votre courtier pour les crédits.",
+     "business": "Double permis : AMF/Chambre pour l'assurance, OCRI pour les fonds.",
+     "action": "Confirmer la migration de vos crédits de formation."
+    }
+   }
+  },
+  {
+   "id": "total-cost-reporting-2026",
+   "category": "fund-regulation",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2023-04-20",
+   "effective": "2026-01-01",
+   "source": {
+    "name": "CSA / CCIR",
+    "url": "https://nssc.novascotia.ca/sites/default/files/docs/2023-04-20%20CSA-CCIR%20News%20Release-Total%20Cost%20Reporting-230417.pdf"
+   },
+   "i18n": {
+    "zh": {
+     "title": "总成本报告TCR：2026年起基金费用百分比+美元双披露",
+     "change": "2026-01-01生效，首份增强年度报告覆盖截至2026-12-31年度，客户2027年初收到：每只基金持续成本百分比+全年持有基金/分离基金美元总成本。",
+     "licence": "经销商与保险公司须按NI 31-103/IVIC指引披露，顾问要能解释报告。",
+     "business": "客户第一次看到自己一年付了多少美元费用，主动讲解比被动答疑好。",
+     "action": "2027年初报告寄出前，先给大客户打预防针并准备解释话术。"
+    },
+    "en": {
+     "title": "Total cost reporting: fund costs in % and dollars from 2026",
+     "change": "Effective 2026-01-01; first enhanced annual report covers the year ending 2026-12-31, reaching clients in early 2027, showing each fund's ongoing cost % and total dollar cost of holding funds/seg funds.",
+     "licence": "Dealers and insurers disclose under NI 31-103 / IVIC guidance; advisors must be able to explain it.",
+     "business": "Clients will see their annual dollar cost for the first time; explain proactively.",
+     "action": "Prepare talking points before reports land in early 2027."
+    },
+    "fr": {
+     "title": "Rapport sur le coût total : frais en % et en dollars dès 2026",
+     "change": "En vigueur le 2026-01-01; premier rapport annuel bonifié pour l'année se terminant le 2026-12-31, reçu début 2027 : pourcentage par fonds et coût total en dollars.",
+     "licence": "Divulgation selon le Règlement 31-103 et les lignes CRIV; savoir l'expliquer.",
+     "business": "Les clients verront leur coût annuel en dollars; expliquer de façon proactive.",
+     "action": "Préparer vos explications avant l'envoi début 2027."
+    }
+   }
+  },
+  {
+   "id": "fintrac-beneficial-ownership-25",
+   "category": "fund-regulation",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2026-07-30",
+   "effective": "2025-10-01",
+   "source": {
+    "name": "FINTRAC",
+    "url": "https://fintrac-canafe.canada.ca/guidance-directives/client-clientele/bor-eng"
+   },
+   "i18n": {
+    "zh": {
+     "title": "FINTRAC受益所有权：25%门槛与公司数据库核查",
+     "change": "受益所有人指直接或间接拥有/控制实体至少25%的个人。2025-10-01起，高风险CBCA公司须查Corporations Canada数据库，重大差异30天内报告并保留回执。",
+     "licence": "开公司/信托账户必须取得并核实受益所有权信息，持续监测。",
+     "business": "企业客户开户资料要提前备齐受益人名单，避免开户卡住。",
+     "action": "企业客户档案补受益所有权声明并定期复核。"
+    },
+    "en": {
+     "title": "FINTRAC beneficial ownership: 25% threshold and registry checks",
+     "change": "A beneficial owner owns or controls at least 25% of an entity. Since 2025-10-01, high-risk CBCA corporations must be checked against the Corporations Canada database; material discrepancies reported within 30 days.",
+     "licence": "Corporate/trust accounts require beneficial-ownership information, verified and monitored.",
+     "business": "Ask business clients for ownership lists upfront to avoid onboarding delays.",
+     "action": "Add beneficial-ownership declarations to corporate files and review periodically."
+    },
+    "fr": {
+     "title": "Propriété effective CANAFE : seuil de 25 % et vérification au registre",
+     "change": "Un propriétaire effectif détient ou contrôle au moins 25 % d'une entité. Depuis le 2025-10-01, les sociétés LCSA à risque élevé doivent être vérifiées au registre de Corporations Canada; écarts importants signalés sous 30 jours.",
+     "licence": "Comptes de société/fiducie : obtenir et vérifier la propriété effective.",
+     "business": "Demander la liste des propriétaires dès le départ.",
+     "action": "Ajouter les déclarations de propriété effective aux dossiers d'entreprise."
+    }
+   }
+  },
+  {
+   "id": "fhsa-8000-40000",
+   "category": "registered-accounts",
+   "accounts": [
+    "FHSA"
+   ],
+   "status": "in_force",
+   "published": "2026-02-02",
+   "effective": null,
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/first-home-savings-account.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "FHSA：每年$8,000、终身$40,000，额度从开户年起算",
+     "change": "开户首年额度$8,000，此后每年新增$8,000，未用可结转（结转上限$8,000），终身限额$40,000。资格：加拿大居民、成年、首次购房者。额度不开户不累积。",
+     "licence": "不改变执照；推荐FHSA内产品仍须相应注册。",
+     "business": "年底前开户锁定当年$8,000额度是强触点，哪怕先不存钱。",
+     "action": "提醒符合资格客户2026-12-31前开户。"
+    },
+    "en": {
+     "title": "FHSA: $8,000/year, $40,000 lifetime, room starts at opening",
+     "change": "First-year room is $8,000, plus $8,000 each later year, carryforward capped at $8,000, lifetime limit $40,000. Eligibility: Canadian resident, adult, first-time home buyer. Room does not accrue before opening.",
+     "licence": "No licence change; product recommendations still need proper registration.",
+     "business": "Opening before year-end locks in that year's $8,000 even without contributing.",
+     "action": "Remind eligible clients to open before 2026-12-31."
+    },
+    "fr": {
+     "title": "CELIAPP : 8 000 $/an, 40 000 $ à vie, droits dès l'ouverture",
+     "change": "Droits de 8 000 $ la première année, puis 8 000 $ par an, report plafonné à 8 000 $, limite à vie de 40 000 $. Admissibilité : résident canadien, adulte, premier acheteur.",
+     "licence": "Aucun changement de permis.",
+     "business": "Ouvrir avant la fin d'année protège les droits de 8 000 $ de l'année.",
+     "action": "Rappeler aux clients admissibles d'ouvrir avant le 2026-12-31."
+    }
+   }
+  },
+  {
+   "id": "rrsp-2026-limit-33810",
+   "category": "registered-accounts",
+   "accounts": [
+    "RRSP"
+   ],
+   "status": "in_force",
+   "published": "2026-11-17",
+   "effective": "2026-01-01",
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/rrsps-related-plans/contributing-a-rrsp-prpp/contributions-affect-your-rrsp-prpp-deduction-limit.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "RRSP 2026年新额度：上年收入18%、上限$33,810",
+     "change": "2026年新增额度为上年赚取收入18%与$33,810较小者，减养老金调整，加未用结转。一般可供款至71岁那年12月31日；2026税年供款截止2027-03-01；超额超$2,000部分每月1%税。",
+     "licence": "不改变执照。",
+     "business": "年初复核额度、3月1日前补供款是固定服务节奏。",
+     "action": "帮客户查NOA上的RRSP额度再定供款。"
+    },
+    "en": {
+     "title": "RRSP 2026 new room: 18% of prior earnings, cap $33,810",
+     "change": "2026 new room is the lesser of 18% of prior-year earned income and $33,810, minus pension adjustment, plus carryforward. Contributions generally until Dec 31 of the year you turn 71; 2026 tax-year deadline 2027-03-01.",
+     "licence": "No licence change.",
+     "business": "January room reviews and pre-March top-ups are a natural service rhythm.",
+     "action": "Check clients' NOA RRSP room before contributing."
+    },
+    "fr": {
+     "title": "REER 2026 : 18 % du revenu gagné, plafond 33 810 $",
+     "change": "Nouveaux droits 2026 : le moindre de 18 % du revenu gagné de l'an passé et de 33 810 $, moins le facteur d'équivalence, plus les reports. Date limite pour 2026 : 2027-03-01.",
+     "licence": "Aucun changement de permis.",
+     "business": "Revue des droits en janvier et cotisations avant mars.",
+     "action": "Vérifier les droits REER sur l'avis de cotisation."
+    }
+   }
+  },
+  {
+   "id": "rdsp-grant-bond-limits",
+   "category": "registered-accounts",
+   "accounts": [
+    "RDSP"
+   ],
+   "status": "in_force",
+   "published": "2026-12-20",
+   "effective": null,
+   "source": {
+    "name": "ESDC",
+    "url": "https://www.canada.ca/en/employment-social-development/programs/disability/savings/how-much.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "RDSP：补助终身$70,000、债券$20,000、供款上限$200,000",
+     "change": "供款终身$200,000无年度上限。补助金每年最高$3,500、终身$70,000（2026年家庭收入≤$117,045时供$1,500拿满$3,500）。债券无需供款，每年最高$1,000、终身$20,000（收入≤$38,237拿满）。",
+     "licence": "不改变执照；受益人须符合残障税收抵免资格。",
+     "business": "有残障家人的家庭常不知道债券不用供款也有钱拿。",
+     "action": "筛查客户家庭是否有DTC资格成员未开RDSP。"
+    },
+    "en": {
+     "title": "RDSP: $70,000 grant, $20,000 bond, $200,000 contribution limit",
+     "change": "Lifetime contributions $200,000, no annual cap. Grant up to $3,500/year, $70,000 lifetime (contribute $1,500 to max it at 2026 family income ≤$117,045). Bond needs no contribution: up to $1,000/year, $20,000 lifetime (full amount at income ≤$38,237).",
+     "licence": "No licence change; beneficiary must be DTC-eligible.",
+     "business": "Many families don't know the bond pays without contributing.",
+     "action": "Screen client families for DTC-eligible members without an RDSP."
+    },
+    "fr": {
+     "title": "REEI : subvention 70 000 $, bon 20 000 $, cotisations 200 000 $",
+     "change": "Cotisations à vie de 200 000 $. Subvention jusqu'à 3 500 $/an, 70 000 $ à vie. Bon sans cotisation : jusqu'à 1 000 $/an, 20 000 $ à vie.",
+     "licence": "Aucun changement de permis; bénéficiaire admissible au CIPH.",
+     "business": "Beaucoup ignorent que le bon est versé sans cotiser.",
+     "action": "Repérer les familles admissibles sans REEI."
+    }
+   }
+  },
+  {
+   "id": "resp-cesg-qesi-30pct",
+   "category": "registered-accounts",
+   "accounts": [
+    "RESP"
+   ],
+   "status": "in_force",
+   "published": "2026-12-20",
+   "effective": null,
+   "source": {
+    "name": "CRA / Revenu Québec",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/registered-education-savings-plans-resps/canada-education-savings-programs-cesp/canada-education-savings-grant-cesg.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "RESP魁省双补助：CESG 20%+QESI 10%，年供$2,500拿$750",
+     "change": "联邦CESG每年供款20%、最高$500、终身$7,200。魁省QESI每年净供款10%、基本最高$250、累计上限$3,600，每年5月发放，须选提供QESI的机构。年供$2,500合计补助$750。",
+     "licence": "选RESP机构先确认提供QESI，否则魁省补助拿不到。",
+     "business": "30%补助是给有孩家庭最直观的开户理由。",
+     "action": "核对现有RESP机构是否提供QESI。"
+    },
+    "en": {
+     "title": "RESP in Quebec: CESG 20% + QESI 10% — $750 on $2,500",
+     "change": "Federal CESG pays 20% of contributions, max $500/year, $7,200 lifetime. Quebec QESI pays 10% of net contributions, basic max $250/year, $3,600 cumulative cap, paid each May via participating promoters. Contributing $2,500 earns $750 combined.",
+     "licence": "Confirm the RESP promoter offers QESI or the Quebec grant is lost.",
+     "business": "A 30% grant is the clearest RESP opening pitch for parents.",
+     "action": "Check existing RESP promoters for QESI participation."
+    },
+    "fr": {
+     "title": "REEE au Québec : SCEE 20 % + IQEE 10 % — 750 $ sur 2 500 $",
+     "change": "SCEE fédérale : 20 % des cotisations, max 500 $/an, 7 200 $ à vie. IQEE : 10 % des cotisations nettes, max de base 250 $/an, plafond cumulatif 3 600 $, versée en mai. Cotiser 2 500 $ donne 750 $.",
+     "licence": "Vérifier que le promoteur offre l'IQEE.",
+     "business": "Une subvention de 30 % parle aux parents.",
+     "action": "Vérifier la participation IQEE des promoteurs actuels."
+    }
+   }
+  },
+  {
+   "id": "quebec-lif-55-no-cap-2025",
+   "category": "registered-accounts",
+   "accounts": [
+    "LIRA/LIF"
+   ],
+   "status": "in_force",
+   "published": "2025-01-01",
+   "effective": "2025-01-01",
+   "source": {
+    "name": "Retraite Québec",
+    "url": "https://www.retraitequebec.gouv.qc.ca/en/flash-retirement/flash-retirement-capsule-41"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省LIF满55岁取消提取上限（2025年起）",
+     "change": "2025-01-01起，魁省LIF持有人申请时年满55岁提取无上限（仍须最低提取、按边际税率纳税）；55岁以下仍有终身/临时收入上限。LIF不能再直接转RRSP/RRIF。LIRA不受此修订影响。",
+     "licence": "看原养老金计划受哪部法律管辖，不看居住省份。",
+     "business": "55岁以上客户锁定账户灵活性大增，退休收入规划要重算。",
+     "action": "筛查55岁以上LIF客户复核提取策略与税务。"
+    },
+    "en": {
+     "title": "Quebec LIF: no withdrawal cap from age 55 (since 2025)",
+     "change": "Since 2025-01-01, Quebec LIF holders aged 55+ at application face no maximum withdrawal (minimums and tax still apply); under-55 caps remain. LIFs can no longer transfer directly to RRSP/RRIF. LIRAs unaffected.",
+     "licence": "Jurisdiction follows the pension plan's governing law, not current residence.",
+     "business": "Locked-in flexibility jumps at 55; revisit retirement-income plans.",
+     "action": "Review withdrawal and tax strategy for LIF clients 55+."
+    },
+    "fr": {
+     "title": "FRV au Québec : aucun plafond de retrait dès 55 ans (depuis 2025)",
+     "change": "Depuis le 2025-01-01, les titulaires de FRV québécois de 55 ans et plus n'ont plus de retrait maximum (minimums et impôt maintenus); plafonds maintenus avant 55 ans. Transferts directs FRV vers REER/FERR abolis.",
+     "licence": "La loi applicable est celle du régime d'origine.",
+     "business": "Plus de flexibilité dès 55 ans; revoir les plans de revenu.",
+     "action": "Revoir la stratégie de retrait des clients FRV de 55 ans et plus."
+    }
+   }
+  },
+  {
+   "id": "federal-tax-2026-brackets",
+   "category": "personal-tax",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2026-12-20",
+   "effective": "2026-01-01",
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/tax-rates-brackets/current-year.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "2026联邦个人税阶：14%起、基本免税额最高$16,452",
+     "change": "2026联邦税阶：≤$58,523为14%，至$117,045为20.5%，至$181,440为26%，至$258,482为29%，以上33%。基本免税额最高$16,452、最低$14,829。省税另计。",
+     "licence": "不改变执照。",
+     "business": "边际税率决定RRSP抵扣价值与TFSA优先顺序。",
+     "action": "用2026税阶复核客户RRSP抵扣时机。"
+    },
+    "en": {
+     "title": "2026 federal tax brackets: from 14%, basic amount up to $16,452",
+     "change": "2026 federal brackets: 14% to $58,523, 20.5% to $117,045, 26% to $181,440, 29% to $258,482, 33% above. Basic personal amount max $16,452, min $14,829. Provincial tax extra.",
+     "licence": "No licence change.",
+     "business": "Marginal rates drive RRSP deduction value vs TFSA priority.",
+     "action": "Revisit RRSP deduction timing with 2026 brackets."
+    },
+    "fr": {
+     "title": "Paliers fédéraux 2026 : dès 14 %, montant de base jusqu'à 16 452 $",
+     "change": "Paliers 2026 : 14 % jusqu'à 58 523 $, 20,5 % jusqu'à 117 045 $, 26 % jusqu'à 181 440 $, 29 % jusqu'à 258 482 $, 33 % au-delà. Montant personnel de base max 16 452 $.",
+     "licence": "Aucun changement de permis.",
+     "business": "Le taux marginal guide REER contre CELI.",
+     "action": "Revoir le moment des déductions REER."
+    }
+   }
+  },
+  {
+   "id": "quebec-tax-2026-brackets-qpp",
+   "category": "personal-tax",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2026-12-20",
+   "effective": "2026-01-01",
+   "source": {
+    "name": "Revenu Québec",
+    "url": "https://www.revenuquebec.ca/en/citizens/your-situation/new-residents/the-quebec-tax-system/income-tax-rates/"
+   },
+   "i18n": {
+    "zh": {
+     "title": "2026魁省税阶14%–25.75%，QPP雇员率6.30%",
+     "change": "魁省2026税阶：≤$54,345为14%，至$108,680为19%，至$132,245为24%，以上25.75%（指数化2.05%）。QPP最高应供款收入$74,600，雇员率6.30%，第二附加4%适用于$74,600–$85,000。",
+     "licence": "不改变执照。",
+     "business": "联邦+魁省合计边际税率是蒙特利尔客户规划核心数字。",
+     "action": "给客户算合计边际税率再谈供款顺序。"
+    },
+    "en": {
+     "title": "2026 Quebec brackets 14%–25.75%, QPP employee rate 6.30%",
+     "change": "Quebec 2026: 14% to $54,345, 19% to $108,680, 24% to $132,245, 25.75% above (2.05% indexation). QPP max pensionable earnings $74,600, employee rate 6.30%, second additional 4% on $74,600–$85,000.",
+     "licence": "No licence change.",
+     "business": "Combined federal-Quebec marginal rate is the key planning number in Montreal.",
+     "action": "Compute combined marginal rates before sequencing contributions."
+    },
+    "fr": {
+     "title": "Paliers du Québec 2026 : 14 % à 25,75 %, RRQ employé 6,30 %",
+     "change": "Québec 2026 : 14 % jusqu'à 54 345 $, 19 % jusqu'à 108 680 $, 24 % jusqu'à 132 245 $, 25,75 % au-delà. Gains admissibles max RRQ 74 600 $, taux employé 6,30 %, deuxième cotisation additionnelle 4 % entre 74 600 $ et 85 000 $.",
+     "licence": "Aucun changement de permis.",
+     "business": "Le taux marginal combiné fédéral-Québec est central à Montréal.",
+     "action": "Calculer le taux combiné avant l'ordre des cotisations."
+    }
+   }
+  },
+  {
+   "id": "capital-gains-inclusion-half",
+   "category": "personal-tax",
+   "accounts": [
+    "Non-registered"
+   ],
+   "status": "in_force",
+   "published": "2025-03-21",
+   "effective": null,
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/rental-income/capital-cost-allowance-rental-property/determining-capital-cost-property-special-situations.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "资本利得计入率维持50%，上调至三分之二已取消",
+     "change": "政府2025-03-21宣布不推进计入率上调，CRA恢复按法定二分之一执行；原拟个人超$250,000部分及公司信托三分之二从未生效。",
+     "licence": "不改变执照。",
+     "business": "非注册账户卖出决策按50%计入算税，别再用旧提案吓客户。",
+     "action": "更新所有提到三分之二计入率的客户材料。"
+    },
+    "en": {
+     "title": "Capital gains inclusion stays at 50%; two-thirds hike cancelled",
+     "change": "Government announced 2025-03-21 it would not proceed; CRA applies the statutory one-half inclusion rate. The proposed two-thirds rate never took effect.",
+     "licence": "No licence change.",
+     "business": "Non-registered sale decisions use 50% inclusion; retire the old proposal talk.",
+     "action": "Update materials mentioning the two-thirds rate."
+    },
+    "fr": {
+     "title": "Inclusion des gains en capital maintenue à 50 %",
+     "change": "Annonce du 2025-03-21 : la hausse aux deux tiers est abandonnée; l'ARC applique le taux légal d'un demi.",
+     "licence": "Aucun changement de permis.",
+     "business": "Décisions de vente hors enregistré à 50 %.",
+     "action": "Mettre à jour les documents mentionnant les deux tiers."
+    }
+   }
+  },
+  {
+   "id": "small-business-deduction-9pct",
+   "category": "business-tax",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2026-10-21",
+   "effective": null,
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/businesses/topics/corporations/corporation-tax-rates.html?0a456439_page=1&c291ae1f_page=3"
+   },
+   "i18n": {
+    "zh": {
+     "title": "小企业扣除：联邦净税率9%、业务限额$500,000",
+     "change": "符合条件CCPC联邦净税率9%（一般公司15%），业务限额最高$500,000，关联公司须分配。应税资本$10M–$50M或被动收入$50,000–$150,000区间削减限额。魁省公司税另向Revenu Québec申报。",
+     "licence": "不改变执照；公司税务建议须与会计师协作。",
+     "business": "企业主客户留存利润再投资的税率优势要讲清被动收入削减风险。",
+     "action": "企业客户复核被动收入是否逼近$50,000削减线。"
+    },
+    "en": {
+     "title": "Small business deduction: 9% federal rate, $500,000 limit",
+     "change": "Eligible CCPCs pay 9% federal net rate (vs 15% general) on up to $500,000 business limit, shared among associated corporations. Limit grinds down with taxable capital $10M–$50M or passive income $50,000–$150,000. Quebec corporate tax filed separately.",
+     "licence": "No licence change; coordinate corporate tax advice with accountants.",
+     "business": "Retained-earnings advantage is real but passive income can grind it away.",
+     "action": "Check business clients' passive income vs the $50,000 grind threshold."
+    },
+    "fr": {
+     "title": "Déduction pour petites entreprises : 9 % fédéral, plafond 500 000 $",
+     "change": "SPCC admissibles : taux fédéral net de 9 % jusqu'à 500 000 $, partagé entre sociétés associées. Réduction selon capital imposable (10–50 M$) ou revenu passif (50 000–150 000 $). Impôt québécois séparé.",
+     "licence": "Aucun changement de permis; collaborer avec les comptables.",
+     "business": "Avantage réel, mais le revenu passif peut l'éroder.",
+     "action": "Vérifier le revenu passif des clients entreprises."
+    }
+   }
+  },
+  {
+   "id": "corporate-life-insurance-cda",
+   "category": "business-tax",
+   "accounts": [],
+   "status": "in_force",
+   "published": "2026-12-20",
+   "effective": null,
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/technical-information/income-tax/income-tax-folios-index/series-3-property-investments-savings-plans/series-3-property-investments-savings-plan-folio-2-dividends/income-tax-folio-s3-f2-c1-capital-dividends.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "公司持有寿险与资本股息账户CDA",
+     "change": "私人公司收到寿险净收益（收益减保单ACB等）计入CDA，可通过资本股息免税分配给加拿大居民股东。须提交Form T2054；超额选择可引致60% Part III税。",
+     "licence": "寿险销售须保险执照；CDA规划与会计师协作。",
+     "business": "公司持有寿险是企业主传承与免税提取的核心工具。",
+     "action": "企业主客户核对CDA余额与保单ACB记录。"
+    },
+    "en": {
+     "title": "Corporate-owned life insurance and the capital dividend account",
+     "change": "Net life insurance proceeds (proceeds minus policy ACB and other adjustments) credit a private corporation's CDA and can be paid tax-free to Canadian-resident shareholders as capital dividends. Form T2054 required; excess elections can trigger 60% Part III tax.",
+     "licence": "Life sales need an insurance licence; coordinate CDA planning with accountants.",
+     "business": "Corporate-owned insurance is a core estate and tax-free extraction tool for owners.",
+     "action": "Verify CDA balances and policy ACB records for business clients."
+    },
+    "fr": {
+     "title": "Assurance vie détenue par une société et compte de dividendes en capital",
+     "change": "Le produit net d'assurance vie (moins le PBR de la police) crédite le CDC et peut être versé en franchise d'impôt aux actionnaires résidents. Formulaire T2054 requis; excédent : impôt de la partie III de 60 %.",
+     "licence": "Permis d'assurance requis; collaborer avec les comptables.",
+     "business": "Outil central de succession pour propriétaires d'entreprise.",
+     "action": "Vérifier les soldes CDC et PBR des polices."
+    }
+   }
+  },
+  {
+   "id": "lcge-2026-1275000",
+   "category": "business-tax",
+   "accounts": [
+    "Non-registered"
+   ],
+   "status": "in_force",
+   "published": "2026-03-26",
+   "effective": "2024-06-25",
+   "source": {
+    "name": "Finance Canada",
+    "url": "https://www.canada.ca/en/department-finance/services/publications/federal-tax-expenditures/2026/part-2.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "终身资本利得豁免LCGE 2026年额度$1,275,000",
+     "change": "适用于合资格小企业股份及农场渔业财产：2024-06-25后上限$1,250,000，2026年指数化至$1,275,000，对应最高资本利得扣除$637,500。Bill C-15于2026-03-26御准。",
+     "licence": "不改变执照；资格判定须税务专业人士。",
+     "business": "卖企业前几年就要规划股份合资格状态。",
+     "action": "有出售计划的企业主提前做LCGE资格审查。"
+    },
+    "en": {
+     "title": "Lifetime capital gains exemption: $1,275,000 for 2026",
+     "change": "For qualified small business shares and farm/fishing property: $1,250,000 limit from 2024-06-25, indexed to $1,275,000 in 2026 (max capital gains deduction $637,500). Bill C-15 received royal assent 2026-03-26.",
+     "licence": "No licence change; eligibility needs tax professionals.",
+     "business": "Share qualification must be planned years before a sale.",
+     "action": "Start LCGE eligibility reviews early for owners planning exits."
+    },
+    "fr": {
+     "title": "Exonération cumulative des gains en capital : 1 275 000 $ en 2026",
+     "change": "Actions de petite entreprise admissible et biens agricoles/pêche : plafond de 1 250 000 $ dès le 2024-06-25, indexé à 1 275 000 $ en 2026 (déduction max 637 500 $). Projet C-15 sanctionné le 2026-03-26.",
+     "licence": "Aucun changement de permis.",
+     "business": "Planifier l'admissibilité des actions des années avant la vente.",
+     "action": "Commencer les revues d'admissibilité tôt."
+    }
+   }
+  },
+  {
+   "id": "ccb-2026-27-maximums",
+   "category": "government-benefits",
+   "accounts": [
+    "RESP"
+   ],
+   "status": "in_force",
+   "published": "2026-07-01",
+   "effective": "2026-07-01",
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/child-family-benefits/canada-child-benefit/how-much.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "CCB 2026–27最高：6岁以下$8,157/年、6–17岁$6,883/年",
+     "change": "2026年7月至2027年6月，6岁以下最高$8,157/年（$679.75/月），6–17岁最高$6,883/年（$573.58/月）；家庭净收入低于$38,237拿满。CCB免税不申报。",
+     "licence": "不改变执照。",
+     "business": "CCB自动供RESP是家庭现金流规划的现成来源。",
+     "action": "提醒客户按时报税保住CCB，并考虑定投RESP。"
+    },
+    "en": {
+     "title": "CCB 2026–27 maximums: $8,157 under 6, $6,883 ages 6–17",
+     "change": "July 2026–June 2027: max $8,157/year ($679.75/month) under age 6 and $6,883/year ($573.58/month) ages 6–17; full amount below $38,237 family net income. Tax-free.",
+     "licence": "No licence change.",
+     "business": "CCB can auto-fund RESP contributions.",
+     "action": "Remind clients to file taxes on time to keep CCB."
+    },
+    "fr": {
+     "title": "ACE 2026–27 : max 8 157 $ (moins de 6 ans), 6 883 $ (6–17 ans)",
+     "change": "Juillet 2026 à juin 2027 : max 8 157 $/an avant 6 ans et 6 883 $/an de 6 à 17 ans; plein montant sous 38 237 $ de revenu familial net. Non imposable.",
+     "licence": "Aucun changement de permis.",
+     "business": "L'ACE peut alimenter le REEE automatiquement.",
+     "action": "Rappeler de produire la déclaration à temps."
+    }
+   }
+  },
+  {
+   "id": "quebec-family-allowance-2026",
+   "category": "government-benefits",
+   "accounts": [
+    "RESP"
+   ],
+   "status": "in_force",
+   "published": "2026-01-01",
+   "effective": "2026-01-01",
+   "source": {
+    "name": "Retraite Québec",
+    "url": "https://www.retraitequebec.gouv.qc.ca/en/citizens/children/family-allowance"
+   },
+   "i18n": {
+    "zh": {
+     "title": "魁省家庭津贴2026：每名儿童最高$3,068/年",
+     "change": "每名18岁以下儿童最高$3,068/年、最低$1,221/年，单亲另加最高$1,077；2026–27学习用品补助$127/名。免税，通常按季发放。申请人及配偶须向Revenu Québec报税。",
+     "licence": "不改变执照。",
+     "business": "与CCB叠加，魁省家庭儿童福利可观，适合做RESP供款来源。",
+     "action": "提醒客户魁省报税别漏，否则津贴暂停。"
+    },
+    "en": {
+     "title": "Quebec family allowance 2026: up to $3,068 per child",
+     "change": "Up to $3,068/year per child under 18 (minimum $1,221), single-parent supplement up to $1,077, plus $127 school-supplies supplement for 2026–27. Tax-free, usually quarterly. Both spouses must file Quebec returns.",
+     "licence": "No licence change.",
+     "business": "Stacked with CCB, Quebec child benefits can fund RESPs.",
+     "action": "Remind clients Quebec filing keeps payments flowing."
+    },
+    "fr": {
+     "title": "Allocation famille 2026 : jusqu'à 3 068 $ par enfant",
+     "change": "Jusqu'à 3 068 $/an par enfant de moins de 18 ans (min 1 221 $), supplément monoparental jusqu'à 1 077 $, plus 127 $ pour fournitures scolaires 2026–27. Non imposable, trimestriel. Déclarations québécoises requises.",
+     "licence": "Aucun changement de permis.",
+     "business": "Avec l'ACE, peut financer le REEE.",
+     "action": "Rappeler de produire la déclaration du Québec."
+    }
+   }
+  },
+  {
+   "id": "oas-gis-2026-q4-recovery",
+   "category": "government-benefits",
+   "accounts": [
+    "RRIF",
+    "TFSA"
+   ],
+   "status": "in_force",
+   "published": "2026-10-01",
+   "effective": "2026-10-01",
+   "source": {
+    "name": "ESDC / Service Canada",
+    "url": "https://www.canada.ca/en/services/benefits/publicpensions/old-age-security/payments.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "OAS/GIS 2026年四季度最高额与OAS回收线$93,454",
+     "change": "2026年10–12月OAS最高：65–74岁$762.50/月、75岁以上$838.75/月；单身GIS最高$1,138.90/月。2026年7月至2027年6月，净世界收入超$93,454开始按15%回收OAS。",
+     "licence": "不改变执照。",
+     "business": "RRIF提取推高收入会触发OAS回收，TFSA提取不计收入。",
+     "action": "退休客户做收入分层：先算OAS回收线再定RRIF提取。"
+    },
+    "en": {
+     "title": "OAS/GIS Q4 2026 maximums and $93,454 recovery threshold",
+     "change": "Oct–Dec 2026 OAS max: $762.50/month ages 65–74, $838.75 at 75+; single GIS max $1,138.90/month. From July 2026 to June 2027, OAS is recovered at 15% of net world income above $93,454.",
+     "licence": "No licence change.",
+     "business": "RRIF withdrawals can trigger OAS recovery; TFSA withdrawals don't count as income.",
+     "action": "Layer retirement income around the recovery threshold."
+    },
+    "fr": {
+     "title": "SV/SRG T4 2026 et seuil de récupération de 93 454 $",
+     "change": "Oct.–déc. 2026 : SV max 762,50 $/mois (65–74 ans), 838,75 $ (75 ans et plus); SRG personne seule max 1 138,90 $/mois. Récupération de 15 % au-delà de 93 454 $ de revenu mondial net (juillet 2026–juin 2027).",
+     "licence": "Aucun changement de permis.",
+     "business": "Les retraits FERR peuvent déclencher la récupération; le CELI non.",
+     "action": "Structurer le revenu de retraite autour du seuil."
+    }
+   }
+  },
+  {
+   "id": "cpp-qpp-2026-parameters",
+   "category": "retirement",
+   "accounts": [
+    "RRSP"
+   ],
+   "status": "in_force",
+   "published": "2026-01-01",
+   "effective": "2026-01-01",
+   "source": {
+    "name": "ESDC / Retraite Québec",
+    "url": "https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/quebec-pension-plan-figures"
+   },
+   "i18n": {
+    "zh": {
+     "title": "CPP/QPP 2026参数：最高收入$74,600、65岁最高金$1,507.65/月",
+     "change": "2026年基本豁免$3,500，最高可供款收入$74,600，附加上限$85,000；65岁新领最高退休金CPP与QPP均为$1,507.65/月。QPP雇员最高供款$4,895。",
+     "licence": "不改变执照。",
+     "business": "最高金不是人人能拿满，退休缺口要用RRSP/TFSA补。",
+     "action": "给客户看CPP/QPP预计额再算储蓄缺口。"
+    },
+    "en": {
+     "title": "CPP/QPP 2026: $74,600 max earnings, $1,507.65 max at 65",
+     "change": "2026 basic exemption $3,500, maximum pensionable earnings $74,600, additional ceiling $85,000; new maximum retirement pension at 65 is $1,507.65/month for both CPP and QPP. QPP employee max contribution $4,895.",
+     "licence": "No licence change.",
+     "business": "Few get the maximum; RRSP/TFSA must fill the gap.",
+     "action": "Show clients their CPP/QPP estimate before sizing savings."
+    },
+    "fr": {
+     "title": "RPC/RRQ 2026 : gains max 74 600 $, rente max 1 507,65 $ à 65 ans",
+     "change": "Exemption de base 3 500 $, gains admissibles max 74 600 $, plafond additionnel 85 000 $; rente max à 65 ans de 1 507,65 $/mois (RPC et RRQ). Cotisation employé RRQ max 4 895 $.",
+     "licence": "Aucun changement de permis.",
+     "business": "Peu touchent le maximum; REER/CELI comblent l'écart.",
+     "action": "Montrer l'estimation RPC/RRQ avant de chiffrer l'épargne."
+    }
+   }
+  },
+  {
+   "id": "qpp-additional-plan-3333",
+   "category": "retirement",
+   "accounts": [
+    "RRSP"
+   ],
+   "status": "in_force",
+   "published": "2019-01-01",
+   "effective": "2019-01-01",
+   "source": {
+    "name": "Retraite Québec",
+    "url": "https://www.retraitequebec.gouv.qc.ca/en/programs/quebec-pension-plan/additional-plan"
+   },
+   "i18n": {
+    "zh": {
+     "title": "QPP附加计划：替代率25%逐步升至33.33%",
+     "change": "2019年起附加计划把QPP收入替代率从25%逐步提高至33.33%，增幅取决于供款年数。2026年$3,500–$74,600段雇员雇主各供1%，$74,600–$85,000段各另供4%。",
+     "licence": "不改变执照。",
+     "business": "年轻客户未来QPP更高，临近退休者增幅有限，规划要分年龄。",
+     "action": "按客户年龄估算附加计划实际增幅。"
+    },
+    "en": {
+     "title": "QPP additional plan: replacement rate rising 25% to 33.33%",
+     "change": "Since 2019 the additional plan gradually raises QPP income replacement from 25% to 33.33%, depending on years contributed. In 2026 employees/employers each contribute 1% on $3,500–$74,600 and 4% on $74,600–$85,000.",
+     "licence": "No licence change.",
+     "business": "Younger clients gain more; near-retirees gain little.",
+     "action": "Estimate the actual uplift by client age."
+    },
+    "fr": {
+     "title": "Régime supplémentaire RRQ : remplacement de 25 % vers 33,33 %",
+     "change": "Depuis 2019, le régime supplémentaire porte le remplacement du revenu de 25 % à 33,33 % selon les années de cotisation. En 2026 : 1 % chacun entre 3 500 $ et 74 600 $, 4 % entre 74 600 $ et 85 000 $.",
+     "licence": "Aucun changement de permis.",
+     "business": "Les jeunes gagnent plus que les quasi-retraités.",
+     "action": "Estimer le gain réel selon l'âge."
+    }
+   }
+  },
+  {
+   "id": "financial-calendar-2026-27",
+   "category": "financial-calendar",
+   "accounts": [
+    "RRSP",
+    "FHSA"
+   ],
+   "status": "announced",
+   "published": "2026-12-20",
+   "effective": "2026-12-31",
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/individuals/topics/important-dates-individuals.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "金融日历：2026-12-31 FHSA/RDSP截止，2027-03-01 RRSP截止",
+     "change": "2026年内开FHSA须2026-12-31前供款才能在2026税表抵扣（最高$8,000）；RDSP开户供款补助申请截止2026-12-31。2026税年RRSP供款截止2027-03-01。一般报税截止4月30日，自雇6月15日但欠税4月30日前缴。",
+     "licence": "不改变执照。",
+     "business": "年底和3月1日是两个天然客户触点。",
+     "action": "现在提醒FHSA/RDSP客户赶12月31日。"
+    },
+    "en": {
+     "title": "Calendar: FHSA/RDSP by 2026-12-31, RRSP by 2027-03-01",
+     "change": "FHSA opened in 2026 must be contributed by 2026-12-31 to deduct on the 2026 return (up to $8,000); RDSP opening/contribution/grant deadline 2026-12-31. 2026 RRSP deadline 2027-03-01. Tax filing April 30, self-employed June 15 but tax owing due April 30.",
+     "licence": "No licence change.",
+     "business": "Year-end and March 1 are natural client touchpoints.",
+     "action": "Alert FHSA/RDSP clients about Dec 31 now."
+    },
+    "fr": {
+     "title": "Calendrier : CELIAPP/REEI avant le 2026-12-31, REER avant le 2027-03-01",
+     "change": "CELIAPP ouvert en 2026 : cotiser avant le 2026-12-31 pour déduire en 2026 (max 8 000 $); REEI : échéance 2026-12-31. REER 2026 : 2027-03-01. Déclaration le 30 avril, travailleurs autonomes le 15 juin mais solde dû le 30 avril.",
+     "licence": "Aucun changement de permis.",
+     "business": "Fin d'année et 1er mars : moments de contact naturels.",
+     "action": "Alerter les clients CELIAPP/REEI pour le 31 décembre."
+    }
+   },
+   "deadline": "2026-12-31"
+  },
+  {
+   "id": "dpsp-rpp-limits-2026",
+   "category": "registered-accounts",
+   "accounts": [
+    "DPSP/RPP"
+   ],
+   "status": "in_force",
+   "published": "2025-10-30",
+   "effective": "2026-01-01",
+   "source": {
+    "name": "CRA",
+    "url": "https://www.canada.ca/en/revenue-agency/services/tax/registered-plans-administrators/pspa/mp-rrsp-dpsp-tfsa-limits-ympe.html"
+   },
+   "i18n": {
+    "zh": {
+     "title": "DPSP/RPP 2026上限：DPSP $17,695、DC计划$35,390",
+     "change": "CRA公布2026年上限：money purchase（DC养老金）$35,390，DPSP为其一半$17,695，DB每服务年$3,932.22。DPSP只有雇主供款，供款产生养老金调整额减少次年RRSP额度。",
+     "licence": "不改变执照；雇主计划销售须相应注册。",
+     "business": "有雇主计划的客户RRSP额度会被PA削减，规划先看T4 box 52。",
+     "action": "复核客户养老金调整额再定RRSP供款。"
+    },
+    "en": {
+     "title": "DPSP/RPP 2026 limits: DPSP $17,695, DC plan $35,390",
+     "change": "CRA 2026 limits: money purchase (DC pension) $35,390, DPSP half of that at $17,695, DB $3,932.22 per year of service. DPSPs are employer-funded only and create a pension adjustment reducing next year's RRSP room.",
+     "licence": "No licence change; employer-plan sales need proper registration.",
+     "business": "Employer plans shrink RRSP room via the PA; check T4 box 52 first.",
+     "action": "Review pension adjustments before RRSP contributions."
+    },
+    "fr": {
+     "title": "Plafond RPDB/RPA 2026 : RPDB 17 695 $, régime CD 35 390 $",
+     "change": "Plafond 2026 de l'ARC : achat de rente (CD) 35 390 $, RPDB la moitié soit 17 695 $, PD 3 932,22 $ par année de service. RPDB financé par l'employeur seulement; crée un facteur d'équivalence réduisant les droits REER.",
+     "licence": "Aucun changement de permis.",
+     "business": "Les régimes d'employeur réduisent les droits REER; vérifier la case 52 du T4.",
+     "action": "Revoir le facteur d'équivalence avant de cotiser au REER."
+    }
+   }
+  }
+ ],
+ "updated": "2026-12-20"
+}

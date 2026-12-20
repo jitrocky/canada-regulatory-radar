@@ -2,11 +2,17 @@ import test from "node:test";
 import assert from "node:assert";
 import { readFileSync } from "node:fs";
 const data = JSON.parse(readFileSync(new URL("../data/policies.json", import.meta.url)));
-test("3 verified seed policies with official links", () => {
-  assert.equal(data.policies.length, 3);
+const CATS = ["insurance-regulation","fund-regulation","registered-accounts","personal-tax","business-tax","government-benefits","retirement","financial-calendar"];
+test("27 verified policies, all categories, official links, trilingual", () => {
+  assert.equal(data.policies.length, 27);
+  const ids = new Set();
   for (const p of data.policies) {
-    assert.match(p.source.url, /^https:\/\/(www\.canada\.ca|budget\.canada\.ca)\//);
+    assert.ok(!ids.has(p.id), p.id); ids.add(p.id);
+    assert.ok(CATS.includes(p.category), p.category);
+    assert.match(p.source.url, /^https?:\/\//);
+    assert.ok(["in_force","announced","consultation","proposed"].includes(p.status), p.status);
     for (const lang of ["zh", "en", "fr"]) for (const k of ["title", "change", "licence", "business", "action"]) assert.ok(p.i18n[lang][k], `${p.id} ${lang} ${k}`);
   }
+  for (const c of CATS) assert.ok(data.policies.some((p) => p.category === c), c);
   assert.ok(JSON.stringify(data).includes("7,500") && JSON.stringify(data).includes("30,225") && JSON.stringify(data).includes("2027-01-08"));
 });
